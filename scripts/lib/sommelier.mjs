@@ -5,6 +5,7 @@
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { prose } from "./text.mjs";
+import { warn } from "./log.mjs";
 
 const MAX_FEATURES = 6;
 const MAX_STEPS = 6;
@@ -15,7 +16,7 @@ export const loadSommelier = async (dir = process.env.SOMMELIER_PATH) => {
   try {
     return await import(pathToFileURL(path.resolve(dir, "dist/index.js")).href);
   } catch (err) {
-    console.warn(`⚠️ tool-sommelier indisponível em ${dir}: ${err.message}`);
+    warn(`tool-sommelier indisponível em ${dir}: ${err.message}`);
     return null;
   }
 };

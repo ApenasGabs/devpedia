@@ -8,7 +8,7 @@ const LINKS = [
 ] as const;
 
 const Header = ({ route }: { route: Route }) => (
-  <header className="sticky top-0 z-20 border-b border-line bg-ink/85 backdrop-blur">
+  <header className="sticky top-0 z-20 border-b border-line bg-ink/95">
     <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-6 gap-y-2 px-4 py-3">
       <a href="#/" className="flex items-baseline gap-2 font-mono text-lg font-semibold text-fg">
         <span aria-hidden className="text-accent">
@@ -24,7 +24,7 @@ const Header = ({ route }: { route: Route }) => (
               key={link.view}
               href={link.href}
               aria-current={active ? "page" : undefined}
-              className={`rounded-md px-3 py-1.5 text-sm transition ${active ? "bg-panel text-fg" : "text-muted hover:text-fg"}`}
+              className={`rounded-md px-3 py-1.5 text-sm motion-safe:transition ${active ? "bg-panel text-fg" : "text-muted hover:text-fg"}`}
             >
               {link.label}
             </a>

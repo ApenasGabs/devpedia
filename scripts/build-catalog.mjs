@@ -9,6 +9,7 @@ import { buildGraph, resolveAlternatives } from "./lib/graph.mjs";
 import { createGitHub, parseRepo } from "./lib/github.mjs";
 import { parseIssue, TOOL_LABEL } from "./lib/parseIssue.mjs";
 import { evaluateLink, loadSommelier } from "./lib/sommelier.mjs";
+import { fail, info, warn } from "./lib/log.mjs";
 
 const OUT_FILE = fileURLToPath(new URL("../src/data/catalog.json", import.meta.url));
 const TAXONOMY_FILE = fileURLToPath(new URL("../taxonomy/taxonomy.json", import.meta.url));
@@ -66,7 +67,7 @@ const enrich = async (tools, previous, now) => {
       try {
         ({ enrichment } = await evaluateLink(sommelier, tool.link, now));
       } catch (err) {
-        console.warn(`⚠️ sommelier falhou para #${tool.number} (${tool.link}): ${err.message}`);
+        warn(`sommelier falhou para #${tool.number} (${tool.link}): ${err.message}`);
       }
     }
     // Sem sommelier disponível, mantém a última avaliação conhecida (mesmo vencida) em vez de apagar.
@@ -96,7 +97,7 @@ const main = async () => {
   const issues = await fetchIssues(github, repo);
   const parsed = issues.map(parseIssue).filter(Boolean);
   const approved = dedupeSlugs(parsed.filter((t) => t.approved));
-  console.log(`📥 ${issues.length} issues "${TOOL_LABEL}" · ${parsed.length} válidas · ${approved.length} aprovadas`);
+  info(`📥 ${issues.length} issues "${TOOL_LABEL}" · ${parsed.length} válidas · ${approved.length} aprovadas`);
 
   const enriched = await enrich(approved, previous, now);
   const tools = resolveAlternatives(
@@ -125,15 +126,15 @@ const main = async () => {
 
   const unchanged = previous && JSON.stringify({ ...previous, generatedAt: undefined }) === JSON.stringify(content);
   if (unchanged) {
-    console.log("✅ catálogo sem mudanças");
+    info("✅ catálogo sem mudanças");
     return;
   }
   fs.mkdirSync(fileURLToPath(new URL("../src/data/", import.meta.url)), { recursive: true });
   fs.writeFileSync(OUT_FILE, `${JSON.stringify({ generatedAt: now.toISOString(), ...content }, null, 2)}\n`);
-  console.log(`✅ catálogo atualizado: ${tools.length} ferramentas, ${graph.edges.length} ligações`);
+  info(`✅ catálogo atualizado: ${tools.length} ferramentas, ${graph.edges.length} ligações`);
 };
 
 main().catch((err) => {
-  console.error(err);
+  fail(err);
   process.exit(1);
 });

@@ -3,6 +3,7 @@ import { catalog, findEntry, safeHref, taxonomy } from "../lib/catalog";
 import { toolHref } from "../lib/useHashRoute";
 import type { Tool } from "../types";
 import Comments from "./Comments";
+import Icon from "./Icon";
 import { formatDate, formatNumber } from "../lib/format";
 import { Chip, VerdictBadge } from "./ui";
 
@@ -13,12 +14,14 @@ const Section = ({ title, children }: { title: string; children: ReactNode }) =>
   </section>
 );
 
-const ExternalLink = ({ href, children }: { href: string | null | undefined; children: ReactNode }) => {
+const ExternalLink = ({ href, children, icon = "external" }: { href: string | null | undefined; children: ReactNode; icon?: "external" | "thumbUp" }) => {
   const safe = safeHref(href);
   if (!safe) return null;
   return (
-    <a href={safe} target="_blank" rel="noreferrer noopener" className="rounded-md border border-line px-3 py-1.5 text-sm text-fg hover:border-accent">
+    <a href={safe} target="_blank" rel="noreferrer noopener" className="inline-flex items-center gap-1.5 rounded-md border border-line px-3 py-1.5 text-sm text-fg hover:border-accent">
       {children}
+      <Icon name={icon} />
+      <span className="sr-only">(abre em nova aba)</span>
     </a>
   );
 };
@@ -26,7 +29,14 @@ const ExternalLink = ({ href, children }: { href: string | null | undefined; chi
 const Facts = ({ tool }: { tool: Tool }) => {
   const s = tool.sommelier;
   const facts: [string, ReactNode][] = [
-    ["Votos", `▲ ${tool.votes.score} (👍 ${tool.votes.ups} · 👎 ${tool.votes.downs})`],
+    [
+      "Votos",
+      <span className="inline-flex items-center gap-2">
+        <span className="inline-flex items-center gap-1"><Icon name="arrowUp" />{tool.votes.score}</span>
+        <span className="inline-flex items-center gap-1 text-muted" title="Positivos"><Icon name="thumbUp" /><span className="sr-only">positivos</span>{tool.votes.ups}</span>
+        <span className="inline-flex items-center gap-1 text-muted" title="Negativos"><Icon name="thumbDown" /><span className="sr-only">negativos</span>{tool.votes.downs}</span>
+      </span>,
+    ],
     ["Radar", findEntry(taxonomy.radar, tool.radar.ring)?.label ?? tool.radar.ring],
   ];
   if (s) {
@@ -57,8 +67,8 @@ const ToolPage = ({ slug }: { slug: string }) => {
       <div className="flex flex-col items-start gap-4 pt-10">
         <h1 className="text-2xl font-semibold text-fg">Ferramenta não encontrada</h1>
         <p className="text-muted">Ela pode ter sido removida ou ainda estar em moderação.</p>
-        <a href="#/" className="text-accent hover:underline">
-          ← Voltar ao catálogo
+        <a href="#/" className="inline-flex items-center gap-1.5 text-accent hover:underline">
+          <Icon name="arrowLeft" /> Voltar ao catálogo
         </a>
       </div>
     );
@@ -70,8 +80,8 @@ const ToolPage = ({ slug }: { slug: string }) => {
 
   return (
     <article className="flex flex-col gap-10 pt-6">
-      <a href="#/" className="font-mono text-sm text-muted hover:text-fg">
-        ← catálogo
+      <a href="#/" className="inline-flex items-center gap-1.5 font-mono text-sm text-muted hover:text-fg">
+        <Icon name="arrowLeft" /> catálogo
       </a>
       <header className="flex flex-col gap-4">
         <div className="flex flex-wrap items-center gap-3">
@@ -93,10 +103,10 @@ const ToolPage = ({ slug }: { slug: string }) => {
           ))}
         </div>
         <div className="flex flex-wrap gap-2">
-          <ExternalLink href={tool.link}>Link principal ↗</ExternalLink>
-          {s && s.repoUrl !== tool.link && <ExternalLink href={s.repoUrl}>Repositório ↗</ExternalLink>}
-          <ExternalLink href={s?.homepage}>Site ↗</ExternalLink>
-          <ExternalLink href={tool.issueUrl}>Votar na issue 👍</ExternalLink>
+          <ExternalLink href={tool.link}>Link principal</ExternalLink>
+          {s && s.repoUrl !== tool.link && <ExternalLink href={s.repoUrl}>Repositório</ExternalLink>}
+          <ExternalLink href={s?.homepage}>Site</ExternalLink>
+          <ExternalLink href={tool.issueUrl} icon="thumbUp">Votar na issue</ExternalLink>
         </div>
       </header>
 
@@ -143,7 +153,7 @@ const ToolPage = ({ slug }: { slug: string }) => {
         <aside className="flex flex-col gap-6">
           <Facts tool={tool} />
           {s && s.verdictReasons.length > 0 && (
-            <Section title="🍷 Sommelier diz">
+            <Section title="Avaliação do tool-sommelier">
               <ul className="space-y-1 text-sm text-fg">
                 {s.verdictReasons.map((r) => (
                   <li key={r}>• {r}</li>

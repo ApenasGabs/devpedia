@@ -8,6 +8,7 @@ import { createClassifier } from "./lib/classify.mjs";
 import { createGitHub, parseRepo } from "./lib/github.mjs";
 import { parseIssue } from "./lib/parseIssue.mjs";
 import { evaluateLink, loadSommelier } from "./lib/sommelier.mjs";
+import { fail, info, warn } from "./lib/log.mjs";
 
 const MARKER = "<!-- devpedia:sommelier -->";
 const taxonomy = JSON.parse(fs.readFileSync(fileURLToPath(new URL("../taxonomy/taxonomy.json", import.meta.url)), "utf8"));
@@ -60,7 +61,7 @@ const main = async () => {
         enrichment = evaluation.enrichment;
         rendered = sommelier.renderText(evaluation.result, "pt-BR", { showVerdict: true });
       } catch (err) {
-        console.warn(`⚠️ sommelier falhou: ${err.message}`);
+        warn(`sommelier falhou: ${err.message}`);
       }
     }
     classification = createClassifier(taxonomy).classify(tool, enrichment);
@@ -71,12 +72,12 @@ const main = async () => {
   const existing = comments.find((c) => c.user?.type === "Bot" && c.body?.includes(MARKER));
   const init = { method: existing ? "PATCH" : "POST", body: JSON.stringify({ body }) };
   await github.rest(existing ? `/repos/${repo.full}/issues/comments/${existing.id}` : `/repos/${repo.full}/issues/${number}/comments`, init);
-  console.log(`💬 comentário ${existing ? "atualizado" : "criado"} na issue #${number}`);
+  info(`💬 comentário ${existing ? "atualizado" : "criado"} na issue #${number}`);
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   main().catch((err) => {
-    console.error(err);
+    fail(err);
     process.exit(1);
   });
 }

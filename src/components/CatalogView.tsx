@@ -6,8 +6,8 @@ import ToolCard from "./ToolCard";
 
 const STEPS = [
   { n: "1", title: "Sugira", text: "Abra uma issue pelo formulário com o link da ferramenta." },
-  { n: "2", title: "🍷 Sommelier avalia", text: "Um bot comenta o que é, a saúde do repositório e as categorias detectadas." },
-  { n: "3", title: "Comunidade vota", text: "👍/👎 na issue viram nota; os comentários viram a discussão da página." },
+  { n: "2", title: "O sommelier avalia", text: "Um bot comenta o que é, a saúde do repositório e as categorias detectadas." },
+  { n: "3", title: "Comunidade vota", text: "Reações positivas e negativas na issue viram nota; os comentários viram a discussão da página." },
 ];
 
 const EmptyState = () => (

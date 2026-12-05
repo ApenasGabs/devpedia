@@ -1,9 +1,7 @@
 import { catalog, sortTools, taxonomy } from "../lib/catalog";
 import { toolHref } from "../lib/useHashRoute";
+import { VERDICT_META } from "../lib/verdict";
 import { Dot } from "./ui";
-
-const VERDICT_COLORS = { green: "#22c55e", yellow: "#facc15", red: "#f43f5e", none: "#64748b" } as const;
-const VERDICT_LABELS = { green: "vale testar", yellow: "com ressalvas", red: "hype ou abandonada", none: "sem avaliação" } as const;
 
 const RadarView = () => (
   <div className="flex flex-col gap-8 pt-6">
@@ -33,14 +31,14 @@ const RadarView = () => (
                 {tools.map((t) => (
                   <li key={t.slug} className="flex items-start gap-2.5 rounded-lg border border-line/60 px-3 py-2">
                     <span className="mt-1.5">
-                      <Dot color={VERDICT_COLORS[t.sommelier?.verdict ?? "none"]} />
+                      <Dot color={VERDICT_META[t.sommelier?.verdict ?? "none"].color} />
                     </span>
                     <span className="flex flex-col">
                       <a href={toolHref(t.slug)} className="text-sm font-medium text-fg hover:text-accent">
                         {t.name}
                       </a>
                       <span className="font-mono text-[11px] text-muted">
-                        <span className="sr-only">Veredito: {VERDICT_LABELS[t.sommelier?.verdict ?? "none"]}. </span>
+                        <span className="sr-only">Veredito: {VERDICT_META[t.sommelier?.verdict ?? "none"].label}. </span>
                         posição por {t.radar.source}
                       </span>
                     </span>
