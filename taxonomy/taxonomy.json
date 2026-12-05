@@ -1,0 +1,212 @@
+{
+  "$comment": "Taxonomia compartilhada do devpedia. Categorias e ecossistemas sao aplicados por regex (case-insensitive) sobre descricao, topics e intro do README. Labels de categoria precisam bater com o dropdown de .github/ISSUE_TEMPLATE/sugerir-ferramenta.yml (validado em teste).",
+  "categories": [
+    {
+      "id": "frontend",
+      "label": "Frontend & UI",
+      "color": "#38bdf8",
+      "rx": "\\b(frontend|front-end|ui\\s+(?:kit|library|components?)|component\\s+library|css|design\\s+system|react\\s+components?|animation)\\b"
+    },
+    {
+      "id": "backend",
+      "label": "Backend & APIs",
+      "color": "#4ade80",
+      "rx": "\\b(backend|back-end|api\\s+(?:server|framework)|rest(?:ful)?\\s+api|graphql|web\\s+framework|http\\s+server|rpc)\\b"
+    },
+    {
+      "id": "database",
+      "label": "Banco de dados & ORM",
+      "color": "#60a5fa",
+      "rx": "\\b(database|banco\\s+de\\s+dados|orm|sql|postgres(?:ql)?|sqlite|mysql|mongodb|redis|key-value|vector\\s+(?:db|database))\\b"
+    },
+    {
+      "id": "devops",
+      "label": "DevOps & Infra",
+      "color": "#0ea5e9",
+      "rx": "\\b(devops|kubernetes|k8s|helm|ci/cd|continuous\\s+(?:integration|delivery|deployment)|infra(?:structure)?\\s+as\\s+code|terraform|ansible|pulumi|github\\s+actions|deployment\\s+(?:tool|platform|automation))\\b"
+    },
+    {
+      "id": "selfhost",
+      "label": "Homelab & Self-host",
+      "color": "#22d3ee",
+      "rx": "\\b(self-?host(?:ed|ing)?|homelab|home\\s+server|casaos|zimaos|tailscale|reverse\\s+proxy|nas)\\b"
+    },
+    {
+      "id": "ai",
+      "label": "IA & LLM",
+      "color": "#c084fc",
+      "rx": "\\b(llm|gpt|openai|anthropic|claude|gemini|ollama|ai\\s+agents?|agentes?\\s+ia|rag|embeddings?|machine\\s+learning|mcp|model\\s+context\\s+protocol)\\b"
+    },
+    {
+      "id": "testing",
+      "label": "Testes & Qualidade",
+      "color": "#facc15",
+      "rx": "\\b(test(?:ing|s)?|e2e|end-to-end|unit\\s+tests?|playwright|vitest|jest|cypress|lint(?:er|ing)?|code\\s+review)\\b"
+    },
+    {
+      "id": "automation",
+      "label": "Automação & Bots",
+      "color": "#f97316",
+      "rx": "\\b(automa(?:tion|ção|cao)|workflows?\\s+automation|(?:discord|telegram|whatsapp|slack)\\s+bots?|chat\\s*bots?|scrap(?:er|ing)|crawler|cron\\s+jobs?|webhooks?|baileys)\\b"
+    },
+    {
+      "id": "observability",
+      "label": "Observabilidade & SRE",
+      "color": "#f43f5e",
+      "rx": "\\b(observability|observabilidade|monitoring|monitoramento|metrics|logs?\\s+(?:management|aggregation)|tracing|grafana|prometheus|uptime|alerting)\\b"
+    },
+    {
+      "id": "security",
+      "label": "Segurança",
+      "color": "#ef4444",
+      "rx": "\\b(security|segurança|auth(?:entication|orization)?|oauth|secrets?|vulnerabilit(?:y|ies)|encryption|password|2fa|sso)\\b"
+    },
+    {
+      "id": "productivity",
+      "label": "Produtividade & DX",
+      "color": "#a78bfa",
+      "rx": "\\b(productivity|produtividade|developer\\s+experience|dev\\s+tools?|command[\\s-]line\\s+(?:tool|interface)|terminal\\s+(?:emulator|app|ui)|tui|text\\s+editor|vs\\s*code\\s+extension|neovim|dotfiles|note[\\s-]taking|knowledge\\s+base)\\b"
+    },
+    {
+      "id": "mobile",
+      "label": "Mobile & PWA",
+      "color": "#f472b6",
+      "rx": "\\b(mobile|android|ios|react\\s+native|flutter|pwa|progressive\\s+web\\s+app|expo)\\b"
+    },
+    {
+      "id": "data",
+      "label": "Dados & Analytics",
+      "color": "#34d399",
+      "rx": "\\b(analytics|data\\s+(?:pipeline|engineering|visualization)|etl|dashboard|charts?|spreadsheet|bi\\b|jupyter|pandas)\\b"
+    },
+    {
+      "id": "learning",
+      "label": "Aprendizado & Docs",
+      "color": "#fbbf24",
+      "rx": "\\b(learn(?:ing)?\\s+(?:to|resources?|path)|tutorials?|courses?|curso|roadmaps?|docs?\\s+generator|documentation\\s+(?:generator|site|framework)|awesome\\s+list|cheat\\s*sheets?|interview\\s+prep)\\b"
+    }
+  ],
+  "ecosystems": [
+    {
+      "id": "javascript",
+      "label": "JavaScript/TypeScript",
+      "color": "#fbbf24",
+      "languages": [
+        "JavaScript",
+        "TypeScript"
+      ],
+      "rx": "\\b(javascript|typescript|node(?:\\.js|js)?|deno|bun|npm)\\b"
+    },
+    {
+      "id": "react",
+      "label": "React",
+      "color": "#38bdf8",
+      "rx": "\\breact(?:\\.js|js)?\\b"
+    },
+    {
+      "id": "vue",
+      "label": "Vue",
+      "color": "#4ade80",
+      "languages": [
+        "Vue"
+      ],
+      "rx": "\\bvue(?:\\.js|js)?\\b"
+    },
+    {
+      "id": "python",
+      "label": "Python",
+      "color": "#2dd4bf",
+      "languages": [
+        "Python",
+        "Jupyter Notebook"
+      ],
+      "rx": "\\b(python|pip|pypi|django|flask|fastapi)\\b"
+    },
+    {
+      "id": "go",
+      "label": "Go",
+      "color": "#00add8",
+      "languages": [
+        "Go"
+      ],
+      "rx": "\\b(golang|go\\s+module)\\b"
+    },
+    {
+      "id": "rust",
+      "label": "Rust",
+      "color": "#fb923c",
+      "languages": [
+        "Rust"
+      ],
+      "rx": "\\b(rust|cargo|crates?\\.io)\\b"
+    },
+    {
+      "id": "java",
+      "label": "Java/JVM",
+      "color": "#f97316",
+      "languages": [
+        "Java",
+        "Kotlin",
+        "Scala"
+      ],
+      "rx": "\\b(java|kotlin|spring\\s*boot|jvm|gradle|maven)\\b"
+    },
+    {
+      "id": "docker",
+      "label": "Docker",
+      "color": "#0ea5e9",
+      "languages": [
+        "Dockerfile"
+      ],
+      "rx": "\\b(docker(?:-compose)?|container\\s+image)\\b"
+    },
+    {
+      "id": "shell",
+      "label": "Shell",
+      "color": "#94a3b8",
+      "languages": [
+        "Shell",
+        "PowerShell"
+      ],
+      "rx": "\\b(bash|zsh|fish\\s+shell|powershell)\\b"
+    }
+  ],
+  "tags": [
+    "open-source",
+    "self-hosted",
+    "gratuito",
+    "freemium",
+    "pago",
+    "cli",
+    "biblioteca",
+    "extensão",
+    "saas",
+    "api"
+  ],
+  "radar": [
+    {
+      "id": "adotar",
+      "label": "Adotar",
+      "color": "#22c55e",
+      "description": "Usamos e recomendamos."
+    },
+    {
+      "id": "testar",
+      "label": "Testar",
+      "color": "#38bdf8",
+      "description": "Vale experimentar num projeto real."
+    },
+    {
+      "id": "avaliar",
+      "label": "Avaliar",
+      "color": "#facc15",
+      "description": "Promissora, ainda em observação."
+    },
+    {
+      "id": "evitar",
+      "label": "Evitar",
+      "color": "#f43f5e",
+      "description": "Abandonada, hype ou com ressalvas sérias."
+    }
+  ]
+}
