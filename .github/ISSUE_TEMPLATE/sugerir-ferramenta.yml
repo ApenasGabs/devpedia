@@ -1,0 +1,81 @@
+name: 🧰 Sugerir ferramenta
+description: Adicione uma ferramenta ao devpedia. Ela entra no catálogo depois da moderação.
+title: "Nome da ferramenta"
+labels: ["ferramenta"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Valeu por contribuir! 🙌
+        Assim que a issue for aberta, o **🍷 tool-sommelier** comenta aqui o que encontrou (o que é, saúde do repositório, hype).
+        Depois da moderação (label `aprovado`), a ferramenta aparece no site e **os comentários desta issue viram a discussão da página dela**.
+        Use 👍 / 👎 nesta issue para votar.
+  - type: input
+    id: link
+    attributes:
+      label: Link principal
+      description: Repositório GitHub, pacote npm/PyPI, site oficial ou até um Reels que mostre a ferramenta.
+      placeholder: https://github.com/dono/repositorio
+    validations:
+      required: true
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que é
+      description: Uma ou duas frases. Se deixar em branco, usamos a descrição extraída do README.
+      placeholder: Ex. ORM TypeScript leve com migrations e queries tipadas.
+    validations:
+      required: false
+  - type: dropdown
+    id: categoria
+    attributes:
+      label: Categoria principal
+      description: Outras categorias são detectadas automaticamente a partir do README.
+      options:
+        - Frontend & UI
+        - Backend & APIs
+        - Banco de dados & ORM
+        - DevOps & Infra
+        - Homelab & Self-host
+        - IA & LLM
+        - Testes & Qualidade
+        - Automação & Bots
+        - Observabilidade & SRE
+        - Segurança
+        - Produtividade & DX
+        - Mobile & PWA
+        - Dados & Analytics
+        - Aprendizado & Docs
+    validations:
+      required: true
+  - type: checkboxes
+    id: tags
+    attributes:
+      label: Tags
+      description: Marque o que se aplica.
+      options:
+        - label: open-source
+        - label: self-hosted
+        - label: gratuito
+        - label: freemium
+        - label: pago
+        - label: cli
+        - label: biblioteca
+        - label: extensão
+        - label: saas
+        - label: api
+  - type: input
+    id: alternativas
+    attributes:
+      label: Alternativas ou parecidas
+      description: Nomes separados por vírgula. Viram ligações no grafo quando também estão no catálogo.
+      placeholder: Prisma, TypeORM
+    validations:
+      required: false
+  - type: textarea
+    id: uso
+    attributes:
+      label: Como você usa ou por que recomenda
+      description: Experiência real vale ouro. Opcional.
+    validations:
+      required: false
