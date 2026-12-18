@@ -21,6 +21,13 @@ jobs:
     permissions:
       issues: write
     steps:
+      - name: Gerar token do tool-sommelier[bot]
+        id: app-token
+        if: ${{ secrets.SOMMELIER_APP_ID != '' && secrets.SOMMELIER_APP_PRIVATE_KEY != '' }}
+        uses: actions/create-github-app-token@v2
+        with:
+          app-id: ${{ secrets.SOMMELIER_APP_ID }}
+          private-key: ${{ secrets.SOMMELIER_APP_PRIVATE_KEY }}
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
         with:
@@ -34,7 +41,7 @@ jobs:
         run: npm ci && npm run build
       - name: Comentar avaliação
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ steps.app-token.outputs.token || secrets.GITHUB_TOKEN }}
           ISSUE_NUMBER: ${{ github.event.issue.number }}
           SOMMELIER_PATH: .sommelier
         run: node scripts/sommelier-comment.mjs
@@ -49,7 +56,16 @@ jobs:
       group: catalog-build
       cancel-in-progress: false
     steps:
+      - name: Gerar token do tool-sommelier[bot]
+        id: app-token
+        if: ${{ secrets.SOMMELIER_APP_ID != '' && secrets.SOMMELIER_APP_PRIVATE_KEY != '' }}
+        uses: actions/create-github-app-token@v2
+        with:
+          app-id: ${{ secrets.SOMMELIER_APP_ID }}
+          private-key: ${{ secrets.SOMMELIER_APP_PRIVATE_KEY }}
       - uses: actions/checkout@v4
+        with:
+          token: ${{ steps.app-token.outputs.token || secrets.GITHUB_TOKEN }}
       - uses: actions/checkout@v4
         with:
           repository: ApenasGabs/tool-sommelier
@@ -62,17 +78,24 @@ jobs:
         run: npm ci && npm run build
       - name: Gerar catálogo
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ steps.app-token.outputs.token || secrets.GITHUB_TOKEN }}
           SOMMELIER_PATH: .sommelier
         run: node scripts/build-catalog.mjs
       - name: Commitar catálogo
+        env:
+          USE_APP_BOT: ${{ steps.app-token.outputs.token != '' }}
         run: |
           if git diff --quiet -- src/data/catalog.json; then
             echo "Sem mudanças no catálogo."
             exit 0
           fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ "$USE_APP_BOT" = "true" ]; then
+            git config user.name "tool-sommelier[bot]"
+            git config user.email "tool-sommelier[bot]@users.noreply.github.com"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          fi
           git add src/data/catalog.json
           git commit -m "chore(catalog): atualiza catálogo de ferramentas"
           git pull --rebase origin "${GITHUB_REF_NAME}"
