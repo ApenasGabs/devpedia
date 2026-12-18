@@ -10,7 +10,7 @@ import { formatDate } from "./lib/format";
 const View = ({ route }: { route: Route }) => {
   switch (route.view) {
     case "grafo":
-      return <GraphView />;
+      return <GraphView focusSlug={route.focus} />;
     case "radar":
       return <RadarView />;
     case "ferramenta":

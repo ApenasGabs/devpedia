@@ -2,14 +2,18 @@ import { useEffect, useState } from "react";
 
 export type Route =
   | { view: "catalogo" }
-  | { view: "grafo" }
+  | { view: "grafo"; focus?: string }
   | { view: "radar" }
   | { view: "ferramenta"; slug: string };
 
 export const parseHash = (hash: string): Route => {
-  const [path = ""] = hash.replace(/^#\/?/, "").split("?");
+  const [path = "", query = ""] = hash.replace(/^#\/?/, "").split("?");
   const [view = "", slug = ""] = path.split("/");
-  if (view === "grafo" || view === "radar") return { view };
+  if (view === "grafo") {
+    const focus = new URLSearchParams(query).get("focus") || undefined;
+    return focus ? { view, focus } : { view };
+  }
+  if (view === "radar") return { view };
   if (view === "ferramenta" && slug) return { view, slug: decodeURIComponent(slug) };
   return { view: "catalogo" };
 };
