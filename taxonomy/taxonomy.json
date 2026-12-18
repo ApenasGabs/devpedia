@@ -1,0 +1,292 @@
+{
+  "$comment": "Taxonomia compartilhada do devpedia. Categorias e ecossistemas sao aplicados por regex (case-insensitive) sobre descricao, topics e intro do README. Labels de categoria precisam bater com o dropdown de .github/ISSUE_TEMPLATE/sugerir-ferramenta.yml (validado em teste).",
+  "categories": [
+    {
+      "id": "frontend",
+      "label": "Frontend & UI",
+      "color": "#38bdf8",
+      "rx": "\\b(frontend|front-end|ui\\s+(?:kit|library|components?)|component\\s+library|css|design\\s+system|react\\s+components?|animation)\\b"
+    },
+    {
+      "id": "backend",
+      "label": "Backend & APIs",
+      "color": "#4ade80",
+      "rx": "\\b(backend|back-end|api\\s+(?:server|framework)|rest(?:ful)?\\s+api|graphql|web\\s+framework|http\\s+server|rpc)\\b"
+    },
+    {
+      "id": "database",
+      "label": "Banco de dados & ORM",
+      "color": "#60a5fa",
+      "rx": "\\b(database|banco\\s+de\\s+dados|orm|sql|postgres(?:ql)?|sqlite|mysql|mongodb|redis|key-value|vector\\s+(?:db|database))\\b"
+    },
+    {
+      "id": "devops",
+      "label": "DevOps & Infra",
+      "color": "#0ea5e9",
+      "rx": "\\b(devops|kubernetes|k8s|helm|ci/cd|continuous\\s+(?:integration|delivery|deployment)|infra(?:structure)?\\s+as\\s+code|terraform|ansible|pulumi|github\\s+actions|deployment\\s+(?:tool|platform|automation))\\b"
+    },
+    {
+      "id": "selfhost",
+      "label": "Homelab & Self-host",
+      "color": "#22d3ee",
+      "rx": "\\b(self-?host(?:ed|ing)?|homelab|home\\s+server|docker\\s+compose|coolify|dokploy|casaos|zimaos|proxmox|tailscale|reverse\\s+proxy|nas)\\b"
+    },
+    {
+      "id": "ai",
+      "label": "IA, LLMs & Agentes",
+      "color": "#c084fc",
+      "rx": "\\b(llm|gpt|openai|anthropic|claude|gemini|ollama|vllm|llama\\.cpp|ai\\s+agents?|agentes?(?:\\s+de)?\\s+ia|coding\\s+agents?|rag|embeddings?|machine\\s+learning|skills?|multimodal|agentic)\\b"
+    },
+    {
+      "id": "mcp",
+      "label": "MCP & Servidores de Agentes",
+      "color": "#e879f9",
+      "rx": "(@modelcontextprotocol|\\b(mcp(?:\\s+servers?|\\s+clients?)?|model\\s+context\\s+protocol|fastmcp|tool\\s+servers?)\\b)"
+    },
+    {
+      "id": "design",
+      "label": "Design, UI & Prototipação",
+      "color": "#fb7185",
+      "rx": "\\b(penpot|figma|excalidraw|wirefram(?:e|ing)|design\\s+tokens?|prototip(?:ação|acao)|prototyping|ui/ux|icon(?:s|\\s+library)|ícones)\\b"
+    },
+    {
+      "id": "testing",
+      "label": "Testes & Qualidade",
+      "color": "#facc15",
+      "rx": "\\b(test(?:ing|s)?|e2e|end-to-end|unit\\s+tests?|playwright|vitest|jest|cypress|lint(?:er|ing)?|code\\s+review)\\b"
+    },
+    {
+      "id": "automation",
+      "label": "Automação & Bots",
+      "color": "#f97316",
+      "rx": "\\b(automa(?:tion|ção|cao)|workflows?\\s+automation|(?:discord|telegram|whatsapp|slack)\\s+bots?|chat\\s*bots?|scrap(?:er|ing)|crawler|cron\\s+jobs?|webhooks?|baileys)\\b"
+    },
+    {
+      "id": "observability",
+      "label": "Observabilidade & SRE",
+      "color": "#f43f5e",
+      "rx": "\\b(observability|observabilidade|monitoring|monitoramento|metrics|logs?\\s+(?:management|aggregation)|tracing|grafana|prometheus|uptime|alerting)\\b"
+    },
+    {
+      "id": "security",
+      "label": "Segurança",
+      "color": "#ef4444",
+      "rx": "\\b(security|segurança|auth(?:entication|orization)?|oauth|secrets?|vulnerabilit(?:y|ies)|encryption|password|2fa|sso)\\b"
+    },
+    {
+      "id": "productivity",
+      "label": "Produtividade & DX",
+      "color": "#a78bfa",
+      "rx": "\\b(productivity|produtividade|developer\\s+experience|dev\\s+tools?|command[\\s-]line\\s+(?:tool|interface)|terminal\\s+(?:emulator|app|ui)|tui|text\\s+editor|vs\\s*code\\s+extension|neovim|dotfiles|note[\\s-]taking|knowledge\\s+base)\\b"
+    },
+    {
+      "id": "mobile",
+      "label": "Mobile & PWA",
+      "color": "#f472b6",
+      "rx": "\\b(mobile|android|ios|react\\s+native|flutter|pwa|progressive\\s+web\\s+app|expo)\\b"
+    },
+    {
+      "id": "data",
+      "label": "Dados & Analytics",
+      "color": "#34d399",
+      "rx": "\\b(analytics|data\\s+(?:pipeline|engineering|visualization)|etl|dashboard|charts?|spreadsheet|bi\\b|jupyter|pandas)\\b"
+    },
+    {
+      "id": "learning",
+      "label": "Aprendizado, Cursos & Docs",
+      "color": "#fbbf24",
+      "rx": "\\b(learn(?:ing)?\\s+(?:to|resources?|path)|tutorials?|courses?|cursos?|eventos?|events?|books?|livros?|algorithm(?:s|\\s+training)?|treino\\s+de\\s+algoritmos|leetcode|competitive\\s+programming|roadmaps?|docs?\\s+generator|documentation\\s+(?:generator|site|framework)|awesome\\s+list|cheat\\s*sheets?|interview\\s+prep)\\b"
+    }
+  ],
+  "ecosystems": [
+    {
+      "id": "javascript",
+      "label": "JavaScript/TypeScript",
+      "color": "#fbbf24",
+      "languages": [
+        "JavaScript",
+        "TypeScript"
+      ],
+      "rx": "\\b(javascript|typescript|node(?:\\.js|js)?|deno|bun|npm)\\b"
+    },
+    {
+      "id": "react",
+      "label": "React",
+      "color": "#38bdf8",
+      "rx": "\\breact(?:\\.js|js)?\\b"
+    },
+    {
+      "id": "vue",
+      "label": "Vue",
+      "color": "#4ade80",
+      "languages": [
+        "Vue"
+      ],
+      "rx": "\\bvue(?:\\.js|js)?\\b"
+    },
+    {
+      "id": "python",
+      "label": "Python",
+      "color": "#2dd4bf",
+      "languages": [
+        "Python",
+        "Jupyter Notebook"
+      ],
+      "rx": "\\b(python|pip|pypi|django|flask|fastapi)\\b"
+    },
+    {
+      "id": "go",
+      "label": "Go",
+      "color": "#00add8",
+      "languages": [
+        "Go"
+      ],
+      "rx": "\\b(golang|go\\s+module)\\b"
+    },
+    {
+      "id": "rust",
+      "label": "Rust",
+      "color": "#fb923c",
+      "languages": [
+        "Rust"
+      ],
+      "rx": "\\b(rust|cargo|crates?\\.io)\\b"
+    },
+    {
+      "id": "java",
+      "label": "Java/JVM",
+      "color": "#f97316",
+      "languages": [
+        "Java",
+        "Kotlin",
+        "Scala"
+      ],
+      "rx": "\\b(java|kotlin|spring\\s*boot|jvm|gradle|maven)\\b"
+    },
+    {
+      "id": "docker",
+      "label": "Docker",
+      "color": "#0ea5e9",
+      "languages": [
+        "Dockerfile"
+      ],
+      "rx": "\\b(docker(?:-compose)?|container\\s+image)\\b"
+    },
+    {
+      "id": "shell",
+      "label": "Shell",
+      "color": "#94a3b8",
+      "languages": [
+        "Shell",
+        "PowerShell"
+      ],
+      "rx": "\\b(bash|zsh|fish\\s+shell|powershell)\\b"
+    }
+  ],
+  "tags": [
+    "open-source",
+    "self-hosted",
+    "roda-local",
+    "docker",
+    "gratuito",
+    "freemium",
+    "pago",
+    "mcp-server",
+    "agente-ia",
+    "cli",
+    "biblioteca",
+    "app-web",
+    "desktop",
+    "extensão",
+    "api",
+    "saas",
+    "curso-recurso"
+  ],
+  "tagGroups": {
+    "access": [
+      "open-source",
+      "self-hosted",
+      "roda-local",
+      "docker",
+      "gratuito",
+      "freemium",
+      "pago"
+    ],
+    "format": [
+      "mcp-server",
+      "agente-ia",
+      "cli",
+      "biblioteca",
+      "app-web",
+      "desktop",
+      "extensão",
+      "api",
+      "saas",
+      "curso-recurso"
+    ]
+  },
+  "tagRules": [
+    {
+      "id": "open-source",
+      "rx": "\\b(open[\\s-]source|foss|oss)\\b"
+    },
+    {
+      "id": "self-hosted",
+      "rx": "\\b(self[\\s-]?host(?:ed|ing)?|homelab|home\\s+server|coolify|dokploy|casaos|zimaos)\\b"
+    },
+    {
+      "id": "roda-local",
+      "rx": "\\b(local(?:ly|\\s+first|\\s+llm|\\s+ai|\\s+models?)?|offline[\\s-]first|ollama|vllm|llama\\.cpp|gguf|on[\\s-]device|roda\\s+local)\\b"
+    },
+    {
+      "id": "docker",
+      "rx": "\\b(docker(?:file|[\\s-]compose)?|container\\s+image|ghcr\\.io|dockerhub)\\b"
+    },
+    {
+      "id": "mcp-server",
+      "rx": "(@modelcontextprotocol|\\b(mcp[\\s-]?server|mcp[\\s-]?client|model\\s+context\\s+protocol|fastmcp|tool\\s+server)\\b)"
+    },
+    {
+      "id": "agente-ia",
+      "rx": "\\b(ai\\s+agents?|agentes?(?:\\s+de)?\\s+ia|coding\\s+agents?|autonomous\\s+agents?|multi[\\s-]agent|agentic)\\b"
+    },
+    {
+      "id": "cli",
+      "rx": "\\b(cli|command[\\s-]line(?:\\s+(?:tool|interface|app))?|terminal\\s+(?:tool|app|ui)|tui|npx\\s+)\\b"
+    },
+    {
+      "id": "biblioteca",
+      "rx": "\\b(library|biblioteca|sdk|package|pacote|framework|npm\\s+install|pip\\s+install|crates?\\.io)\\b"
+    },
+    {
+      "id": "curso-recurso",
+      "rx": "\\b(courses?|cursos?|tutorials?|workshops?|eventos?|events?|books?|livros?|roadmaps?|awesome[\\s-]list|treino\\s+de\\s+algoritmos|algorithm\\s+training)\\b"
+    }
+  ],
+  "radar": [
+    {
+      "id": "adotar",
+      "label": "Adotar",
+      "color": "#22c55e",
+      "description": "Usamos e recomendamos."
+    },
+    {
+      "id": "testar",
+      "label": "Testar",
+      "color": "#38bdf8",
+      "description": "Vale experimentar num projeto real."
+    },
+    {
+      "id": "avaliar",
+      "label": "Avaliar",
+      "color": "#facc15",
+      "description": "Promissora, ainda em observação."
+    },
+    {
+      "id": "evitar",
+      "label": "Evitar",
+      "color": "#f43f5e",
+      "description": "Abandonada, hype ou com ressalvas sérias."
+    }
+  ]
+}

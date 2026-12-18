@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# checkout local do tool-sommelier usado pelo workflow/scripts
+.sommelier

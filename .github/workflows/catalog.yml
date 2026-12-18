@@ -1,0 +1,79 @@
+name: Catálogo de ferramentas
+
+on:
+  issues:
+    types: [opened, edited, closed, reopened, labeled, unlabeled, deleted]
+  schedule:
+    # votos (reações) não disparam eventos: reconstrói diariamente às 08:15 UTC
+    - cron: "15 8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sommelier-comment:
+    if: >-
+      github.event_name == 'issues' &&
+      (github.event.action == 'opened' || github.event.action == 'edited') &&
+      contains(github.event.issue.labels.*.name, 'ferramenta')
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: ApenasGabs/tool-sommelier
+          path: .sommelier
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build tool-sommelier
+        working-directory: .sommelier
+        run: npm ci && npm run build
+      - name: Comentar avaliação
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          SOMMELIER_PATH: .sommelier
+        run: node scripts/sommelier-comment.mjs
+
+  build-catalog:
+    if: github.event_name != 'issues' || contains(github.event.issue.labels.*.name, 'ferramenta') || github.event.action == 'unlabeled'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: read
+    concurrency:
+      group: catalog-build
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: ApenasGabs/tool-sommelier
+          path: .sommelier
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build tool-sommelier
+        working-directory: .sommelier
+        run: npm ci && npm run build
+      - name: Gerar catálogo
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SOMMELIER_PATH: .sommelier
+        run: node scripts/build-catalog.mjs
+      - name: Commitar catálogo
+        run: |
+          if git diff --quiet -- src/data/catalog.json; then
+            echo "Sem mudanças no catálogo."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/catalog.json
+          git commit -m "chore(catalog): atualiza catálogo de ferramentas"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

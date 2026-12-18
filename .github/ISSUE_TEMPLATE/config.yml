@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📖 Como o devpedia funciona
+    url: https://github.com/ApenasGabs/devpedia#readme
+    about: Entenda a moderação, os votos e como as ferramentas entram no catálogo.
