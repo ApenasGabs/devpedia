@@ -23,12 +23,12 @@ const View = ({ route }: { route: Route }) => {
 const App = () => {
   const route = useHashRoute();
   return (
-    <div className="flex min-h-screen flex-col">
+    <div className="flex min-h-screen flex-col pb-14 md:pb-0">
       <a href="#conteudo" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-accent focus:px-3 focus:py-2 focus:text-ink">
         Pular para o conteúdo
       </a>
       <Header route={route} />
-      <main id="conteudo" className="mx-auto w-full max-w-6xl flex-1 px-4 pb-20">
+      <main id="conteudo" className="mx-auto w-full max-w-6xl flex-1 px-4 pb-16">
         <View route={route} />
       </main>
       <footer className="border-t border-line">
