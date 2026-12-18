@@ -34,6 +34,41 @@ export const QUICK_PRESETS: QuickPreset[] = [
   { id: "vale-testar", label: "Vale testar", patch: { radarRings: ["adotar", "testar"] } },
 ];
 
+type ArrayFilterKey = "categories" | "ecosystems" | "tags" | "verdicts" | "radarRings";
+const ARRAY_FILTER_KEYS: ArrayFilterKey[] = ["categories", "ecosystems", "tags", "verdicts", "radarRings"];
+
+export const isPresetActive = (filters: Filters, preset: QuickPreset): boolean =>
+  ARRAY_FILTER_KEYS.every((key) => {
+    const patchVals = preset.patch[key] as string[] | undefined;
+    if (!patchVals || patchVals.length === 0) return true;
+    const current = filters[key] as string[];
+    return patchVals.every((v) => current.includes(v));
+  });
+
+export const togglePreset = (filters: Filters, preset: QuickPreset): Filters => {
+  const active = isPresetActive(filters, preset);
+  const next = { ...filters };
+  for (const key of ARRAY_FILTER_KEYS) {
+    const patchVals = preset.patch[key] as string[] | undefined;
+    if (!patchVals || patchVals.length === 0) continue;
+    const current = filters[key] as string[];
+    if (active) {
+      (next[key] as string[]) = current.filter((v) => !patchVals.includes(v));
+    } else {
+      (next[key] as string[]) = [...new Set([...current, ...patchVals])];
+    }
+  }
+  return next;
+};
+
+export const countActiveFilters = (filters: Filters): number =>
+  (filters.query.trim() ? 1 : 0) +
+  filters.categories.length +
+  filters.ecosystems.length +
+  filters.tags.length +
+  filters.verdicts.length +
+  filters.radarRings.length;
+
 const fold = (s: string) =>
   s
     .normalize("NFD")

@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Tool } from "../types";
-import { EMPTY_FILTERS, QUICK_PRESETS, facetCounts, filterTools, safeHref, sortTools } from "./catalog";
+import { EMPTY_FILTERS, QUICK_PRESETS, countActiveFilters, facetCounts, filterTools, isPresetActive, safeHref, sortTools, togglePreset } from "./catalog";
 
 const tool = (over: Partial<Tool>): Tool => ({
   number: 1,
@@ -141,5 +141,16 @@ describe("helpers", () => {
     expect(safeHref("javascript:alert(1)")).toBeUndefined();
     expect(safeHref("https://ok.dev")).toBe("https://ok.dev/");
     expect(safeHref(null)).toBeUndefined();
+  });
+  it("alterna quick presets e conta filtros ativos", () => {
+    const iaMcp = QUICK_PRESETS.find((p) => p.id === "ia-mcp")!;
+    expect(isPresetActive(EMPTY_FILTERS, iaMcp)).toBe(false);
+    const applied = togglePreset(EMPTY_FILTERS, iaMcp);
+    expect(applied.categories).toEqual(["ai", "mcp"]);
+    expect(isPresetActive(applied, iaMcp)).toBe(true);
+    expect(countActiveFilters(applied)).toBe(2);
+    const removed = togglePreset(applied, iaMcp);
+    expect(removed.categories).toEqual([]);
+    expect(countActiveFilters({ ...EMPTY_FILTERS, query: "mcp", verdicts: ["green"] })).toBe(2);
   });
 });
