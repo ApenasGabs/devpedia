@@ -67,6 +67,17 @@ const parseList = (value) =>
 const countReactions = (groups, content) =>
   (groups ?? []).find((g) => g.content === content)?.users?.totalCount ?? 0;
 
+const parseAuthor = (author) => {
+  if (!author?.login || typeof author.login !== "string") return null;
+  const login = author.login.trim().slice(0, 60);
+  if (!login) return null;
+  return {
+    login,
+    avatarUrl: safeUrl(author.avatarUrl),
+    url: safeUrl(author.url),
+  };
+};
+
 export const slugify = (text) =>
   text
     .normalize("NFD")
@@ -108,6 +119,7 @@ export const parseIssue = (issue) => {
     alternatives: parseList(fields.alternatives),
     usage: clean(fields.usage),
     issueUrl: safeUrl(issue.url),
+    author: parseAuthor(issue.author),
     createdAt: issue.createdAt,
     updatedAt: issue.updatedAt,
     approved: labels.includes(APPROVED_LABEL),

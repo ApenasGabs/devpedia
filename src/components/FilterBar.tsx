@@ -1,4 +1,4 @@
-import { facetCounts, taxonomy } from "../lib/catalog";
+import { EMPTY_FILTERS, facetCounts, taxonomy } from "../lib/catalog";
 import type { Filters, Tool } from "../types";
 import { Chip } from "./ui";
 
@@ -47,7 +47,7 @@ const FilterBar = ({ tools, filters, onChange }: FilterBarProps) => {
         {active && (
           <button
             type="button"
-            onClick={() => onChange({ query: "", categories: [], ecosystems: [], tags: [] })}
+            onClick={() => onChange(EMPTY_FILTERS)}
             className="shrink-0 rounded-lg border border-line px-3 text-sm text-muted hover:text-fg"
           >
             Limpar

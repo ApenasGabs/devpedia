@@ -37,7 +37,9 @@ body:
         - Banco de dados & ORM
         - DevOps & Infra
         - Homelab & Self-host
-        - IA & LLM
+        - IA, LLMs & Agentes
+        - MCP & Servidores de Agentes
+        - Design, UI & Prototipação
         - Testes & Qualidade
         - Automação & Bots
         - Observabilidade & SRE
@@ -45,7 +47,7 @@ body:
         - Produtividade & DX
         - Mobile & PWA
         - Dados & Analytics
-        - Aprendizado & Docs
+        - Aprendizado, Cursos & Docs
     validations:
       required: true
   - type: checkboxes
@@ -56,14 +58,21 @@ body:
       options:
         - label: open-source
         - label: self-hosted
+        - label: roda-local
+        - label: docker
         - label: gratuito
         - label: freemium
         - label: pago
+        - label: mcp-server
+        - label: agente-ia
         - label: cli
         - label: biblioteca
+        - label: app-web
+        - label: desktop
         - label: extensão
-        - label: saas
         - label: api
+        - label: saas
+        - label: curso-recurso
   - type: input
     id: alternativas
     attributes:

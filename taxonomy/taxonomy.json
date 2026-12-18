@@ -29,13 +29,25 @@
       "id": "selfhost",
       "label": "Homelab & Self-host",
       "color": "#22d3ee",
-      "rx": "\\b(self-?host(?:ed|ing)?|homelab|home\\s+server|casaos|zimaos|tailscale|reverse\\s+proxy|nas)\\b"
+      "rx": "\\b(self-?host(?:ed|ing)?|homelab|home\\s+server|docker\\s+compose|coolify|dokploy|casaos|zimaos|proxmox|tailscale|reverse\\s+proxy|nas)\\b"
     },
     {
       "id": "ai",
-      "label": "IA & LLM",
+      "label": "IA, LLMs & Agentes",
       "color": "#c084fc",
-      "rx": "\\b(llm|gpt|openai|anthropic|claude|gemini|ollama|ai\\s+agents?|agentes?\\s+ia|rag|embeddings?|machine\\s+learning|mcp|model\\s+context\\s+protocol)\\b"
+      "rx": "\\b(llm|gpt|openai|anthropic|claude|gemini|ollama|vllm|llama\\.cpp|ai\\s+agents?|agentes?(?:\\s+de)?\\s+ia|coding\\s+agents?|rag|embeddings?|machine\\s+learning|skills?|multimodal|agentic)\\b"
+    },
+    {
+      "id": "mcp",
+      "label": "MCP & Servidores de Agentes",
+      "color": "#e879f9",
+      "rx": "(@modelcontextprotocol|\\b(mcp(?:\\s+servers?|\\s+clients?)?|model\\s+context\\s+protocol|fastmcp|tool\\s+servers?)\\b)"
+    },
+    {
+      "id": "design",
+      "label": "Design, UI & Prototipação",
+      "color": "#fb7185",
+      "rx": "\\b(penpot|figma|excalidraw|wirefram(?:e|ing)|design\\s+tokens?|prototip(?:ação|acao)|prototyping|ui/ux|icon(?:s|\\s+library)|ícones)\\b"
     },
     {
       "id": "testing",
@@ -81,9 +93,9 @@
     },
     {
       "id": "learning",
-      "label": "Aprendizado & Docs",
+      "label": "Aprendizado, Cursos & Docs",
       "color": "#fbbf24",
-      "rx": "\\b(learn(?:ing)?\\s+(?:to|resources?|path)|tutorials?|courses?|curso|roadmaps?|docs?\\s+generator|documentation\\s+(?:generator|site|framework)|awesome\\s+list|cheat\\s*sheets?|interview\\s+prep)\\b"
+      "rx": "\\b(learn(?:ing)?\\s+(?:to|resources?|path)|tutorials?|courses?|cursos?|eventos?|events?|books?|livros?|algorithm(?:s|\\s+training)?|treino\\s+de\\s+algoritmos|leetcode|competitive\\s+programming|roadmaps?|docs?\\s+generator|documentation\\s+(?:generator|site|framework)|awesome\\s+list|cheat\\s*sheets?|interview\\s+prep)\\b"
     }
   ],
   "ecosystems": [
@@ -174,14 +186,82 @@
   "tags": [
     "open-source",
     "self-hosted",
+    "roda-local",
+    "docker",
     "gratuito",
     "freemium",
     "pago",
+    "mcp-server",
+    "agente-ia",
     "cli",
     "biblioteca",
+    "app-web",
+    "desktop",
     "extensão",
+    "api",
     "saas",
-    "api"
+    "curso-recurso"
+  ],
+  "tagGroups": {
+    "access": [
+      "open-source",
+      "self-hosted",
+      "roda-local",
+      "docker",
+      "gratuito",
+      "freemium",
+      "pago"
+    ],
+    "format": [
+      "mcp-server",
+      "agente-ia",
+      "cli",
+      "biblioteca",
+      "app-web",
+      "desktop",
+      "extensão",
+      "api",
+      "saas",
+      "curso-recurso"
+    ]
+  },
+  "tagRules": [
+    {
+      "id": "open-source",
+      "rx": "\\b(open[\\s-]source|foss|oss)\\b"
+    },
+    {
+      "id": "self-hosted",
+      "rx": "\\b(self[\\s-]?host(?:ed|ing)?|homelab|home\\s+server|coolify|dokploy|casaos|zimaos)\\b"
+    },
+    {
+      "id": "roda-local",
+      "rx": "\\b(local(?:ly|\\s+first|\\s+llm|\\s+ai|\\s+models?)?|offline[\\s-]first|ollama|vllm|llama\\.cpp|gguf|on[\\s-]device|roda\\s+local)\\b"
+    },
+    {
+      "id": "docker",
+      "rx": "\\b(docker(?:file|[\\s-]compose)?|container\\s+image|ghcr\\.io|dockerhub)\\b"
+    },
+    {
+      "id": "mcp-server",
+      "rx": "(@modelcontextprotocol|\\b(mcp[\\s-]?server|mcp[\\s-]?client|model\\s+context\\s+protocol|fastmcp|tool\\s+server)\\b)"
+    },
+    {
+      "id": "agente-ia",
+      "rx": "\\b(ai\\s+agents?|agentes?(?:\\s+de)?\\s+ia|coding\\s+agents?|autonomous\\s+agents?|multi[\\s-]agent|agentic)\\b"
+    },
+    {
+      "id": "cli",
+      "rx": "\\b(cli|command[\\s-]line(?:\\s+(?:tool|interface|app))?|terminal\\s+(?:tool|app|ui)|tui|npx\\s+)\\b"
+    },
+    {
+      "id": "biblioteca",
+      "rx": "\\b(library|biblioteca|sdk|package|pacote|framework|npm\\s+install|pip\\s+install|crates?\\.io)\\b"
+    },
+    {
+      "id": "curso-recurso",
+      "rx": "\\b(courses?|cursos?|tutorials?|workshops?|eventos?|events?|books?|livros?|roadmaps?|awesome[\\s-]list|treino\\s+de\\s+algoritmos|algorithm\\s+training)\\b"
+    }
   ],
   "radar": [
     {

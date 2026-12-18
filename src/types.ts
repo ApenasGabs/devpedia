@@ -23,6 +23,12 @@ export interface SommelierEnrichment {
   verdictReasons: string[];
 }
 
+export interface ToolAuthor {
+  login: string;
+  avatarUrl: string | null;
+  url: string | null;
+}
+
 export interface Tool {
   number: number;
   slug: string;
@@ -35,6 +41,7 @@ export interface Tool {
   alternativeLinks: { name: string; slug: string | null }[];
   usage: string;
   issueUrl: string | null;
+  author?: ToolAuthor | null;
   createdAt: string;
   updatedAt: string;
   votes: { ups: number; downs: number; score: number };
@@ -80,12 +87,22 @@ export interface Taxonomy {
   categories: TaxonomyEntry[];
   ecosystems: TaxonomyEntry[];
   tags: string[];
+  tagGroups?: {
+    access: string[];
+    format: string[];
+  };
+  tagRules?: { id: string; rx: string }[];
   radar: (TaxonomyEntry & { id: RadarRing; description: string })[];
 }
+
+export type SortOption = "votes" | "health" | "stars" | "recent";
 
 export interface Filters {
   query: string;
   categories: string[];
   ecosystems: string[];
   tags: string[];
+  verdicts: VerdictLevel[];
+  radarRings: RadarRing[];
+  sort: SortOption;
 }

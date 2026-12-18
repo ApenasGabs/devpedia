@@ -28,10 +28,12 @@ export const buildComment = ({ tool, rendered, classification }) => {
   if (classification) {
     const cats = labelsOf(classification.categories, taxonomy.categories);
     const ecos = labelsOf(classification.ecosystems, taxonomy.ecosystems);
+    const tags = classification.tags ?? [];
     lines.push(
       "#### 🏷️ Classificação automática",
       `- **Categorias:** ${cats.length ? cats.join(", ") : "—"}`,
       `- **Ecossistemas:** ${ecos.length ? ecos.join(", ") : "—"}`,
+      `- **Tags:** ${tags.length ? tags.join(", ") : "—"}`,
     );
   }
   lines.push(

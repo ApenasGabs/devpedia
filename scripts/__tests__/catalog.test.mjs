@@ -70,6 +70,30 @@ describe("parseIssue", () => {
     expect(tool.radarLabel).toBe("adotar");
   });
 
+  it("extrai author com URLs validadas e aceita ausência de autor", () => {
+    const withAuthor = parseIssue(
+      issue({
+        author: {
+          login: "ApenasGabs",
+          avatarUrl: "https://avatars.githubusercontent.com/u/52265978",
+          url: "https://github.com/ApenasGabs",
+        },
+      }),
+    );
+    expect(withAuthor.author).toEqual({
+      login: "ApenasGabs",
+      avatarUrl: "https://avatars.githubusercontent.com/u/52265978",
+      url: "https://github.com/ApenasGabs",
+    });
+
+    const unsafeAuthor = parseIssue(
+      issue({ author: { login: "evil", avatarUrl: "javascript:alert(1)", url: "data:text/html,x" } }),
+    );
+    expect(unsafeAuthor.author).toEqual({ login: "evil", avatarUrl: null, url: null });
+
+    expect(parseIssue(issue()).author).toBeNull();
+  });
+
   it("rejeita link que não é http(s) e título padrão do template", () => {
     expect(parseIssue(issue({ body: body({ link: "javascript:alert(1)" }) }))).toBeNull();
     expect(parseIssue(issue({ title: "Nome da ferramenta" }))).toBeNull();
@@ -117,8 +141,56 @@ describe("classifier", () => {
   });
 
   it("funciona sem enriquecimento", () => {
-    const tool = parseIssue(issue({ body: body({ descricao: "_No response_", categoria: "Inexistente" }) }));
-    expect(classify(tool, null)).toEqual({ categories: [], ecosystems: [] });
+    const tool = parseIssue(issue({ body: body({ descricao: "_No response_", categoria: "Inexistente", tags: "" }) }));
+    expect(classify(tool, null)).toEqual({ categories: [], ecosystems: [], tags: [] });
+  });
+
+  it("classifica MCP server open-source self-hosted e mescla tags sem duplicatas", () => {
+    const tool = parseIssue(
+      issue({
+        title: "FastMCP Server",
+        body: body({
+          link: "https://github.com/example/fastmcp-server",
+          descricao: "MCP server self-hosted para agentes de IA.",
+          categoria: "MCP & Servidores de Agentes",
+          tags: "- [X] open-source",
+        }),
+      }),
+    );
+    const result = classify(tool, {
+      description: "Model Context Protocol tool server running via Docker Compose",
+      topics: ["mcp-server", "self-hosted", "ai-agents"],
+      language: "Python",
+      license: "Apache-2.0",
+      intro: "Deploy with Docker or FastMCP.",
+      features: ["Agente IA integration"],
+    });
+    expect(result.categories[0]).toBe("mcp");
+    expect(result.categories).toEqual(expect.arrayContaining(["mcp", "selfhost", "ai"]));
+    expect(result.ecosystems).toEqual(expect.arrayContaining(["python", "docker"]));
+    expect(result.tags).toEqual(expect.arrayContaining(["open-source", "mcp-server", "self-hosted", "docker", "agente-ia"]));
+    expect(result.tags.filter((t) => t === "open-source")).toHaveLength(1);
+  });
+
+  it("detecta open-source por licença OSI e ignora proprietário/NOASSERTION", () => {
+    const base = parseIssue(issue({ body: body({ descricao: "Ferramenta", categoria: "Produtividade & DX", tags: "" }) }));
+    expect(classify(base, { license: "MIT", topics: [] }).tags).toContain("open-source");
+    expect(classify(base, { license: "GPL-3.0", topics: [] }).tags).toContain("open-source");
+    expect(classify(base, { license: "NOASSERTION", topics: [] }).tags).not.toContain("open-source");
+    expect(classify(base, { license: null, topics: [] }).tags).not.toContain("open-source");
+  });
+
+  it("detecta roda-local (Ollama) e categoria design / curso-recurso", () => {
+    const localTool = parseIssue(issue({ body: body({ descricao: "Roda modelos locais com Ollama e llama.cpp", categoria: "IA, LLMs & Agentes", tags: "" }) }));
+    expect(classify(localTool, { topics: [] }).tags).toContain("roda-local");
+
+    const designTool = parseIssue(issue({ body: body({ descricao: "Prototipação e wireframe open-source como Penpot", categoria: "Frontend & UI", tags: "" }) }));
+    expect(classify(designTool, { topics: [] }).categories).toContain("design");
+
+    const courseTool = parseIssue(issue({ body: body({ descricao: "Plataforma de treino de algoritmos e cursos", categoria: "Aprendizado, Cursos & Docs", tags: "" }) }));
+    const courseRes = classify(courseTool, { topics: [] });
+    expect(courseRes.categories).toContain("learning");
+    expect(courseRes.tags).toContain("curso-recurso");
   });
 
   it("resolve radar: moderação > veredito > padrão", () => {
@@ -181,9 +253,10 @@ describe("sommelier-comment", () => {
     expect(buildComment({ tool: null })).toContain("Quase lá");
   });
   it("inclui classificação legível", () => {
-    const text = buildComment({ tool: {}, rendered: "ok", classification: { categories: ["database"], ecosystems: ["go"] } });
+    const text = buildComment({ tool: {}, rendered: "ok", classification: { categories: ["database"], ecosystems: ["go"], tags: ["open-source", "cli"] } });
     expect(text).toContain("Banco de dados & ORM");
     expect(text).toContain("Go");
+    expect(text).toContain("open-source, cli");
     expect(text).toContain("<!-- devpedia:sommelier -->");
   });
 });
@@ -191,9 +264,14 @@ describe("sommelier-comment", () => {
 describe("issue template", () => {
   it("dropdown de categorias e tags batem com a taxonomia", () => {
     const template = read("../../.github/ISSUE_TEMPLATE/sugerir-ferramenta.yml");
+    expect(taxonomy.categories).toHaveLength(16);
     for (const cat of taxonomy.categories) expect(template).toContain(`- ${cat.label}\n`);
     for (const tag of taxonomy.tags) expect(template).toContain(`- label: ${tag}\n`);
     const options = template.split("id: categoria")[1].split("validations")[0].match(/^\s+- .+$/gm);
     expect(options).toHaveLength(taxonomy.categories.length);
+    const checkboxes = template.split("id: tags")[1].split("id: alternativas")[0].match(/^\s+- label: .+$/gm);
+    expect(checkboxes).toHaveLength(taxonomy.tags.length);
+    const grouped = [...taxonomy.tagGroups.access, ...taxonomy.tagGroups.format];
+    expect(grouped).toEqual(taxonomy.tags);
   });
 });
