@@ -7,13 +7,16 @@ export type Route =
   | { view: "ferramenta"; slug: string };
 
 export const parseHash = (hash: string): Route => {
-  const [view = "", slug = ""] = hash.replace(/^#\/?/, "").split("/");
+  const [path = ""] = hash.replace(/^#\/?/, "").split("?");
+  const [view = "", slug = ""] = path.split("/");
   if (view === "grafo" || view === "radar") return { view };
   if (view === "ferramenta" && slug) return { view, slug: decodeURIComponent(slug) };
   return { view: "catalogo" };
 };
 
 export const toolHref = (slug: string) => `#/ferramenta/${encodeURIComponent(slug)}`;
+
+export const graphHref = (focusSlug?: string) => (focusSlug ? `#/grafo?focus=${encodeURIComponent(focusSlug)}` : "#/grafo");
 
 export const useHashRoute = (): Route => {
   const [route, setRoute] = useState(() => parseHash(window.location.hash));
