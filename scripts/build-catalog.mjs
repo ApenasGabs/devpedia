@@ -22,6 +22,7 @@ query($owner: String!, $name: String!, $labels: [String!], $cursor: String) {
       pageInfo { hasNextPage endCursor }
       nodes {
         number title body url createdAt updatedAt
+        author { login avatarUrl url }
         labels(first: 20) { nodes { name } }
         comments { totalCount }
         reactionGroups { content users { totalCount } }

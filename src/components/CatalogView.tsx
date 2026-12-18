@@ -22,7 +22,7 @@ const EmptyState = () => (
 
 const CatalogView = () => {
   const [filters, setFilters] = useState<Filters>(EMPTY_FILTERS);
-  const results = useMemo(() => sortTools(filterTools(catalog.tools, filters)), [filters]);
+  const results = useMemo(() => sortTools(filterTools(catalog.tools, filters), filters.sort), [filters]);
   const { stats } = catalog;
 
   return (
