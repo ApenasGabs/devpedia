@@ -9,6 +9,7 @@ const FIELD_BY_HEADING = {
   Tags: "tags",
   "Alternativas ou parecidas": "alternatives",
   "Como você usa ou por que recomenda": "usage",
+  "Sugerido por": "suggestedBy",
 };
 
 const NO_RESPONSE = "_No response_";
@@ -67,6 +68,23 @@ const parseList = (value) =>
 const countReactions = (groups, content) =>
   (groups ?? []).find((g) => g.content === content)?.users?.totalCount ?? 0;
 
+const GITHUB_LOGIN_RE = /^[a-z\d](?:[a-z\d]|-(?=[a-z\d])){0,38}$/i;
+
+const parseSuggestedBy = (value) => {
+  const text = clean(value);
+  if (!text) return null;
+  const urlMatch = text.match(/^(?:https?:\/\/)?(?:www\.)?github\.com\/([a-z\d-]+)\/?$/i);
+  const raw = urlMatch
+    ? urlMatch[1]
+    : text.replace(/^sugerido\s+por\s+/i, "").replace(/^@/, "").trim();
+  if (!GITHUB_LOGIN_RE.test(raw)) return null;
+  return {
+    login: raw,
+    avatarUrl: `https://github.com/${raw}.png`,
+    url: `https://github.com/${raw}`,
+  };
+};
+
 const parseAuthor = (author) => {
   if (!author?.login || typeof author.login !== "string") return null;
   const login = author.login.trim().slice(0, 60);
@@ -119,7 +137,7 @@ export const parseIssue = (issue) => {
     alternatives: parseList(fields.alternatives),
     usage: clean(fields.usage),
     issueUrl: safeUrl(issue.url),
-    author: parseAuthor(issue.author),
+    author: parseSuggestedBy(fields.suggestedBy) ?? parseAuthor(issue.author),
     createdAt: issue.createdAt,
     updatedAt: issue.updatedAt,
     approved: labels.includes(APPROVED_LABEL),

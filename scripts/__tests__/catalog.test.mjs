@@ -94,6 +94,50 @@ describe("parseIssue", () => {
     expect(parseIssue(issue()).author).toBeNull();
   });
 
+  it("prioriza Sugerido por @usuario-do-github sobre issue.author e faz fallback quando inválido", () => {
+    const botAuthor = {
+      login: "tool-sommelier[bot]",
+      avatarUrl: "https://avatars.githubusercontent.com/in/123",
+      url: "https://github.com/apps/tool-sommelier",
+    };
+
+    const withSuggested = parseIssue(
+      issue({
+        author: botAuthor,
+        body: `${body()}\n\n### Sugerido por\n\n@octo-cat`,
+      }),
+    );
+    expect(withSuggested.author).toEqual({
+      login: "octo-cat",
+      avatarUrl: "https://github.com/octo-cat.png",
+      url: "https://github.com/octo-cat",
+    });
+
+    const withUrl = parseIssue(
+      issue({
+        author: botAuthor,
+        body: `${body()}\n\n### Sugerido por\n\nhttps://github.com/ApenasGabs`,
+      }),
+    );
+    expect(withUrl.author?.login).toBe("ApenasGabs");
+
+    const withInvalid = parseIssue(
+      issue({
+        author: botAuthor,
+        body: `${body()}\n\n### Sugerido por\n\n../evil--user`,
+      }),
+    );
+    expect(withInvalid.author).toEqual(botAuthor);
+
+    const withNoResponse = parseIssue(
+      issue({
+        author: botAuthor,
+        body: `${body()}\n\n### Sugerido por\n\n_No response_`,
+      }),
+    );
+    expect(withNoResponse.author).toEqual(botAuthor);
+  });
+
   it("rejeita link que não é http(s) e título padrão do template", () => {
     expect(parseIssue(issue({ body: body({ link: "javascript:alert(1)" }) }))).toBeNull();
     expect(parseIssue(issue({ title: "Nome da ferramenta" }))).toBeNull();
