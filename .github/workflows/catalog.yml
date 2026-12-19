@@ -21,9 +21,20 @@ jobs:
     permissions:
       issues: write
     steps:
+      - name: Verificar credenciais do GitHub App
+        id: check-app
+        env:
+          APP_ID: ${{ secrets.SOMMELIER_APP_ID }}
+          APP_KEY: ${{ secrets.SOMMELIER_APP_PRIVATE_KEY }}
+        run: |
+          if [ -n "$APP_ID" ] && [ -n "$APP_KEY" ]; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+          fi
       - name: Gerar token do tool-sommelier[bot]
         id: app-token
-        if: ${{ secrets.SOMMELIER_APP_ID != '' && secrets.SOMMELIER_APP_PRIVATE_KEY != '' }}
+        if: steps.check-app.outputs.enabled == 'true'
         uses: actions/create-github-app-token@v2
         with:
           app-id: ${{ secrets.SOMMELIER_APP_ID }}
@@ -56,9 +67,20 @@ jobs:
       group: catalog-build
       cancel-in-progress: false
     steps:
+      - name: Verificar credenciais do GitHub App
+        id: check-app
+        env:
+          APP_ID: ${{ secrets.SOMMELIER_APP_ID }}
+          APP_KEY: ${{ secrets.SOMMELIER_APP_PRIVATE_KEY }}
+        run: |
+          if [ -n "$APP_ID" ] && [ -n "$APP_KEY" ]; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+          fi
       - name: Gerar token do tool-sommelier[bot]
         id: app-token
-        if: ${{ secrets.SOMMELIER_APP_ID != '' && secrets.SOMMELIER_APP_PRIVATE_KEY != '' }}
+        if: steps.check-app.outputs.enabled == 'true'
         uses: actions/create-github-app-token@v2
         with:
           app-id: ${{ secrets.SOMMELIER_APP_ID }}
