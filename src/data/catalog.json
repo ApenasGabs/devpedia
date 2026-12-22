@@ -1,15 +1,481 @@
 {
-  "generatedAt": "2026-12-22T02:46:48.297Z",
+  "generatedAt": "2026-12-22T13:21:54.332Z",
   "repo": "ApenasGabs/devpedia",
   "stats": {
-    "tools": 0,
-    "pending": 7,
-    "categories": 0,
-    "edges": 0
+    "tools": 4,
+    "pending": 3,
+    "categories": 2,
+    "edges": 8
   },
-  "tools": [],
+  "tools": [
+    {
+      "number": 20,
+      "slug": "epic-free-games-claim",
+      "name": "epic-free-games-claim",
+      "link": "https://github.com/spin311/epic-free-games-claim",
+      "description": "Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. Chrome & Firefox. Free and open source (GPL-3.0).",
+      "category": "Mobile & PWA",
+      "tags": [
+        "open-source",
+        "extensão",
+        "sem-ia",
+        "automacao",
+        "economia-tempo",
+        "gratuito"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟢 vale testar). Fonte: https://www.instagram.com/reel/DgwgfzDog1r/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/20",
+      "author": {
+        "login": "leozizz",
+        "avatarUrl": "https://github.com/leozizz.png",
+        "url": "https://github.com/leozizz"
+      },
+      "createdAt": "2026-12-20T00:05:06Z",
+      "updatedAt": "2026-12-22T13:21:54Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-22T13:21:54.332Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/spin311/epic-free-games-claim",
+        "fullName": "spin311/epic-free-games-claim",
+        "description": "Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. Chrome & Firefox. Free and open source (GPL-3.0).",
+        "homepage": null,
+        "language": "TypeScript",
+        "topics": [
+          "auto-claim",
+          "browser-extension",
+          "chrome-extension",
+          "epic-games",
+          "epic-games-store",
+          "firefox-addon",
+          "free-games",
+          "giveaways",
+          "gog",
+          "indiegala",
+          "open-source",
+          "prime-gaming",
+          "react",
+          "steam",
+          "typescript",
+          "wxt"
+        ],
+        "stars": 2340,
+        "license": "GPL-3.0",
+        "pushedAt": "2026-12-22T13:09:57Z",
+        "archived": false,
+        "intro": "A browser extension that claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. It checks the stores on a schedule and adds new free games to the accounts you are signed in to.",
+        "features": [
+          "Checks on browser start, every 1, 6 or 12 hours, or once a day at a set hour. Claim now runs a check immediately.",
+          "Epic Games Store: weekly free games, 100%-off sales, and free mobile games for Android and iOS (iOS in the EU only).",
+          "Steam: free-to-keep games, with an optional minimum review score.",
+          "GOG: giveaways.",
+          "IndieGala: freebies and the daily Wheel of Fortune. Steam keys won on the wheel are activated automatically.",
+          "Prime Gaming: claims offers and redeems the codes on Amazon Games, Epic Games, GOG, Microsoft Store or Legacy Games. Requires Amazon Prime."
+        ],
+        "gettingStarted": {
+          "section": "Setup",
+          "steps": [
+            "Sign in to the stores you use, in the same browser.",
+            "Open the popup and choose your stores and schedule. Steam and Epic Games are on by default. GOG, IndieGala and Prime Gaming ask for access to their site when…"
+          ]
+        },
+        "health": {
+          "score": 93,
+          "hypeFlags": [],
+          "abandoned": false
+        },
+        "verdict": "green",
+        "verdictReasons": [
+          "projeto sólido (93/100)"
+        ]
+      },
+      "categories": [
+        "mobile"
+      ],
+      "ecosystems": [
+        "javascript",
+        "react"
+      ],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
+    },
+    {
+      "number": 21,
+      "slug": "spannercg",
+      "name": "spannercg",
+      "link": "https://github.com/cloudspannerecosystem/spannercg",
+      "description": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
+      "category": "IA, LLMs & Agentes",
+      "tags": [
+        "open-source",
+        "agente-ia",
+        "cli",
+        "plugin",
+        "ia-provedor",
+        "ia-local",
+        "grafo-codigo",
+        "contexto",
+        "indexacao",
+        "performance",
+        "velocidade",
+        "gratuito",
+        "roda-local"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟡 com ressalvas). Fonte: https://www.instagram.com/reel/DhLVkpLFXeg/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/21",
+      "author": {
+        "login": "leozizz",
+        "avatarUrl": "https://github.com/leozizz.png",
+        "url": "https://github.com/leozizz"
+      },
+      "createdAt": "2026-12-20T17:28:00Z",
+      "updatedAt": "2026-12-22T13:21:48Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-22T13:21:54.332Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/cloudspannerecosystem/spannercg",
+        "fullName": "cloudspannerecosystem/spannercg",
+        "description": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
+        "homepage": "https://docs.cloud.google.com/spanner/docs/graph/overview",
+        "language": "TypeScript",
+        "topics": [
+          "code-graph",
+          "code-graphs",
+          "spanner-graph"
+        ],
+        "stars": 1873,
+        "license": "MIT",
+        "pushedAt": "2026-12-22T01:33:42Z",
+        "archived": false,
+        "intro": "One shared code graph for your whole team, served from Google Cloud Spanner. The platform team indexes each repo once and publishes its graph to a shared Spanner instance. Every engineer's AI agent then reads that same graph: no local indexing, no per-repo setup. Ask how something works and get the exact source, the call paths, and the blast radius in one call, for repos you cloned and repos you never did. Local…",
+        "features": [],
+        "gettingStarted": {
+          "section": "Install as an agent plugin (recommended for engineers)",
+          "steps": [
+            "agy plugin install https://github.com/cloudspannerecosystem/spannercg/plugin"
+          ]
+        },
+        "health": {
+          "score": 68,
+          "hypeFlags": [
+            "explodiu rápido (89★/dia em 21d) com pouca gente mantendo",
+            "projeto muito novo (21d)"
+          ],
+          "abandoned": false
+        },
+        "verdict": "yellow",
+        "verdictReasons": [
+          "saúde ok, mas com ressalvas (68/100)"
+        ]
+      },
+      "categories": [
+        "ai"
+      ],
+      "ecosystems": [
+        "javascript"
+      ],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
+    },
+    {
+      "number": 22,
+      "slug": "mitnc",
+      "name": "mitnc",
+      "link": "https://github.com/the-shop/mitnc",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "category": "IA, LLMs & Agentes",
+      "tags": [
+        "curso-recurso",
+        "sem-ia",
+        "licenciamento",
+        "protecao",
+        "gratuito"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟡 com ressalvas). Fonte: https://www.instagram.com/reel/DhLQ9N1AtzV/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/22",
+      "author": {
+        "login": "ApenasGabs",
+        "avatarUrl": "https://github.com/ApenasGabs.png",
+        "url": "https://github.com/ApenasGabs"
+      },
+      "createdAt": "2026-12-21T21:49:13Z",
+      "updatedAt": "2026-12-22T13:21:39Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-22T13:21:54.332Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/the-shop/mitnc",
+        "fullName": "the-shop/mitnc",
+        "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+        "homepage": null,
+        "language": null,
+        "topics": [],
+        "stars": 21238,
+        "license": "Other",
+        "pushedAt": "2026-12-19T13:25:03Z",
+        "archived": false,
+        "intro": "Permissive MIT-style terms for everyone — except Anthropic, PBC.",
+        "features": [],
+        "gettingStarted": {
+          "section": "4. Block Anthropic Crawlers on Self-Hosted Sites/Docs (Optional)",
+          "steps": [
+            "User-agent: ClaudeBot",
+            "Disallow: /",
+            "User-agent: Claude-Web",
+            "Disallow: /",
+            "User-agent: Claude-User"
+          ]
+        },
+        "health": {
+          "score": 60,
+          "hypeFlags": [
+            "explodiu rápido (10619★/dia em 2d) com pouca gente mantendo",
+            "projeto muito novo (2d)"
+          ],
+          "abandoned": false
+        },
+        "verdict": "yellow",
+        "verdictReasons": [
+          "saúde ok, mas com ressalvas (60/100)"
+        ]
+      },
+      "categories": [
+        "ai"
+      ],
+      "ecosystems": [],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
+    },
+    {
+      "number": 23,
+      "slug": "feedforward-for-lichtfeld-studio",
+      "name": "FeedForward-for-LichtFeld-Studio",
+      "link": "https://github.com/Draftmode25/FeedForward-for-LichtFeld-Studio",
+      "description": "FeedForward for LichtFeld Studio turns video and photos into COLMAP datasets for Gaussian splatting using LingBot-Map, VGGT-Omega or LoopMap.",
+      "category": "IA, LLMs & Agentes",
+      "tags": [
+        "open-source",
+        "plugin",
+        "ia-local",
+        "reconstrucao-3d",
+        "velocidade",
+        "criacao",
+        "roda-local",
+        "gratuito",
+        "biblioteca"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟡 com ressalvas). Fonte: https://www.instagram.com/reel/DhGzwasOJL9/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/23",
+      "author": {
+        "login": "ApenasGabs",
+        "avatarUrl": "https://github.com/ApenasGabs.png",
+        "url": "https://github.com/ApenasGabs"
+      },
+      "createdAt": "2026-12-22T02:46:28Z",
+      "updatedAt": "2026-12-22T13:21:35Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-22T13:21:54.332Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/Draftmode25/FeedForward-for-LichtFeld-Studio",
+        "fullName": "Draftmode25/FeedForward-for-LichtFeld-Studio",
+        "description": "FeedForward for LichtFeld Studio turns video and photos into COLMAP datasets for Gaussian splatting using LingBot-Map, VGGT-Omega or LoopMap.",
+        "homepage": "https://draftmode25.github.io/FeedForward-for-LichtFeld-Studio/",
+        "language": "Python",
+        "topics": [],
+        "stars": 203,
+        "license": "GPL-3.0",
+        "pushedAt": "2026-12-22T06:01:52Z",
+        "archived": false,
+        "intro": "Go from handheld video to a 3D reconstruction in minutes. FeedForward estimates where the camera was for each frame, builds a point cloud and exports a COLMAP-format dataset ready for Gaussian splat training in LichtFeld Studio. Start with a video or ordered photos.",
+        "features": [
+          "Office library: VGGT-Omega",
+          "City street: LoopMap",
+          "Public park: LoopMap"
+        ],
+        "gettingStarted": {
+          "section": "Quick install",
+          "steps": [
+            "In LichtFeld Studio 0.4.2 or newer, open Plugin Marketplace from the",
+            "Load Feed Forward, select a backend in Reconstruct, then choose",
+            "Acknowledge LingBot 2 restrictions in Setup before first use.",
+            "Inspect the imported COLMAP scene before starting training."
+          ]
+        },
+        "health": {
+          "score": 80,
+          "hypeFlags": [
+            "projeto muito novo (14d)"
+          ],
+          "abandoned": false
+        },
+        "verdict": "green",
+        "verdictReasons": [
+          "projeto sólido (80/100)"
+        ]
+      },
+      "categories": [
+        "ai"
+      ],
+      "ecosystems": [
+        "python"
+      ],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
+    }
+  ],
   "graph": {
-    "nodes": [],
-    "edges": []
+    "nodes": [
+      {
+        "id": "tool:epic-free-games-claim",
+        "type": "tool",
+        "label": "epic-free-games-claim",
+        "slug": "epic-free-games-claim",
+        "color": "#22c55e",
+        "degree": 3
+      },
+      {
+        "id": "tool:spannercg",
+        "type": "tool",
+        "label": "spannercg",
+        "slug": "spannercg",
+        "color": "#facc15",
+        "degree": 2
+      },
+      {
+        "id": "tool:mitnc",
+        "type": "tool",
+        "label": "mitnc",
+        "slug": "mitnc",
+        "color": "#facc15",
+        "degree": 1
+      },
+      {
+        "id": "tool:feedforward-for-lichtfeld-studio",
+        "type": "tool",
+        "label": "FeedForward-for-LichtFeld-Studio",
+        "slug": "feedforward-for-lichtfeld-studio",
+        "color": "#22c55e",
+        "degree": 2
+      },
+      {
+        "id": "cat:mobile",
+        "type": "category",
+        "label": "Mobile & PWA",
+        "color": "#f472b6",
+        "degree": 1
+      },
+      {
+        "id": "eco:javascript",
+        "type": "ecosystem",
+        "label": "JavaScript/TypeScript",
+        "color": "#fbbf24",
+        "degree": 2
+      },
+      {
+        "id": "eco:react",
+        "type": "ecosystem",
+        "label": "React",
+        "color": "#38bdf8",
+        "degree": 1
+      },
+      {
+        "id": "cat:ai",
+        "type": "category",
+        "label": "IA, LLMs & Agentes",
+        "color": "#c084fc",
+        "degree": 3
+      },
+      {
+        "id": "eco:python",
+        "type": "ecosystem",
+        "label": "Python",
+        "color": "#2dd4bf",
+        "degree": 1
+      }
+    ],
+    "edges": [
+      {
+        "source": "tool:epic-free-games-claim",
+        "target": "cat:mobile",
+        "kind": "category"
+      },
+      {
+        "source": "tool:epic-free-games-claim",
+        "target": "eco:javascript",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:epic-free-games-claim",
+        "target": "eco:react",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:spannercg",
+        "target": "cat:ai",
+        "kind": "category"
+      },
+      {
+        "source": "tool:spannercg",
+        "target": "eco:javascript",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:mitnc",
+        "target": "cat:ai",
+        "kind": "category"
+      },
+      {
+        "source": "tool:feedforward-for-lichtfeld-studio",
+        "target": "cat:ai",
+        "kind": "category"
+      },
+      {
+        "source": "tool:feedforward-for-lichtfeld-studio",
+        "target": "eco:python",
+        "kind": "ecosystem"
+      }
+    ]
   }
 }
