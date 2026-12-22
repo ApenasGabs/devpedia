@@ -1,13 +1,293 @@
 {
-  "generatedAt": "2026-12-22T13:21:54.332Z",
+  "generatedAt": "2026-12-22T13:22:25.654Z",
   "repo": "ApenasGabs/devpedia",
   "stats": {
-    "tools": 4,
-    "pending": 3,
-    "categories": 2,
-    "edges": 8
+    "tools": 7,
+    "pending": 0,
+    "categories": 5,
+    "edges": 15
   },
   "tools": [
+    {
+      "number": 15,
+      "slug": "cheip-os",
+      "name": "cheip-os",
+      "link": "https://github.com/cheipstudio-cmyk/cheip-os",
+      "description": "Recycle your old phone. An OS in Rust on mainline Linux and postmarketOS for phones and tablets that stopped getting updates.",
+      "category": "Mobile & PWA",
+      "tags": [
+        "sistema-operacional",
+        "sem-ia",
+        "sistema",
+        "reuso",
+        "open-source"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟡 com ressalvas). Fonte: https://www.instagram.com/reel/DglPiTsTjuH/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/15",
+      "author": {
+        "login": "ApenasGabs",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/52265978?u=7b58f3ab40ddbb39d63a847bcd4d609c0277601d&v=4",
+        "url": "https://github.com/ApenasGabs"
+      },
+      "createdAt": "2026-12-19T21:38:43Z",
+      "updatedAt": "2026-12-22T13:22:09Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 1,
+      "sommelier": {
+        "evaluatedAt": "2026-12-22T13:22:25.654Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/cheipstudio-cmyk/cheip-os",
+        "fullName": "cheipstudio-cmyk/cheip-os",
+        "description": "Recycle your old phone. An OS in Rust on mainline Linux and postmarketOS for phones and tablets that stopped getting updates.",
+        "homepage": "https://cheipstudio-cmyk.github.io/cheip-os/",
+        "language": "Rust",
+        "topics": [
+          "e-waste",
+          "lumia",
+          "mainline-linux",
+          "mobile-linux",
+          "operating-system",
+          "postmarketos",
+          "rust",
+          "slint",
+          "wayland",
+          "windows-phone"
+        ],
+        "stars": 1436,
+        "license": "GPL-3.0",
+        "pushedAt": "2026-12-11T18:35:32Z",
+        "archived": false,
+        "intro": "Cheip OS is made by one developer in his spare time. A donation pays for test phones and keeps old devices out of the bin.",
+        "features": [
+          "A real Linux. The mainline kernel instead of a vendor kernel frozen years ago, with updates that keep coming over Wi-Fi.",
+          "Fast on 1 GB. The home screen and the everyday apps are written in Rust and drawn on the GPU.",
+          "Android and Linux apps. One Store with three shelves: Android apps through Waydroid (Aurora Store, F-Droid, VLC, NewPipe), Linux apps…",
+          "Yours. Eleven wallpapers, four icon styles, light and dark, widgets you move like apps, a home grid of 4, 3 or 2 columns.",
+          "Calm and private. Detox turns the home quiet. No account, no ads, no analytics."
+        ],
+        "gettingStarted": null,
+        "health": {
+          "score": 97,
+          "hypeFlags": [
+            "projeto muito novo (26d)"
+          ],
+          "abandoned": false
+        },
+        "verdict": "green",
+        "verdictReasons": [
+          "projeto sólido (97/100)"
+        ]
+      },
+      "categories": [
+        "mobile",
+        "testing",
+        "data"
+      ],
+      "ecosystems": [
+        "rust"
+      ],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
+    },
+    {
+      "number": 18,
+      "slug": "voxcpm",
+      "name": "VoxCPM",
+      "link": "https://github.com/OpenBMB/VoxCPM",
+      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "category": "IA, LLMs & Agentes",
+      "tags": [
+        "open-source",
+        "cli",
+        "biblioteca",
+        "api",
+        "app-web",
+        "ia-local",
+        "sintese-voz",
+        "criacao",
+        "precisao",
+        "roda-local",
+        "gratuito"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟡 com ressalvas). Fonte: https://www.instagram.com/reel/Dg-S2KHRhEZ/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/18",
+      "author": {
+        "login": "ApenasGabs",
+        "avatarUrl": "https://github.com/ApenasGabs.png",
+        "url": "https://github.com/ApenasGabs"
+      },
+      "createdAt": "2026-12-19T22:50:56Z",
+      "updatedAt": "2026-12-22T13:22:06Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-22T13:22:25.654Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/OpenBMB/VoxCPM",
+        "fullName": "OpenBMB/VoxCPM",
+        "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+        "homepage": "https://voxcpm.com",
+        "language": "Python",
+        "topics": [
+          "audio",
+          "deeplearning",
+          "minicpm",
+          "multilingual",
+          "python",
+          "pytorch",
+          "speech",
+          "speech-synthesis",
+          "text-to-speech",
+          "tts",
+          "tts-model",
+          "voice-cloning",
+          "voice-design",
+          "voxcpm"
+        ],
+        "stars": 44439,
+        "license": "Apache-2.0",
+        "pushedAt": "2026-11-09T07:36:59Z",
+        "archived": false,
+        "intro": "👋 Join our community for discussion and support!",
+        "features": [
+          "🌍 30-Language Multilingual — Input text in any of the 30 supported languages and synthesize directly, no language tag needed",
+          "🎨 Voice Design — Create a brand-new voice from a natural-language description alone (gender, age, tone, emotion, pace …), no reference…",
+          "🎛️ Controllable Cloning — Clone any voice from a short reference clip, with optional style guidance to steer emotion, pace, and…",
+          "🎙️ Ultimate Cloning — Reproduce every vocal nuance: provide both reference audio and its transcript, and the model continues seamlessly…",
+          "🔊 48kHz High-Quality Audio — Accepts 16kHz reference audio and directly outputs 48kHz studio-quality audio via AudioVAE V2's asymmetric…",
+          "🧠 Context-Aware Synthesis — Automatically infers appropriate prosody and expressiveness from text content"
+        ],
+        "gettingStarted": {
+          "section": "Installation",
+          "steps": [
+            "pip install voxcpm"
+          ]
+        },
+        "health": {
+          "score": 83,
+          "hypeFlags": [],
+          "abandoned": false
+        },
+        "verdict": "green",
+        "verdictReasons": [
+          "projeto sólido (83/100)"
+        ]
+      },
+      "categories": [
+        "ai"
+      ],
+      "ecosystems": [
+        "python"
+      ],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
+    },
+    {
+      "number": 19,
+      "slug": "homelab-diagram",
+      "name": "homelab-diagram",
+      "link": "https://github.com/Goblinmine/homelab-diagram",
+      "description": "Browser editor for homelab network diagrams that knows switch ports, VLANs, servers and VMs. Describe your lab or let an AI do it, then fine-tune by drag and drop. C#/Blazor.",
+      "category": "Homelab & Self-host",
+      "tags": [
+        "open-source",
+        "self-hosted",
+        "app-web",
+        "desktop",
+        "mcp-server",
+        "visualizacao",
+        "produtividade",
+        "organizacao",
+        "docker"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟡 com ressalvas). Fonte: https://www.instagram.com/reel/DhDOIp4Pz5T/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/19",
+      "author": {
+        "login": "ApenasGabs",
+        "avatarUrl": "https://github.com/ApenasGabs.png",
+        "url": "https://github.com/ApenasGabs"
+      },
+      "createdAt": "2026-12-19T23:31:32Z",
+      "updatedAt": "2026-12-22T13:22:21Z",
+      "votes": {
+        "ups": 1,
+        "downs": 0,
+        "score": 1
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-22T13:22:25.654Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/Goblinmine/homelab-diagram",
+        "fullName": "Goblinmine/homelab-diagram",
+        "description": "Browser editor for homelab network diagrams that knows switch ports, VLANs, servers and VMs. Describe your lab or let an AI do it, then fine-tune by drag and drop. C#/Blazor.",
+        "homepage": "https://goblinmine.github.io/homelab-diagram/",
+        "language": "C#",
+        "topics": [
+          "blazor",
+          "blazor-webassembly",
+          "csharp",
+          "diagram-editor",
+          "dotnet",
+          "homelab",
+          "network-diagram",
+          "network-documentation",
+          "proxmox",
+          "self-hosted",
+          "vlan"
+        ],
+        "stars": 3503,
+        "license": "MIT",
+        "pushedAt": "2026-12-21T21:28:26Z",
+        "archived": false,
+        "intro": "Network diagrams for your homelab that know what a switch port, a VLAN and a Proxmox container are.",
+        "features": [],
+        "gettingStarted": {
+          "section": "Self-host with Docker",
+          "steps": [
+            "docker run -d --name homelab-diagram -p 8080:8080 --restart unless-stopped ghcr.io/goblinmine/homelab-diagram:latest"
+          ]
+        },
+        "health": {
+          "score": 90,
+          "hypeFlags": [],
+          "abandoned": false
+        },
+        "verdict": "green",
+        "verdictReasons": [
+          "projeto sólido (90/100)"
+        ]
+      },
+      "categories": [
+        "selfhost"
+      ],
+      "ecosystems": [],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
+    },
     {
       "number": 20,
       "slug": "epic-free-games-claim",
@@ -140,7 +420,7 @@
         "url": "https://github.com/leozizz"
       },
       "createdAt": "2026-12-20T17:28:00Z",
-      "updatedAt": "2026-12-22T13:21:48Z",
+      "updatedAt": "2026-12-22T13:22:13Z",
       "votes": {
         "ups": 0,
         "downs": 0,
@@ -221,7 +501,7 @@
         "url": "https://github.com/ApenasGabs"
       },
       "createdAt": "2026-12-21T21:49:13Z",
-      "updatedAt": "2026-12-22T13:21:39Z",
+      "updatedAt": "2026-12-22T13:22:04Z",
       "votes": {
         "ups": 0,
         "downs": 0,
@@ -304,7 +584,7 @@
         "url": "https://github.com/ApenasGabs"
       },
       "createdAt": "2026-12-22T02:46:28Z",
-      "updatedAt": "2026-12-22T13:21:35Z",
+      "updatedAt": "2026-12-22T13:22:00Z",
       "votes": {
         "ups": 0,
         "downs": 0,
@@ -368,6 +648,30 @@
   "graph": {
     "nodes": [
       {
+        "id": "tool:cheip-os",
+        "type": "tool",
+        "label": "cheip-os",
+        "slug": "cheip-os",
+        "color": "#22c55e",
+        "degree": 4
+      },
+      {
+        "id": "tool:voxcpm",
+        "type": "tool",
+        "label": "VoxCPM",
+        "slug": "voxcpm",
+        "color": "#22c55e",
+        "degree": 2
+      },
+      {
+        "id": "tool:homelab-diagram",
+        "type": "tool",
+        "label": "homelab-diagram",
+        "slug": "homelab-diagram",
+        "color": "#22c55e",
+        "degree": 1
+      },
+      {
         "id": "tool:epic-free-games-claim",
         "type": "tool",
         "label": "epic-free-games-claim",
@@ -404,6 +708,48 @@
         "type": "category",
         "label": "Mobile & PWA",
         "color": "#f472b6",
+        "degree": 2
+      },
+      {
+        "id": "cat:testing",
+        "type": "category",
+        "label": "Testes & Qualidade",
+        "color": "#facc15",
+        "degree": 1
+      },
+      {
+        "id": "cat:data",
+        "type": "category",
+        "label": "Dados & Analytics",
+        "color": "#34d399",
+        "degree": 1
+      },
+      {
+        "id": "eco:rust",
+        "type": "ecosystem",
+        "label": "Rust",
+        "color": "#fb923c",
+        "degree": 1
+      },
+      {
+        "id": "cat:ai",
+        "type": "category",
+        "label": "IA, LLMs & Agentes",
+        "color": "#c084fc",
+        "degree": 4
+      },
+      {
+        "id": "eco:python",
+        "type": "ecosystem",
+        "label": "Python",
+        "color": "#2dd4bf",
+        "degree": 2
+      },
+      {
+        "id": "cat:selfhost",
+        "type": "category",
+        "label": "Homelab & Self-host",
+        "color": "#22d3ee",
         "degree": 1
       },
       {
@@ -419,23 +765,44 @@
         "label": "React",
         "color": "#38bdf8",
         "degree": 1
-      },
-      {
-        "id": "cat:ai",
-        "type": "category",
-        "label": "IA, LLMs & Agentes",
-        "color": "#c084fc",
-        "degree": 3
-      },
-      {
-        "id": "eco:python",
-        "type": "ecosystem",
-        "label": "Python",
-        "color": "#2dd4bf",
-        "degree": 1
       }
     ],
     "edges": [
+      {
+        "source": "tool:cheip-os",
+        "target": "cat:mobile",
+        "kind": "category"
+      },
+      {
+        "source": "tool:cheip-os",
+        "target": "cat:testing",
+        "kind": "category"
+      },
+      {
+        "source": "tool:cheip-os",
+        "target": "cat:data",
+        "kind": "category"
+      },
+      {
+        "source": "tool:cheip-os",
+        "target": "eco:rust",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:voxcpm",
+        "target": "cat:ai",
+        "kind": "category"
+      },
+      {
+        "source": "tool:voxcpm",
+        "target": "eco:python",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:homelab-diagram",
+        "target": "cat:selfhost",
+        "kind": "category"
+      },
       {
         "source": "tool:epic-free-games-claim",
         "target": "cat:mobile",
