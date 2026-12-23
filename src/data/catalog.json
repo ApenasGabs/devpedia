@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-23T16:00:09.413Z",
+  "generatedAt": "2026-12-23T16:05:32.392Z",
   "repo": "ApenasGabs/devpedia",
   "stats": {
-    "tools": 7,
-    "pending": 3,
+    "tools": 10,
+    "pending": 0,
     "categories": 5,
-    "edges": 15
+    "edges": 21
   },
   "tools": [
     {
@@ -643,6 +643,271 @@
         "source": "moderação"
       },
       "alternativeLinks": []
+    },
+    {
+      "number": 24,
+      "slug": "codex",
+      "name": "codex",
+      "link": "https://github.com/openai/codex",
+      "description": "Coding agent that runs in your terminal",
+      "category": "IA, LLMs & Agentes",
+      "tags": [
+        "open-source",
+        "agente-ia",
+        "cli",
+        "plugin",
+        "desktop",
+        "ia-hibrida",
+        "contexto",
+        "codigo",
+        "criacao",
+        "produtividade",
+        "roda-local",
+        "pago"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟡 com ressalvas). Fonte: https://www.instagram.com/reel/DhPkSKGvwBD/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/24",
+      "author": {
+        "login": "leozizz",
+        "avatarUrl": "https://github.com/leozizz.png",
+        "url": "https://github.com/leozizz"
+      },
+      "createdAt": "2026-12-23T12:58:32Z",
+      "updatedAt": "2026-12-23T16:05:12Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-23T16:05:32.392Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/openai/codex",
+        "fullName": "openai/codex",
+        "description": "Coding agent that runs in your terminal",
+        "homepage": null,
+        "language": "Rust",
+        "topics": [],
+        "stars": 139783,
+        "license": "Apache-2.0",
+        "pushedAt": "2026-12-23T15:14:28Z",
+        "archived": false,
+        "intro": "Codex CLI is a coding agent from OpenAI that runs locally on your computer.",
+        "features": [],
+        "gettingStarted": {
+          "section": "Installing and running Codex CLI",
+          "steps": [
+            "curl -fsSL https://chatgpt.com/codex/install.sh | sh"
+          ]
+        },
+        "health": {
+          "score": 95,
+          "hypeFlags": [],
+          "abandoned": false
+        },
+        "verdict": "green",
+        "verdictReasons": [
+          "projeto sólido (95/100)"
+        ]
+      },
+      "categories": [
+        "ai"
+      ],
+      "ecosystems": [
+        "rust"
+      ],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
+    },
+    {
+      "number": 25,
+      "slug": "skills",
+      "name": "skills",
+      "link": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "category": "IA, LLMs & Agentes",
+      "tags": [
+        "open-source",
+        "plugin",
+        "curso-recurso",
+        "ia-provedor",
+        "avaliacao",
+        "contexto",
+        "precisao",
+        "produtividade",
+        "organizacao",
+        "reuso",
+        "gratuito"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟡 com ressalvas). Fonte: https://www.instagram.com/reel/DhPkSKGvwBD/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/25",
+      "author": {
+        "login": "leozizz",
+        "avatarUrl": "https://github.com/leozizz.png",
+        "url": "https://github.com/leozizz"
+      },
+      "createdAt": "2026-12-23T12:58:34Z",
+      "updatedAt": "2026-12-23T16:05:15Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-23T16:05:32.392Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/mattpocock/skills",
+        "fullName": "mattpocock/skills",
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "homepage": "https://aihero.dev/skills",
+        "language": "Shell",
+        "topics": [],
+        "stars": 356006,
+        "license": "MIT",
+        "pushedAt": "2026-12-23T14:30:54Z",
+        "archived": false,
+        "intro": "My agent skills that I use every day to do real engineering - not vibe coding.",
+        "features": [],
+        "gettingStarted": null,
+        "health": {
+          "score": 100,
+          "hypeFlags": [],
+          "abandoned": false
+        },
+        "verdict": "green",
+        "verdictReasons": [
+          "projeto sólido (100/100)"
+        ]
+      },
+      "categories": [
+        "ai"
+      ],
+      "ecosystems": [
+        "shell"
+      ],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
+    },
+    {
+      "number": 26,
+      "slug": "archify",
+      "name": "archify",
+      "link": "https://github.com/tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "category": "IA, LLMs & Agentes",
+      "tags": [
+        "open-source",
+        "plugin",
+        "app-web",
+        "agente-ia",
+        "ia-provedor",
+        "visualizacao",
+        "contexto",
+        "avaliacao",
+        "criacao",
+        "precisao",
+        "gratuito",
+        "roda-local"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟢 vale testar).",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/26",
+      "author": {
+        "login": "leozizz",
+        "avatarUrl": "https://github.com/leozizz.png",
+        "url": "https://github.com/leozizz"
+      },
+      "createdAt": "2026-12-23T15:59:49Z",
+      "updatedAt": "2026-12-23T16:05:21Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-23T16:05:32.392Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/tt-a1i/archify",
+        "fullName": "tt-a1i/archify",
+        "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+        "homepage": "https://archify.si",
+        "language": "JavaScript",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "architecture-diagram",
+          "claude-code",
+          "claude-skills",
+          "code-analysis",
+          "codex",
+          "coding-agents",
+          "deepseek-harness",
+          "developer-tools",
+          "diagrams",
+          "diagrams-as-code",
+          "dsh-plugin",
+          "flowchart",
+          "llm",
+          "mermaid",
+          "opencode",
+          "software-architecture",
+          "system-design",
+          "visualization"
+        ],
+        "stars": 113629,
+        "license": "Apache-2.0",
+        "pushedAt": "2026-12-23T13:44:13Z",
+        "archived": false,
+        "intro": "Interactive diagramming for AI agents — turn ideas, docs, or codebases into validated HTML visuals.",
+        "features": [
+          "Layout judgment, with automatic placement when you want it — the agent chooses hierarchy, spacing, routes, and emphasis. Architecture…",
+          "Typed JSON IR — every renderer-backed mode has a schema and reproducible source.",
+          "Atomic validation before delivery — schema, layout, HTML/SVG, route, and label-to-route clearance checks must all pass before a showcase…",
+          "Failures come with a repair receipt — validate --json and deliver --json return stable rule codes, the exact subject, measured evidence,…",
+          "Last-good live preview — an optional desktop loop watches one JSON file, refreshes only after the latest candidate passes every gate, and…",
+          "Truthful interaction — focus, upstream/downstream reach, exact routes, role comparison, and stories reuse authored nodes and relationships…"
+        ],
+        "gettingStarted": {
+          "section": "Install, then describe your idea",
+          "steps": [
+            "Install Archify for me by reading https://raw.githubusercontent.com/tt-a1i/archify/main/llms.txt"
+          ]
+        },
+        "health": {
+          "score": 100,
+          "hypeFlags": [],
+          "abandoned": false
+        },
+        "verdict": "green",
+        "verdictReasons": [
+          "projeto sólido (100/100)"
+        ]
+      },
+      "categories": [
+        "ai"
+      ],
+      "ecosystems": [
+        "javascript"
+      ],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
     }
   ],
   "graph": {
@@ -704,6 +969,30 @@
         "degree": 2
       },
       {
+        "id": "tool:codex",
+        "type": "tool",
+        "label": "codex",
+        "slug": "codex",
+        "color": "#22c55e",
+        "degree": 2
+      },
+      {
+        "id": "tool:skills",
+        "type": "tool",
+        "label": "skills",
+        "slug": "skills",
+        "color": "#22c55e",
+        "degree": 2
+      },
+      {
+        "id": "tool:archify",
+        "type": "tool",
+        "label": "archify",
+        "slug": "archify",
+        "color": "#22c55e",
+        "degree": 2
+      },
+      {
         "id": "cat:mobile",
         "type": "category",
         "label": "Mobile & PWA",
@@ -729,14 +1018,14 @@
         "type": "ecosystem",
         "label": "Rust",
         "color": "#fb923c",
-        "degree": 1
+        "degree": 2
       },
       {
         "id": "cat:ai",
         "type": "category",
         "label": "IA, LLMs & Agentes",
         "color": "#c084fc",
-        "degree": 4
+        "degree": 7
       },
       {
         "id": "eco:python",
@@ -757,13 +1046,20 @@
         "type": "ecosystem",
         "label": "JavaScript/TypeScript",
         "color": "#fbbf24",
-        "degree": 2
+        "degree": 3
       },
       {
         "id": "eco:react",
         "type": "ecosystem",
         "label": "React",
         "color": "#38bdf8",
+        "degree": 1
+      },
+      {
+        "id": "eco:shell",
+        "type": "ecosystem",
+        "label": "Shell",
+        "color": "#94a3b8",
         "degree": 1
       }
     ],
@@ -841,6 +1137,36 @@
       {
         "source": "tool:feedforward-for-lichtfeld-studio",
         "target": "eco:python",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:codex",
+        "target": "cat:ai",
+        "kind": "category"
+      },
+      {
+        "source": "tool:codex",
+        "target": "eco:rust",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:skills",
+        "target": "cat:ai",
+        "kind": "category"
+      },
+      {
+        "source": "tool:skills",
+        "target": "eco:shell",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:archify",
+        "target": "cat:ai",
+        "kind": "category"
+      },
+      {
+        "source": "tool:archify",
+        "target": "eco:javascript",
         "kind": "ecosystem"
       }
     ]
