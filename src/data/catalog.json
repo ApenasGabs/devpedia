@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T16:05:32.392Z",
+  "generatedAt": "2026-12-23T18:58:32.042Z",
   "repo": "ApenasGabs/devpedia",
   "stats": {
     "tools": 10,
-    "pending": 0,
+    "pending": 5,
     "categories": 5,
     "edges": 21
   },
@@ -674,7 +674,7 @@
         "url": "https://github.com/leozizz"
       },
       "createdAt": "2026-12-23T12:58:32Z",
-      "updatedAt": "2026-12-23T16:05:12Z",
+      "updatedAt": "2026-12-23T16:05:31Z",
       "votes": {
         "ups": 0,
         "downs": 0,
@@ -754,7 +754,7 @@
         "url": "https://github.com/leozizz"
       },
       "createdAt": "2026-12-23T12:58:34Z",
-      "updatedAt": "2026-12-23T16:05:15Z",
+      "updatedAt": "2026-12-23T16:05:33Z",
       "votes": {
         "ups": 0,
         "downs": 0,
@@ -830,7 +830,7 @@
         "url": "https://github.com/leozizz"
       },
       "createdAt": "2026-12-23T15:59:49Z",
-      "updatedAt": "2026-12-23T16:05:21Z",
+      "updatedAt": "2026-12-23T16:05:44Z",
       "votes": {
         "ups": 0,
         "downs": 0,
