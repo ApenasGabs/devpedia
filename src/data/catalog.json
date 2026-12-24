@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-23T18:58:32.042Z",
+  "generatedAt": "2026-12-24T00:04:26.550Z",
   "repo": "ApenasGabs/devpedia",
   "stats": {
-    "tools": 10,
-    "pending": 5,
-    "categories": 5,
-    "edges": 21
+    "tools": 12,
+    "pending": 3,
+    "categories": 6,
+    "edges": 28
   },
   "tools": [
     {
@@ -908,6 +908,202 @@
         "source": "moderação"
       },
       "alternativeLinks": []
+    },
+    {
+      "number": 30,
+      "slug": "ui",
+      "name": "ui",
+      "link": "https://github.com/shadcn-ui/ui",
+      "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
+      "category": "Frontend & UI",
+      "tags": [
+        "open-source",
+        "biblioteca",
+        "cli",
+        "sem-ia",
+        "criacao",
+        "acessibilidade",
+        "reuso",
+        "produtividade",
+        "gratuito",
+        "roda-local"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟢 vale testar). Fonte: https://www.instagram.com/reel/DhTQDP5EbMc/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/30",
+      "author": {
+        "login": "leozizz",
+        "avatarUrl": "https://github.com/leozizz.png",
+        "url": "https://github.com/leozizz"
+      },
+      "createdAt": "2026-12-23T18:58:19Z",
+      "updatedAt": "2026-12-24T00:04:12Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-24T00:04:26.550Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/shadcn-ui/ui",
+        "fullName": "shadcn-ui/ui",
+        "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
+        "homepage": "https://ui.shadcn.com",
+        "language": "TypeScript",
+        "topics": [
+          "ai",
+          "base-ui",
+          "components",
+          "gen-ui",
+          "generative-ai",
+          "generative-ui",
+          "laravel",
+          "nextjs",
+          "radix-ui",
+          "react",
+          "react-aria",
+          "react-aria-components",
+          "shadcn",
+          "tailwindcss",
+          "tanstack",
+          "ui",
+          "vite"
+        ],
+        "stars": 131415,
+        "license": "MIT",
+        "pushedAt": "2026-12-23T14:20:45Z",
+        "archived": false,
+        "intro": "A set of beautifully designed components that you can customize, extend, and build on. Start here then make it your own. Open Source. Open Code. Use this to build your own component library.",
+        "features": [],
+        "gettingStarted": null,
+        "health": {
+          "score": 100,
+          "hypeFlags": [],
+          "abandoned": false
+        },
+        "verdict": "green",
+        "verdictReasons": [
+          "projeto sólido (100/100)"
+        ]
+      },
+      "categories": [
+        "frontend"
+      ],
+      "ecosystems": [
+        "javascript",
+        "react"
+      ],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
+    },
+    {
+      "number": 31,
+      "slug": "canvas-ui",
+      "name": "canvas-ui",
+      "link": "https://github.com/DavidHDev/canvas-ui",
+      "description": "A library of creative canvas components. Real HTML with WebGL effects running over it. React, Vue, Svelte, vanilla.",
+      "category": "Frontend & UI",
+      "tags": [
+        "biblioteca",
+        "cli",
+        "mcp-server",
+        "sem-ia",
+        "criacao",
+        "visualizacao",
+        "animacao",
+        "reuso",
+        "gratuito",
+        "roda-local",
+        "source-available",
+        "open-source"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟢 vale testar). Fonte: https://www.instagram.com/reel/DhTQDP5EbMc/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/31",
+      "author": {
+        "login": "leozizz",
+        "avatarUrl": "https://github.com/leozizz.png",
+        "url": "https://github.com/leozizz"
+      },
+      "createdAt": "2026-12-23T18:58:21Z",
+      "updatedAt": "2026-12-24T00:04:08Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-24T00:04:26.550Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/DavidHDev/canvas-ui",
+        "fullName": "DavidHDev/canvas-ui",
+        "description": "A library of creative canvas components. Real HTML with WebGL effects running over it. React, Vue, Svelte, vanilla.",
+        "homepage": "https://canvasui.dev/",
+        "language": "TypeScript",
+        "topics": [
+          "animation",
+          "canvas",
+          "component-library",
+          "components",
+          "creative-coding",
+          "design-engineering",
+          "frontend",
+          "glsl",
+          "nextjs",
+          "react",
+          "shadcn",
+          "shaders",
+          "svelte",
+          "threejs",
+          "typescript",
+          "ui",
+          "ui-library",
+          "vue",
+          "weggl"
+        ],
+        "stars": 6079,
+        "license": "Other",
+        "pushedAt": "2026-12-02T11:34:59Z",
+        "archived": false,
+        "intro": "An open source library of creative, framework-agnostic components drawn on canvas. Fluid simulations, shader effects, and 3D scenes, running over your live, fully interactive interface or drawn entirely on their own. WebGL or WebGPU via vgpu, your choice.",
+        "features": [],
+        "gettingStarted": {
+          "section": "Quick start",
+          "steps": [
+            "npx shadcn@latest add @canvas-ui/liquid-react"
+          ]
+        },
+        "health": {
+          "score": 84,
+          "hypeFlags": [],
+          "abandoned": false
+        },
+        "verdict": "green",
+        "verdictReasons": [
+          "projeto sólido (84/100)"
+        ]
+      },
+      "categories": [
+        "frontend"
+      ],
+      "ecosystems": [
+        "javascript",
+        "react",
+        "vue"
+      ],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
     }
   ],
   "graph": {
@@ -993,6 +1189,22 @@
         "degree": 2
       },
       {
+        "id": "tool:ui",
+        "type": "tool",
+        "label": "ui",
+        "slug": "ui",
+        "color": "#22c55e",
+        "degree": 3
+      },
+      {
+        "id": "tool:canvas-ui",
+        "type": "tool",
+        "label": "canvas-ui",
+        "slug": "canvas-ui",
+        "color": "#22c55e",
+        "degree": 4
+      },
+      {
         "id": "cat:mobile",
         "type": "category",
         "label": "Mobile & PWA",
@@ -1046,20 +1258,34 @@
         "type": "ecosystem",
         "label": "JavaScript/TypeScript",
         "color": "#fbbf24",
-        "degree": 3
+        "degree": 5
       },
       {
         "id": "eco:react",
         "type": "ecosystem",
         "label": "React",
         "color": "#38bdf8",
-        "degree": 1
+        "degree": 3
       },
       {
         "id": "eco:shell",
         "type": "ecosystem",
         "label": "Shell",
         "color": "#94a3b8",
+        "degree": 1
+      },
+      {
+        "id": "cat:frontend",
+        "type": "category",
+        "label": "Frontend & UI",
+        "color": "#38bdf8",
+        "degree": 2
+      },
+      {
+        "id": "eco:vue",
+        "type": "ecosystem",
+        "label": "Vue",
+        "color": "#4ade80",
         "degree": 1
       }
     ],
@@ -1167,6 +1393,41 @@
       {
         "source": "tool:archify",
         "target": "eco:javascript",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:ui",
+        "target": "cat:frontend",
+        "kind": "category"
+      },
+      {
+        "source": "tool:ui",
+        "target": "eco:javascript",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:ui",
+        "target": "eco:react",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:canvas-ui",
+        "target": "cat:frontend",
+        "kind": "category"
+      },
+      {
+        "source": "tool:canvas-ui",
+        "target": "eco:javascript",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:canvas-ui",
+        "target": "eco:react",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:canvas-ui",
+        "target": "eco:vue",
         "kind": "ecosystem"
       }
     ]
