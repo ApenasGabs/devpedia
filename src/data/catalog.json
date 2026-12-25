@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-24T23:07:34.414Z",
+  "generatedAt": "2026-12-25T10:51:10.346Z",
   "repo": "ApenasGabs/devpedia",
   "stats": {
-    "tools": 12,
-    "pending": 4,
-    "categories": 6,
-    "edges": 28
+    "tools": 13,
+    "pending": 3,
+    "categories": 7,
+    "edges": 30
   },
   "tools": [
     {
@@ -1104,6 +1104,121 @@
         "source": "moderação"
       },
       "alternativeLinks": []
+    },
+    {
+      "number": 32,
+      "slug": "echo",
+      "name": "echo",
+      "link": "https://github.com/labstack/echo",
+      "description": "High performance, minimalist Go web framework",
+      "category": "Backend & APIs",
+      "tags": [
+        "open-source",
+        "biblioteca",
+        "framework",
+        "api",
+        "middleware",
+        "micro-framework",
+        "sem-ia",
+        "roteamento",
+        "data-binding",
+        "validacao",
+        "tratamento-erros",
+        "logging-estruturado",
+        "autenticacao",
+        "observabilidade",
+        "performance",
+        "velocidade",
+        "produtividade",
+        "criacao",
+        "reuso",
+        "gratuito",
+        "roda-local",
+        "self-hosted",
+        "freemium",
+        "linguagem-go",
+        "stack-go-mod"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟡 com ressalvas). Fonte: https://www.instagram.com/reel/DhTcd5pg9BD/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/32",
+      "author": {
+        "login": "ApenasGabs",
+        "avatarUrl": "https://github.com/ApenasGabs.png",
+        "url": "https://github.com/ApenasGabs"
+      },
+      "createdAt": "2026-12-24T23:07:18Z",
+      "updatedAt": "2026-12-25T10:50:53Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-25T10:51:10.346Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/labstack/echo",
+        "fullName": "labstack/echo",
+        "description": "High performance, minimalist Go web framework",
+        "homepage": "https://echo.labstack.com",
+        "language": "Go",
+        "topics": [
+          "echo",
+          "go",
+          "http2",
+          "https",
+          "labstack-echo",
+          "letsencrypt",
+          "micro-framework",
+          "microservice",
+          "middleware",
+          "ssl",
+          "web",
+          "web-framework",
+          "websocket"
+        ],
+        "stars": 32929,
+        "license": "MIT",
+        "pushedAt": "2026-12-20T16:50:42Z",
+        "archived": false,
+        "intro": "High performance, extensible, minimalist Go web framework.",
+        "features": [
+          "Radix-tree router with static, parameter and wildcard routes; static routes match first",
+          "Route groups, with middleware at the root, group or route level",
+          "Data binding for JSON, XML, form, query and path parameters, with pluggable validation",
+          "Helpers for JSON, XML, HTML, file, stream and other responses",
+          "Centralized error handling",
+          "Structured request logging with log/slog"
+        ],
+        "gettingStarted": {
+          "section": "Installation",
+          "steps": [
+            "go get github.com/labstack/echo/v5"
+          ]
+        },
+        "health": {
+          "score": 100,
+          "hypeFlags": [],
+          "abandoned": false
+        },
+        "verdict": "green",
+        "verdictReasons": [
+          "projeto sólido (100/100)"
+        ]
+      },
+      "categories": [
+        "backend"
+      ],
+      "ecosystems": [
+        "go"
+      ],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
     }
   ],
   "graph": {
@@ -1205,6 +1320,14 @@
         "degree": 4
       },
       {
+        "id": "tool:echo",
+        "type": "tool",
+        "label": "echo",
+        "slug": "echo",
+        "color": "#22c55e",
+        "degree": 2
+      },
+      {
         "id": "cat:mobile",
         "type": "category",
         "label": "Mobile & PWA",
@@ -1286,6 +1409,20 @@
         "type": "ecosystem",
         "label": "Vue",
         "color": "#4ade80",
+        "degree": 1
+      },
+      {
+        "id": "cat:backend",
+        "type": "category",
+        "label": "Backend & APIs",
+        "color": "#4ade80",
+        "degree": 1
+      },
+      {
+        "id": "eco:go",
+        "type": "ecosystem",
+        "label": "Go",
+        "color": "#00add8",
         "degree": 1
       }
     ],
@@ -1428,6 +1565,16 @@
       {
         "source": "tool:canvas-ui",
         "target": "eco:vue",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:echo",
+        "target": "cat:backend",
+        "kind": "category"
+      },
+      {
+        "source": "tool:echo",
+        "target": "eco:go",
         "kind": "ecosystem"
       }
     ]
