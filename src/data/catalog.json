@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-26T13:17:39.707Z",
+  "generatedAt": "2026-12-26T13:18:18.118Z",
   "repo": "ApenasGabs/devpedia",
   "stats": {
-    "tools": 14,
-    "pending": 4,
+    "tools": 15,
+    "pending": 3,
     "categories": 10,
-    "edges": 33
+    "edges": 38
   },
   "tools": [
     {
@@ -1289,7 +1289,7 @@
         "url": "https://github.com/ApenasGabs"
       },
       "createdAt": "2026-12-26T10:48:09Z",
-      "updatedAt": "2026-12-26T13:17:16Z",
+      "updatedAt": "2026-12-26T13:17:51Z",
       "votes": {
         "ups": 0,
         "downs": 0,
@@ -1354,6 +1354,147 @@
         "learning"
       ],
       "ecosystems": [],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
+    },
+    {
+      "number": 34,
+      "slug": "nuclei",
+      "name": "nuclei",
+      "link": "https://github.com/projectdiscovery/nuclei",
+      "description": "Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud config",
+      "category": "Segurança",
+      "tags": [
+        "open-source",
+        "cli",
+        "dsl-yaml",
+        "app-web",
+        "api",
+        "ia-local",
+        "ia-provedor",
+        "ia-hibrida",
+        "avaliacao",
+        "deteccao",
+        "automacao",
+        "auditoria",
+        "fuzzing",
+        "precisao",
+        "velocidade",
+        "produtividade",
+        "seguranca",
+        "economia-tempo",
+        "roda-local",
+        "gratuito",
+        "freemium",
+        "linguagem-go",
+        "linguagem-yaml",
+        "linguagem-javascript",
+        "stack-go-mod",
+        "plataforma-linux",
+        "plataforma-macos",
+        "plataforma-windows",
+        "plataforma-cicd",
+        "plataforma-cloud",
+        "dado-alvo",
+        "dado-cve",
+        "dado-template-yaml",
+        "dado-resposta-http",
+        "dado-rede",
+        "maturidade-estavel",
+        "maturidade-ativo",
+        "maturidade-release-frequente",
+        "popularidade-alta",
+        "stars-30k",
+        "forks-4k",
+        "integra-jira",
+        "integra-splunk",
+        "integra-github",
+        "integra-shodan",
+        "integra-interactsh",
+        "licenca-mit",
+        "licenca-permissiva",
+        "preco-gratuito",
+        "preco-pro-pago"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟡 com ressalvas). Fonte: https://www.instagram.com/reel/Dg4aUoTx9dY/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/34",
+      "author": {
+        "login": "ApenasGabs",
+        "avatarUrl": "https://github.com/ApenasGabs.png",
+        "url": "https://github.com/ApenasGabs"
+      },
+      "createdAt": "2026-12-26T10:48:11Z",
+      "updatedAt": "2026-12-26T13:17:58Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-26T13:18:18.118Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/projectdiscovery/nuclei",
+        "fullName": "projectdiscovery/nuclei",
+        "description": "Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations.",
+        "homepage": "https://docs.projectdiscovery.io/tools/nuclei",
+        "language": "Go",
+        "topics": [
+          "attack-surface",
+          "cve-scanner",
+          "dast",
+          "hacktoberfest",
+          "nuclei-engine",
+          "security",
+          "security-scanner",
+          "subdomain-takeover",
+          "vulnerability-assessment",
+          "vulnerability-detection",
+          "vulnerability-scanner"
+        ],
+        "stars": 34032,
+        "license": "MIT",
+        "pushedAt": "2026-12-24T10:44:30Z",
+        "archived": false,
+        "intro": "Nuclei is a modern, high-performance vulnerability scanner that leverages simple YAML-based templates. It empowers you to design custom vulnerability detection scenarios that mimic real-world conditions, leading to zero false positives.",
+        "features": [
+          "Simple YAML format for creating and customizing vulnerability templates.",
+          "Contributed by thousands of security professionals to tackle trending vulnerabilities.",
+          "Reduce false positives by simulating real-world steps to verify a vulnerability.",
+          "Ultra-fast parallel scan processing and request clustering.",
+          "Integrate into CI/CD pipelines for vulnerability detection and regression testing.",
+          "Supports multiple protocols like TCP, DNS, HTTP, SSL, WHOIS, JavaScript, Code and more."
+        ],
+        "gettingStarted": {
+          "section": "Installation",
+          "steps": [
+            "go install -v github.com/projectdiscovery/nuclei/v3/cmd/nuclei@latest"
+          ]
+        },
+        "health": {
+          "score": 100,
+          "hypeFlags": [],
+          "abandoned": false
+        },
+        "verdict": "green",
+        "verdictReasons": [
+          "projeto sólido (100/100)"
+        ]
+      },
+      "categories": [
+        "security",
+        "devops",
+        "testing"
+      ],
+      "ecosystems": [
+        "javascript",
+        "go"
+      ],
       "radar": {
         "ring": "avaliar",
         "source": "moderação"
@@ -1476,6 +1617,14 @@
         "degree": 3
       },
       {
+        "id": "tool:nuclei",
+        "type": "tool",
+        "label": "nuclei",
+        "slug": "nuclei",
+        "color": "#22c55e",
+        "degree": 5
+      },
+      {
         "id": "cat:mobile",
         "type": "category",
         "label": "Mobile & PWA",
@@ -1487,7 +1636,7 @@
         "type": "category",
         "label": "Testes & Qualidade",
         "color": "#facc15",
-        "degree": 1
+        "degree": 2
       },
       {
         "id": "cat:data",
@@ -1529,7 +1678,7 @@
         "type": "ecosystem",
         "label": "JavaScript/TypeScript",
         "color": "#fbbf24",
-        "degree": 5
+        "degree": 6
       },
       {
         "id": "eco:react",
@@ -1571,21 +1720,21 @@
         "type": "ecosystem",
         "label": "Go",
         "color": "#00add8",
-        "degree": 1
+        "degree": 2
       },
       {
         "id": "cat:devops",
         "type": "category",
         "label": "DevOps & Infra",
         "color": "#0ea5e9",
-        "degree": 1
+        "degree": 2
       },
       {
         "id": "cat:security",
         "type": "category",
         "label": "Segurança",
         "color": "#ef4444",
-        "degree": 1
+        "degree": 2
       },
       {
         "id": "cat:learning",
@@ -1760,6 +1909,31 @@
         "source": "tool:the-book-of-secret-knowledge",
         "target": "cat:learning",
         "kind": "category"
+      },
+      {
+        "source": "tool:nuclei",
+        "target": "cat:security",
+        "kind": "category"
+      },
+      {
+        "source": "tool:nuclei",
+        "target": "cat:devops",
+        "kind": "category"
+      },
+      {
+        "source": "tool:nuclei",
+        "target": "cat:testing",
+        "kind": "category"
+      },
+      {
+        "source": "tool:nuclei",
+        "target": "eco:javascript",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:nuclei",
+        "target": "eco:go",
+        "kind": "ecosystem"
       }
     ]
   }
