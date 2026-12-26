@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-26T10:48:31.703Z",
+  "generatedAt": "2026-12-26T13:17:39.707Z",
   "repo": "ApenasGabs/devpedia",
   "stats": {
-    "tools": 13,
-    "pending": 5,
-    "categories": 7,
-    "edges": 30
+    "tools": 14,
+    "pending": 4,
+    "categories": 10,
+    "edges": 33
   },
   "tools": [
     {
@@ -1219,6 +1219,146 @@
         "source": "moderação"
       },
       "alternativeLinks": []
+    },
+    {
+      "number": 33,
+      "slug": "the-book-of-secret-knowledge",
+      "name": "the-book-of-secret-knowledge",
+      "link": "https://github.com/trimstray/the-book-of-secret-knowledge",
+      "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
+      "category": "DevOps & Infra",
+      "tags": [
+        "open-source",
+        "roda-local",
+        "cli",
+        "curso-recurso",
+        "lista",
+        "cheatsheet",
+        "manual",
+        "guia",
+        "awesome",
+        "sem-ia",
+        "referencia",
+        "aprendizado",
+        "consulta",
+        "documentacao",
+        "seguranca",
+        "automacao",
+        "produtividade",
+        "economia-tempo",
+        "organizacao",
+        "precisao",
+        "reuso",
+        "contexto",
+        "velocidade",
+        "gratuito",
+        "linguagem-markdown",
+        "linguagem-shell",
+        "stack-html",
+        "ecossistema-awesome",
+        "plataforma-github",
+        "plataforma-linux",
+        "plataforma-terminal",
+        "plataforma-bsd",
+        "dado-lista",
+        "dado-manual",
+        "dado-cheatsheet",
+        "dado-comando-shell",
+        "dado-link",
+        "dado-tutorial",
+        "dado-blog",
+        "maturidade-abandonado",
+        "maturidade-antigo",
+        "popularidade-altissima",
+        "stars-250k",
+        "forks-15k",
+        "integra-github",
+        "integra-opencollective",
+        "integra-rss",
+        "licenca-mit",
+        "licenca-permissiva",
+        "preco-gratuito",
+        "preco-doacao"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🔴 hype ou abandonado). Fonte: https://www.instagram.com/reel/Dg4aUoTx9dY/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/33",
+      "author": {
+        "login": "ApenasGabs",
+        "avatarUrl": "https://github.com/ApenasGabs.png",
+        "url": "https://github.com/ApenasGabs"
+      },
+      "createdAt": "2026-12-26T10:48:09Z",
+      "updatedAt": "2026-12-26T13:17:16Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-26T13:17:39.707Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/trimstray/the-book-of-secret-knowledge",
+        "fullName": "trimstray/the-book-of-secret-knowledge",
+        "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
+        "homepage": null,
+        "language": null,
+        "topics": [
+          "awesome",
+          "awesome-list",
+          "bsd",
+          "cheatsheets",
+          "devops",
+          "guidelines",
+          "hacking",
+          "hacks",
+          "howtos",
+          "linux",
+          "lists",
+          "manuals",
+          "one-liners",
+          "pentesters",
+          "resources",
+          "search-engines",
+          "security",
+          "security-researchers",
+          "sysops"
+        ],
+        "stars": 268989,
+        "license": "MIT",
+        "pushedAt": "2024-11-19T14:00:38Z",
+        "archived": false,
+        "intro": "\" Knowledge is powerful, be careful how you use it! \"",
+        "features": [],
+        "gettingStarted": {
+          "section": "Close shell keeping all subprocess running",
+          "steps": [
+            "disown -a && exit"
+          ]
+        },
+        "health": {
+          "score": 50,
+          "hypeFlags": [],
+          "abandoned": true
+        },
+        "verdict": "red",
+        "verdictReasons": [
+          "projeto abandonado ou arquivado"
+        ]
+      },
+      "categories": [
+        "devops",
+        "security",
+        "learning"
+      ],
+      "ecosystems": [],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
     }
   ],
   "graph": {
@@ -1328,6 +1468,14 @@
         "degree": 2
       },
       {
+        "id": "tool:the-book-of-secret-knowledge",
+        "type": "tool",
+        "label": "the-book-of-secret-knowledge",
+        "slug": "the-book-of-secret-knowledge",
+        "color": "#f43f5e",
+        "degree": 3
+      },
+      {
         "id": "cat:mobile",
         "type": "category",
         "label": "Mobile & PWA",
@@ -1423,6 +1571,27 @@
         "type": "ecosystem",
         "label": "Go",
         "color": "#00add8",
+        "degree": 1
+      },
+      {
+        "id": "cat:devops",
+        "type": "category",
+        "label": "DevOps & Infra",
+        "color": "#0ea5e9",
+        "degree": 1
+      },
+      {
+        "id": "cat:security",
+        "type": "category",
+        "label": "Segurança",
+        "color": "#ef4444",
+        "degree": 1
+      },
+      {
+        "id": "cat:learning",
+        "type": "category",
+        "label": "Aprendizado, Cursos & Docs",
+        "color": "#fbbf24",
         "degree": 1
       }
     ],
@@ -1576,6 +1745,21 @@
         "source": "tool:echo",
         "target": "eco:go",
         "kind": "ecosystem"
+      },
+      {
+        "source": "tool:the-book-of-secret-knowledge",
+        "target": "cat:devops",
+        "kind": "category"
+      },
+      {
+        "source": "tool:the-book-of-secret-knowledge",
+        "target": "cat:security",
+        "kind": "category"
+      },
+      {
+        "source": "tool:the-book-of-secret-knowledge",
+        "target": "cat:learning",
+        "kind": "category"
       }
     ]
   }
