@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-27T01:53:27.521Z",
+  "generatedAt": "2026-12-27T11:11:53.391Z",
   "repo": "ApenasGabs/devpedia",
   "stats": {
-    "tools": 15,
-    "pending": 10,
-    "categories": 10,
-    "edges": 38
+    "tools": 20,
+    "pending": 5,
+    "categories": 11,
+    "edges": 51
   },
   "tools": [
     {
@@ -1500,6 +1500,632 @@
         "source": "moderação"
       },
       "alternativeLinks": []
+    },
+    {
+      "number": 37,
+      "slug": "libredesk",
+      "name": "libredesk",
+      "link": "https://github.com/abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "category": "Homelab & Self-host",
+      "tags": [
+        "open-source",
+        "self-hosted",
+        "app-web",
+        "binario-unico",
+        "chat-widget",
+        "api",
+        "docker",
+        "ia-provedor",
+        "ia-copiloto",
+        "suporte-cliente",
+        "atendimento-omnichannel",
+        "base-conhecimento",
+        "automacao",
+        "relatorio",
+        "atendimento",
+        "produtividade",
+        "organizacao",
+        "economia-tempo",
+        "roda-local",
+        "gratuito",
+        "linguagem-go",
+        "linguagem-vue",
+        "stack-postgres",
+        "stack-redis",
+        "stack-shadcn",
+        "plataforma-linux",
+        "plataforma-macos",
+        "plataforma-windows",
+        "plataforma-docker",
+        "plataforma-railway",
+        "dado-email",
+        "dado-chat",
+        "dado-whatsapp",
+        "dado-ticket",
+        "maturidade-ativo",
+        "maturidade-estavel",
+        "release-frequente",
+        "roadmap-publico",
+        "popularidade-media",
+        "stars-5k",
+        "forks-500",
+        "integra-whatsapp",
+        "integra-google",
+        "integra-microsoft",
+        "integra-oidc",
+        "integra-webhooks",
+        "licenca-agpl-3-0",
+        "licenca-copyleft",
+        "preco-gratuito",
+        "preco-hospedagem-terceiros"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟡 com ressalvas). Fonte: https://www.instagram.com/reel/DhDymR0CVVJ/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/37",
+      "author": {
+        "login": "ApenasGabs",
+        "avatarUrl": "https://github.com/ApenasGabs.png",
+        "url": "https://github.com/ApenasGabs"
+      },
+      "createdAt": "2026-12-27T01:26:42Z",
+      "updatedAt": "2026-12-27T11:11:50Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-27T11:11:53.391Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/abhinavxd/libredesk",
+        "fullName": "abhinavxd/libredesk",
+        "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+        "homepage": "https://libredesk.io",
+        "language": "Go",
+        "topics": [
+          "ai-agent",
+          "chat-widget",
+          "customer-service",
+          "customer-success",
+          "customer-support",
+          "customer-support-automation",
+          "golang",
+          "helpcenter",
+          "helpdesk",
+          "intercom",
+          "knowledge-base",
+          "livechat",
+          "omnichannel",
+          "self-hosted",
+          "support",
+          "ticketing-system",
+          "vue",
+          "zendesk"
+        ],
+        "stars": 5757,
+        "license": "AGPL-3.0",
+        "pushedAt": "2026-12-27T11:10:13Z",
+        "archived": false,
+        "intro": "media=\"(prefers-color-scheme: dark)\" srcset=\"https://s3.ap-south-1.amazonaws.com/libredesk.io/libredesk_white.png?v=2\">",
+        "features": [],
+        "gettingStarted": null,
+        "health": {
+          "score": 99,
+          "hypeFlags": [],
+          "abandoned": false
+        },
+        "verdict": "green",
+        "verdictReasons": [
+          "projeto sólido (99/100)"
+        ]
+      },
+      "categories": [
+        "selfhost",
+        "automation"
+      ],
+      "ecosystems": [
+        "vue",
+        "go"
+      ],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
+    },
+    {
+      "number": 38,
+      "slug": "lupa",
+      "name": "lupa",
+      "link": "https://github.com/scoder/lupa",
+      "description": "Lua in Python",
+      "category": "Bibliotecas & Frameworks",
+      "tags": [
+        "biblioteca",
+        "modulo-python",
+        "pacote-pypi",
+        "extensao-cython",
+        "runtime-embutido",
+        "sem-ia",
+        "integracao-linguagens",
+        "execucao-script",
+        "interoperabilidade",
+        "sandbox",
+        "concorrencia",
+        "embedding",
+        "velocidade",
+        "desempenho",
+        "extensibilidade",
+        "leveza",
+        "prototipagem-rapida",
+        "open-source",
+        "roda-local",
+        "gratuito",
+        "sem-servidor",
+        "linguagem-python",
+        "linguagem-lua",
+        "linguagem-cython",
+        "stack-pypi",
+        "stack-cpython",
+        "ecossistema-lua",
+        "plataforma-linux",
+        "plataforma-windows",
+        "plataforma-macos",
+        "plataforma-python",
+        "dado-codigo-lua",
+        "dado-codigo-python",
+        "dado-tabela-lua",
+        "dado-corrotina",
+        "maturidade-estavel",
+        "maturidade-ativo",
+        "projeto-longevo",
+        "versao-2-x",
+        "popularidade-baixa",
+        "stars-1k",
+        "forks-100",
+        "integra-lua",
+        "integra-luajit",
+        "integra-cpython",
+        "integra-pillow",
+        "integra-luaposix",
+        "licenca-mit",
+        "licenca-permissiva",
+        "preco-gratuito"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟡 com ressalvas). Fonte: https://www.instagram.com/reel/Dg3A7MPRSrb/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/38",
+      "author": {
+        "login": "ApenasGabs",
+        "avatarUrl": "https://github.com/ApenasGabs.png",
+        "url": "https://github.com/ApenasGabs"
+      },
+      "createdAt": "2026-12-27T01:28:47Z",
+      "updatedAt": "2026-12-27T11:11:46Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-27T11:11:53.391Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/scoder/lupa",
+        "fullName": "scoder/lupa",
+        "description": "Lua in Python",
+        "homepage": "http://pypi.python.org/pypi/lupa",
+        "language": "Python",
+        "topics": [],
+        "stars": 1167,
+        "license": "Other",
+        "pushedAt": "2026-12-18T07:41:18Z",
+        "archived": false,
+        "intro": ".. image:: logo/logo-220x200.png",
+        "features": [
+          "separate Lua runtime states through a `LuaRuntime` class",
+          "Python coroutine wrapper for Lua coroutines",
+          "iteration support for Python objects in Lua and Lua objects in",
+          "proper encoding and decoding of strings (configurable per runtime,",
+          "frees the GIL and supports threading in separate runtimes when",
+          "tested with Python 3.8 and later"
+        ],
+        "gettingStarted": null,
+        "health": {
+          "score": 97,
+          "hypeFlags": [],
+          "abandoned": false
+        },
+        "verdict": "green",
+        "verdictReasons": [
+          "projeto sólido (97/100)"
+        ]
+      },
+      "categories": [],
+      "ecosystems": [
+        "python"
+      ],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
+    },
+    {
+      "number": 39,
+      "slug": "obscura",
+      "name": "obscura",
+      "link": "https://github.com/h4ckf0r0day/obscura",
+      "description": "The headless browser for AI agents and web scraping",
+      "category": "IA, LLMs & Agentes",
+      "tags": [
+        "open-source",
+        "agente-ia",
+        "cli",
+        "mcp-server",
+        "servidor-cdp",
+        "docker",
+        "binario",
+        "sem-ia",
+        "ia-modelo-hospedeiro",
+        "navegador-headless",
+        "automacao",
+        "web-scraping",
+        "renderizacao",
+        "antideteccao",
+        "velocidade",
+        "produtividade",
+        "leveza",
+        "escalabilidade",
+        "roda-local",
+        "gratuito",
+        "self-hosted",
+        "linguagem-rust",
+        "stack-cargo",
+        "stack-v8",
+        "stack-tokio",
+        "linguagem-javascript",
+        "plataforma-linux",
+        "plataforma-macos",
+        "plataforma-windows",
+        "plataforma-nixos",
+        "plataforma-claude-desktop",
+        "dado-pagina-web",
+        "dado-html",
+        "dado-javascript",
+        "dado-markdown",
+        "maturidade-ativo",
+        "maturidade-jovem",
+        "maturidade-release-frequente",
+        "versao-0-2-9",
+        "popularidade-alta",
+        "stars-40k",
+        "forks-3k",
+        "integra-puppeteer",
+        "integra-playwright",
+        "integra-hermes",
+        "integra-claude-desktop",
+        "integra-cursor",
+        "licenca-apache-20",
+        "licenca-permissiva",
+        "preco-gratuito",
+        "preco-cloud-futuro"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟡 com ressalvas). Fonte: https://www.instagram.com/reel/DhO2SZ0tkzW/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/39",
+      "author": {
+        "login": "ApenasGabs",
+        "avatarUrl": "https://github.com/ApenasGabs.png",
+        "url": "https://github.com/ApenasGabs"
+      },
+      "createdAt": "2026-12-27T01:31:38Z",
+      "updatedAt": "2026-12-27T11:11:42Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-27T11:11:53.391Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/h4ckf0r0day/obscura",
+        "fullName": "h4ckf0r0day/obscura",
+        "description": "The headless browser for AI agents and web scraping",
+        "homepage": "https://obscura.sh",
+        "language": "Rust",
+        "topics": [
+          "antidetect",
+          "antidetect-browser",
+          "browser",
+          "browser-automation",
+          "cdp",
+          "headless",
+          "playwright",
+          "puppeteer",
+          "rust"
+        ],
+        "stars": 45247,
+        "license": "Apache-2.0",
+        "pushedAt": "2026-12-23T18:29:48Z",
+        "archived": false,
+        "intro": "The open-source headless browser for AI agents and web scraping. Lightweight, stealthy, and built in Rust.",
+        "features": [],
+        "gettingStarted": null,
+        "health": {
+          "score": 100,
+          "hypeFlags": [],
+          "abandoned": false
+        },
+        "verdict": "green",
+        "verdictReasons": [
+          "projeto sólido (100/100)"
+        ]
+      },
+      "categories": [
+        "ai",
+        "testing",
+        "automation"
+      ],
+      "ecosystems": [
+        "rust"
+      ],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
+    },
+    {
+      "number": 40,
+      "slug": "pliny",
+      "name": "pliny",
+      "link": "https://github.com/interagent/pliny",
+      "description": "An opinionated toolkit for writing excellent APIs in Ruby.",
+      "category": "Backend & APIs",
+      "tags": [
+        "open-source",
+        "gem",
+        "cli",
+        "gerador-codigo",
+        "biblioteca",
+        "template-app",
+        "sem-ia",
+        "desenvolvimento-api",
+        "geracao-codigo",
+        "scaffold",
+        "validacao-esquema",
+        "migracao-banco",
+        "serializacao",
+        "documentacao-api",
+        "produtividade",
+        "padronizacao",
+        "organizacao",
+        "manutencao",
+        "criacao",
+        "roda-local",
+        "gratuito",
+        "linguagem-ruby",
+        "stack-sinatra",
+        "stack-rubygems",
+        "stack-thor",
+        "stack-prmd",
+        "stack-rspec",
+        "ecossistema-ruby",
+        "plataforma-linux",
+        "plataforma-macos",
+        "plataforma-heroku",
+        "plataforma-postgres",
+        "dado-schema-yaml",
+        "dado-schema-json",
+        "dado-codigo",
+        "dado-banco-dados",
+        "maturidade-maduro",
+        "maturidade-pouco-ativo",
+        "versao-2-0-0",
+        "release-2024",
+        "popularidade-baixa",
+        "stars-800",
+        "forks-76",
+        "integra-sinatra",
+        "integra-foreman",
+        "integra-postgres",
+        "integra-rspec",
+        "licenca-mit",
+        "licenca-permissiva",
+        "preco-gratuito"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟡 com ressalvas). Fonte: https://www.instagram.com/reel/DeRhrhdMuTh/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/40",
+      "author": {
+        "login": "ApenasGabs",
+        "avatarUrl": "https://github.com/ApenasGabs.png",
+        "url": "https://github.com/ApenasGabs"
+      },
+      "createdAt": "2026-12-27T01:42:02Z",
+      "updatedAt": "2026-12-27T11:11:38Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-27T11:11:53.391Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/interagent/pliny",
+        "fullName": "interagent/pliny",
+        "description": "An opinionated toolkit for writing excellent APIs in Ruby.",
+        "homepage": null,
+        "language": "Ruby",
+        "topics": [],
+        "stars": 814,
+        "license": "MIT",
+        "pushedAt": "2026-04-29T09:23:38Z",
+        "archived": false,
+        "intro": "Pliny helps Ruby developers write and maintain excellent APIs.",
+        "features": [],
+        "gettingStarted": {
+          "section": "Getting started",
+          "steps": [
+            "$ gem install pliny"
+          ]
+        },
+        "health": {
+          "score": 64,
+          "hypeFlags": [],
+          "abandoned": false
+        },
+        "verdict": "yellow",
+        "verdictReasons": [
+          "saúde ok, mas com ressalvas (64/100)"
+        ]
+      },
+      "categories": [
+        "backend"
+      ],
+      "ecosystems": [],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
+    },
+    {
+      "number": 41,
+      "slug": "openclaw",
+      "name": "openclaw",
+      "link": "https://github.com/openclaw/openclaw",
+      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "category": "IA, LLMs & Agentes",
+      "tags": [
+        "open-source",
+        "cli",
+        "gateway",
+        "app-web",
+        "tui",
+        "app-mobile",
+        "ia-provedor",
+        "ia-local",
+        "ia-hibrida",
+        "agente-ia",
+        "assistente-pessoal",
+        "automacao",
+        "execucao-comandos",
+        "multiagente",
+        "produtividade",
+        "comunicacao",
+        "organizacao",
+        "roda-local",
+        "self-hosted",
+        "gratuito",
+        "linguagem-typescript",
+        "stack-nodejs",
+        "stack-npm",
+        "stack-pnpm",
+        "plataforma-linux",
+        "plataforma-macos",
+        "plataforma-windows",
+        "plataforma-ios",
+        "plataforma-android",
+        "plataforma-whatsapp",
+        "dado-mensagem",
+        "dado-memoria",
+        "dado-canal",
+        "dado-configuracao",
+        "maturidade-estavel",
+        "maturidade-ativo",
+        "release-frequente",
+        "popularidade-alta",
+        "stars-300k",
+        "forks-80k",
+        "integra-discord",
+        "integra-slack",
+        "integra-telegram",
+        "integra-claude",
+        "integra-codex",
+        "integra-clawhub",
+        "licenca-mit",
+        "licenca-permissiva",
+        "preco-gratuito",
+        "preco-terceiros-pagos"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟢 vale testar). Fonte: https://www.instagram.com/reel/DhGdVXeh6yR/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/41",
+      "author": {
+        "login": "ApenasGabs",
+        "avatarUrl": "https://github.com/ApenasGabs.png",
+        "url": "https://github.com/ApenasGabs"
+      },
+      "createdAt": "2026-12-27T01:53:10Z",
+      "updatedAt": "2026-12-27T11:11:35Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-27T11:11:53.391Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/openclaw/openclaw",
+        "fullName": "openclaw/openclaw",
+        "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+        "homepage": "https://openclaw.ai",
+        "language": "TypeScript",
+        "topics": [
+          "ai",
+          "assistant",
+          "crustacean",
+          "molty",
+          "openclaw",
+          "own-your-data",
+          "personal"
+        ],
+        "stars": 396905,
+        "license": "MIT",
+        "pushedAt": "2026-12-27T11:10:07Z",
+        "archived": false,
+        "intro": "OpenClaw is an open-source AI assistant that runs on your own computer and meets you in the channels you already use: Discord, iMessage, Slack, Teams, Telegram, WhatsApp, and 20+ more, plus native apps for macOS, iOS, Android, Windows, and Linux. One Gateway runs it as a personal claw on a laptop or as a shared multiplayer claw; configuration is the only difference.",
+        "features": [],
+        "gettingStarted": {
+          "section": "Install",
+          "steps": [
+            "curl -fsSL https://openclaw.ai/install.sh | bash"
+          ]
+        },
+        "health": {
+          "score": 100,
+          "hypeFlags": [],
+          "abandoned": false
+        },
+        "verdict": "green",
+        "verdictReasons": [
+          "projeto sólido (100/100)"
+        ]
+      },
+      "categories": [
+        "ai",
+        "mobile"
+      ],
+      "ecosystems": [
+        "javascript"
+      ],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
     }
   ],
   "graph": {
@@ -1625,18 +2251,58 @@
         "degree": 5
       },
       {
+        "id": "tool:libredesk",
+        "type": "tool",
+        "label": "libredesk",
+        "slug": "libredesk",
+        "color": "#22c55e",
+        "degree": 4
+      },
+      {
+        "id": "tool:lupa",
+        "type": "tool",
+        "label": "lupa",
+        "slug": "lupa",
+        "color": "#22c55e",
+        "degree": 1
+      },
+      {
+        "id": "tool:obscura",
+        "type": "tool",
+        "label": "obscura",
+        "slug": "obscura",
+        "color": "#22c55e",
+        "degree": 4
+      },
+      {
+        "id": "tool:pliny",
+        "type": "tool",
+        "label": "pliny",
+        "slug": "pliny",
+        "color": "#facc15",
+        "degree": 1
+      },
+      {
+        "id": "tool:openclaw",
+        "type": "tool",
+        "label": "openclaw",
+        "slug": "openclaw",
+        "color": "#22c55e",
+        "degree": 3
+      },
+      {
         "id": "cat:mobile",
         "type": "category",
         "label": "Mobile & PWA",
         "color": "#f472b6",
-        "degree": 2
+        "degree": 3
       },
       {
         "id": "cat:testing",
         "type": "category",
         "label": "Testes & Qualidade",
         "color": "#facc15",
-        "degree": 2
+        "degree": 3
       },
       {
         "id": "cat:data",
@@ -1650,35 +2316,35 @@
         "type": "ecosystem",
         "label": "Rust",
         "color": "#fb923c",
-        "degree": 2
+        "degree": 3
       },
       {
         "id": "cat:ai",
         "type": "category",
         "label": "IA, LLMs & Agentes",
         "color": "#c084fc",
-        "degree": 7
+        "degree": 9
       },
       {
         "id": "eco:python",
         "type": "ecosystem",
         "label": "Python",
         "color": "#2dd4bf",
-        "degree": 2
+        "degree": 3
       },
       {
         "id": "cat:selfhost",
         "type": "category",
         "label": "Homelab & Self-host",
         "color": "#22d3ee",
-        "degree": 1
+        "degree": 2
       },
       {
         "id": "eco:javascript",
         "type": "ecosystem",
         "label": "JavaScript/TypeScript",
         "color": "#fbbf24",
-        "degree": 6
+        "degree": 7
       },
       {
         "id": "eco:react",
@@ -1706,21 +2372,21 @@
         "type": "ecosystem",
         "label": "Vue",
         "color": "#4ade80",
-        "degree": 1
+        "degree": 2
       },
       {
         "id": "cat:backend",
         "type": "category",
         "label": "Backend & APIs",
         "color": "#4ade80",
-        "degree": 1
+        "degree": 2
       },
       {
         "id": "eco:go",
         "type": "ecosystem",
         "label": "Go",
         "color": "#00add8",
-        "degree": 2
+        "degree": 3
       },
       {
         "id": "cat:devops",
@@ -1742,6 +2408,13 @@
         "label": "Aprendizado, Cursos & Docs",
         "color": "#fbbf24",
         "degree": 1
+      },
+      {
+        "id": "cat:automation",
+        "type": "category",
+        "label": "Automação & Bots",
+        "color": "#f97316",
+        "degree": 2
       }
     ],
     "edges": [
@@ -1933,6 +2606,71 @@
       {
         "source": "tool:nuclei",
         "target": "eco:go",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:libredesk",
+        "target": "cat:selfhost",
+        "kind": "category"
+      },
+      {
+        "source": "tool:libredesk",
+        "target": "cat:automation",
+        "kind": "category"
+      },
+      {
+        "source": "tool:libredesk",
+        "target": "eco:vue",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:libredesk",
+        "target": "eco:go",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:lupa",
+        "target": "eco:python",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:obscura",
+        "target": "cat:ai",
+        "kind": "category"
+      },
+      {
+        "source": "tool:obscura",
+        "target": "cat:testing",
+        "kind": "category"
+      },
+      {
+        "source": "tool:obscura",
+        "target": "cat:automation",
+        "kind": "category"
+      },
+      {
+        "source": "tool:obscura",
+        "target": "eco:rust",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:pliny",
+        "target": "cat:backend",
+        "kind": "category"
+      },
+      {
+        "source": "tool:openclaw",
+        "target": "cat:ai",
+        "kind": "category"
+      },
+      {
+        "source": "tool:openclaw",
+        "target": "cat:mobile",
+        "kind": "category"
+      },
+      {
+        "source": "tool:openclaw",
+        "target": "eco:javascript",
         "kind": "ecosystem"
       }
     ]
