@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-27T11:11:53.391Z",
+  "generatedAt": "2026-12-27T11:12:36.972Z",
   "repo": "ApenasGabs/devpedia",
   "stats": {
-    "tools": 20,
-    "pending": 5,
+    "tools": 22,
+    "pending": 3,
     "categories": 11,
-    "edges": 51
+    "edges": 57
   },
   "tools": [
     {
@@ -1502,6 +1502,249 @@
       "alternativeLinks": []
     },
     {
+      "number": 35,
+      "slug": "pipeline-templates",
+      "name": "pipeline-templates",
+      "link": "https://github.com/ApenasGabs/pipeline-templates",
+      "description": "Hybrid library of versioned reusable GitHub Actions workflows and standalone starter templates (Semantic Release, Electron, Android Capacitor, Android Native, Docker GHCR, NPM).",
+      "category": "DevOps & Infra",
+      "tags": [
+        "docker",
+        "biblioteca",
+        "github-action",
+        "template",
+        "workflow-yaml",
+        "hibrido",
+        "sem-ia",
+        "automacao",
+        "release",
+        "build",
+        "publicacao",
+        "validacao",
+        "versionamento",
+        "padronizacao",
+        "reuso",
+        "produtividade",
+        "seguranca",
+        "confiabilidade",
+        "repositorio-publico",
+        "gratuito",
+        "sem-instalacao",
+        "linguagem-javascript",
+        "linguagem-yaml",
+        "stack-nodejs",
+        "stack-npm",
+        "stack-gradle",
+        "plataforma-github-actions",
+        "plataforma-linux",
+        "plataforma-macos",
+        "plataforma-windows",
+        "plataforma-android",
+        "plataforma-docker",
+        "dado-workflow-yaml",
+        "dado-commit",
+        "dado-codigo",
+        "dado-dockerfile",
+        "dado-config",
+        "maturidade-inicial",
+        "maturidade-ativo",
+        "versao-1-0-0",
+        "releases-1",
+        "popularidade-baixa",
+        "stars-0",
+        "forks-0",
+        "integra-ghcr",
+        "integra-npm",
+        "integra-electron",
+        "integra-capacitor",
+        "integra-semantic-release",
+        "licenca-ausente",
+        "preco-gratuito"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟡 com ressalvas).",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/35",
+      "author": {
+        "login": "ApenasGabs",
+        "avatarUrl": "https://github.com/ApenasGabs.png",
+        "url": "https://github.com/ApenasGabs"
+      },
+      "createdAt": "2026-12-26T17:29:48Z",
+      "updatedAt": "2026-12-27T11:12:33Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-27T11:12:36.972Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/ApenasGabs/pipeline-templates",
+        "fullName": "ApenasGabs/pipeline-templates",
+        "description": "Hybrid library of versioned reusable GitHub Actions workflows and standalone starter templates (Semantic Release, Electron, Android Capacitor, Android Native, Docker GHCR, NPM).",
+        "homepage": null,
+        "language": "JavaScript",
+        "topics": [],
+        "stars": 0,
+        "license": null,
+        "pushedAt": "2026-12-26T17:07:01Z",
+        "archived": false,
+        "intro": "Biblioteca híbrida e versionada de templates de GitHub Actions para padronizar automações de CI/CD entre projetos sem perder autonomia de gatilhos nem quebrar repositórios antigos.",
+        "features": [],
+        "gettingStarted": null,
+        "health": {
+          "score": 56,
+          "hypeFlags": [
+            "projeto muito novo (1d)",
+            "sem licença: uso em projeto pode ser juridicamente arriscado"
+          ],
+          "abandoned": false
+        },
+        "verdict": "yellow",
+        "verdictReasons": [
+          "saúde ok, mas com ressalvas (56/100)"
+        ]
+      },
+      "categories": [
+        "devops",
+        "mobile"
+      ],
+      "ecosystems": [
+        "javascript",
+        "docker"
+      ],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
+    },
+    {
+      "number": 36,
+      "slug": "codex-plugin-cc",
+      "name": "codex-plugin-cc",
+      "link": "https://github.com/openai/codex-plugin-cc",
+      "description": "Use Codex from Claude Code to review code or delegate tasks.",
+      "category": "IA, LLMs & Agentes",
+      "tags": [
+        "open-source",
+        "plugin",
+        "slash-command",
+        "subagente",
+        "hook",
+        "marketplace",
+        "ia-provedor",
+        "ia-chatgpt",
+        "avaliacao",
+        "delegacao",
+        "agente-ia",
+        "transferencia-sessao",
+        "monitoramento",
+        "automacao",
+        "codigo-revisao",
+        "precisao",
+        "produtividade",
+        "economia-tempo",
+        "verificacao",
+        "roda-local",
+        "freemium",
+        "linguagem-javascript",
+        "linguagem-typescript",
+        "stack-nodejs",
+        "stack-npm",
+        "stack-mjs",
+        "plataforma-claude-code",
+        "plataforma-codex",
+        "plataforma-linux",
+        "plataforma-macos",
+        "dado-codigo",
+        "dado-sessao",
+        "dado-config",
+        "dado-tarefa",
+        "dado-instrucao",
+        "maturidade-estavel",
+        "maturidade-inativa",
+        "versao-1-0-6",
+        "releases-7",
+        "popularidade-alta",
+        "stars-30k",
+        "forks-2k",
+        "integra-codex",
+        "integra-claude-code",
+        "integra-chatgpt",
+        "integra-openai-api",
+        "integra-github",
+        "licenca-apache-20",
+        "licenca-permissiva",
+        "preco-plano-chatgpt"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟡 com ressalvas). Fonte: https://www.instagram.com/reel/Dhan9BZynJU/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/36",
+      "author": {
+        "login": "ApenasGabs",
+        "avatarUrl": "https://github.com/ApenasGabs.png",
+        "url": "https://github.com/ApenasGabs"
+      },
+      "createdAt": "2026-12-27T01:22:12Z",
+      "updatedAt": "2026-12-27T11:12:15Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-27T11:12:36.972Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/openai/codex-plugin-cc",
+        "fullName": "openai/codex-plugin-cc",
+        "description": "Use Codex from Claude Code to review code or delegate tasks.",
+        "homepage": null,
+        "language": "JavaScript",
+        "topics": [],
+        "stars": 36224,
+        "license": "Apache-2.0",
+        "pushedAt": "2026-07-08T00:17:31Z",
+        "archived": false,
+        "intro": "Use Codex from inside Claude Code for code reviews or to delegate tasks to Codex.",
+        "features": [
+          "/codex:review for a normal read-only Codex review",
+          "/codex:adversarial-review for a steerable challenge review",
+          "/codex:rescue, /codex:transfer, /codex:status, /codex:result, and /codex:cancel to delegate work, hand off sessions, and manage background…"
+        ],
+        "gettingStarted": {
+          "section": "Install",
+          "steps": [
+            "/plugin marketplace add openai/codex-plugin-cc"
+          ]
+        },
+        "health": {
+          "score": 75,
+          "hypeFlags": [],
+          "abandoned": false
+        },
+        "verdict": "green",
+        "verdictReasons": [
+          "projeto sólido (75/100)"
+        ]
+      },
+      "categories": [
+        "ai"
+      ],
+      "ecosystems": [
+        "javascript"
+      ],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
+    },
+    {
       "number": 37,
       "slug": "libredesk",
       "name": "libredesk",
@@ -1569,7 +1812,7 @@
         "url": "https://github.com/ApenasGabs"
       },
       "createdAt": "2026-12-27T01:26:42Z",
-      "updatedAt": "2026-12-27T11:11:50Z",
+      "updatedAt": "2026-12-27T11:12:10Z",
       "votes": {
         "ups": 0,
         "downs": 0,
@@ -1704,7 +1947,7 @@
         "url": "https://github.com/ApenasGabs"
       },
       "createdAt": "2026-12-27T01:28:47Z",
-      "updatedAt": "2026-12-27T11:11:46Z",
+      "updatedAt": "2026-12-27T11:12:25Z",
       "votes": {
         "ups": 0,
         "downs": 0,
@@ -1824,7 +2067,7 @@
         "url": "https://github.com/ApenasGabs"
       },
       "createdAt": "2026-12-27T01:31:38Z",
-      "updatedAt": "2026-12-27T11:11:42Z",
+      "updatedAt": "2026-12-27T11:12:11Z",
       "votes": {
         "ups": 0,
         "downs": 0,
@@ -1950,7 +2193,7 @@
         "url": "https://github.com/ApenasGabs"
       },
       "createdAt": "2026-12-27T01:42:02Z",
-      "updatedAt": "2026-12-27T11:11:38Z",
+      "updatedAt": "2026-12-27T11:12:13Z",
       "votes": {
         "ups": 0,
         "downs": 0,
@@ -2067,7 +2310,7 @@
         "url": "https://github.com/ApenasGabs"
       },
       "createdAt": "2026-12-27T01:53:10Z",
-      "updatedAt": "2026-12-27T11:11:35Z",
+      "updatedAt": "2026-12-27T11:12:00Z",
       "votes": {
         "ups": 0,
         "downs": 0,
@@ -2251,6 +2494,22 @@
         "degree": 5
       },
       {
+        "id": "tool:pipeline-templates",
+        "type": "tool",
+        "label": "pipeline-templates",
+        "slug": "pipeline-templates",
+        "color": "#facc15",
+        "degree": 4
+      },
+      {
+        "id": "tool:codex-plugin-cc",
+        "type": "tool",
+        "label": "codex-plugin-cc",
+        "slug": "codex-plugin-cc",
+        "color": "#22c55e",
+        "degree": 2
+      },
+      {
         "id": "tool:libredesk",
         "type": "tool",
         "label": "libredesk",
@@ -2295,7 +2554,7 @@
         "type": "category",
         "label": "Mobile & PWA",
         "color": "#f472b6",
-        "degree": 3
+        "degree": 4
       },
       {
         "id": "cat:testing",
@@ -2323,7 +2582,7 @@
         "type": "category",
         "label": "IA, LLMs & Agentes",
         "color": "#c084fc",
-        "degree": 9
+        "degree": 10
       },
       {
         "id": "eco:python",
@@ -2344,7 +2603,7 @@
         "type": "ecosystem",
         "label": "JavaScript/TypeScript",
         "color": "#fbbf24",
-        "degree": 7
+        "degree": 9
       },
       {
         "id": "eco:react",
@@ -2393,7 +2652,7 @@
         "type": "category",
         "label": "DevOps & Infra",
         "color": "#0ea5e9",
-        "degree": 2
+        "degree": 3
       },
       {
         "id": "cat:security",
@@ -2407,6 +2666,13 @@
         "type": "category",
         "label": "Aprendizado, Cursos & Docs",
         "color": "#fbbf24",
+        "degree": 1
+      },
+      {
+        "id": "eco:docker",
+        "type": "ecosystem",
+        "label": "Docker",
+        "color": "#0ea5e9",
         "degree": 1
       },
       {
@@ -2606,6 +2872,36 @@
       {
         "source": "tool:nuclei",
         "target": "eco:go",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:pipeline-templates",
+        "target": "cat:devops",
+        "kind": "category"
+      },
+      {
+        "source": "tool:pipeline-templates",
+        "target": "cat:mobile",
+        "kind": "category"
+      },
+      {
+        "source": "tool:pipeline-templates",
+        "target": "eco:javascript",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:pipeline-templates",
+        "target": "eco:docker",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:codex-plugin-cc",
+        "target": "cat:ai",
+        "kind": "category"
+      },
+      {
+        "source": "tool:codex-plugin-cc",
+        "target": "eco:javascript",
         "kind": "ecosystem"
       },
       {
