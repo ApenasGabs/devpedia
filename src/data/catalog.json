@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T18:38:02.935Z",
+  "generatedAt": "2026-12-28T19:10:13.707Z",
   "repo": "ApenasGabs/devpedia",
   "stats": {
-    "tools": 25,
-    "pending": 4,
+    "tools": 26,
+    "pending": 3,
     "categories": 12,
-    "edges": 63
+    "edges": 65
   },
   "tools": [
     {
@@ -2780,6 +2780,154 @@
         "source": "moderação"
       },
       "alternativeLinks": []
+    },
+    {
+      "number": 45,
+      "slug": "maigret",
+      "name": "maigret",
+      "link": "https://github.com/soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 6K websites",
+      "category": "Automação & Bots",
+      "tags": [
+        "open-source",
+        "roda-local",
+        "cli",
+        "biblioteca",
+        "app-web",
+        "app-portatil",
+        "bot-telegram",
+        "ia-provedor",
+        "ia-local",
+        "ia-hibrida",
+        "osint",
+        "investigacao",
+        "busca-usuario",
+        "extracao-perfil",
+        "busca-recursiva",
+        "automacao",
+        "reconhecimento",
+        "verificacao-identidade",
+        "economia-tempo",
+        "precisao",
+        "docker",
+        "gratuito",
+        "sem-conta",
+        "linguagem-python",
+        "stack-pypi",
+        "stack-pytest",
+        "stack-poetry",
+        "plataforma-linux",
+        "plataforma-macos",
+        "plataforma-windows",
+        "plataforma-tor",
+        "dado-usuario",
+        "dado-perfil",
+        "dado-site",
+        "dado-api",
+        "maturidade-estavel",
+        "maturidade-ativo",
+        "projeto-maduro",
+        "popularidade-alta",
+        "stars-40k",
+        "forks-3k",
+        "integra-neo4j",
+        "integra-openai",
+        "integra-flaresolverr",
+        "integra-socid-extractor",
+        "integra-xmind",
+        "licenca-mit",
+        "licenca-permissiva",
+        "preco-gratuito",
+        "preco-terceiros-pagos"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟡 com ressalvas). Fonte: https://www.instagram.com/reel/Dg1xbc7B599/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/45",
+      "author": {
+        "login": "leozizz",
+        "avatarUrl": "https://github.com/leozizz.png",
+        "url": "https://github.com/leozizz"
+      },
+      "createdAt": "2026-12-28T18:37:42Z",
+      "updatedAt": "2026-12-28T19:09:55Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-28T19:10:13.707Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/soxoj/maigret",
+        "fullName": "soxoj/maigret",
+        "description": "🕵️‍♂️ Collect a dossier on a person by username from 6K websites",
+        "homepage": "https://maigret.app/gh",
+        "language": "Python",
+        "topics": [
+          "cli",
+          "cybersecurity",
+          "identification",
+          "information-gathering",
+          "infosec",
+          "investigation",
+          "open-source",
+          "osint",
+          "osint-framework",
+          "osint-python",
+          "pentesting",
+          "python",
+          "python3",
+          "reconnaissance",
+          "redteam",
+          "scraping",
+          "sherlock",
+          "social-network",
+          "socmint",
+          "username"
+        ],
+        "stars": 42310,
+        "license": "MIT",
+        "pushedAt": "2026-12-28T14:34:25Z",
+        "archived": false,
+        "intro": "English · 简体中文 · Français",
+        "features": [
+          "Supports 10,000+ sites (see full list). A default run checks the 500 highest-ranked sites by traffic; pass -a to scan everything, or…",
+          "Embeddable in Python projects — import maigret and run searches programmatically (see library usage).",
+          "Extracts all available information about the account owner from profile pages and site APIs, including links to other accounts.",
+          "Performs recursive search using discovered usernames and other IDs.",
+          "Allows filtering by tags (site categories, countries).",
+          "Detects and partially bypasses blocks, censorship, and CAPTCHA."
+        ],
+        "gettingStarted": {
+          "section": "Local installation (pip)",
+          "steps": [
+            "pip3 install maigret",
+            "maigret username"
+          ]
+        },
+        "health": {
+          "score": 100,
+          "hypeFlags": [],
+          "abandoned": false
+        },
+        "verdict": "green",
+        "verdictReasons": [
+          "projeto sólido (100/100)"
+        ]
+      },
+      "categories": [
+        "automation"
+      ],
+      "ecosystems": [
+        "python"
+      ],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
     }
   ],
   "graph": {
@@ -2985,6 +3133,14 @@
         "degree": 1
       },
       {
+        "id": "tool:maigret",
+        "type": "tool",
+        "label": "maigret",
+        "slug": "maigret",
+        "color": "#22c55e",
+        "degree": 2
+      },
+      {
         "id": "cat:mobile",
         "type": "category",
         "label": "Mobile & PWA",
@@ -3024,7 +3180,7 @@
         "type": "ecosystem",
         "label": "Python",
         "color": "#2dd4bf",
-        "degree": 3
+        "degree": 4
       },
       {
         "id": "cat:selfhost",
@@ -3115,7 +3271,7 @@
         "type": "category",
         "label": "Automação & Bots",
         "color": "#f97316",
-        "degree": 2
+        "degree": 3
       },
       {
         "id": "cat:productivity",
@@ -3439,6 +3595,16 @@
       {
         "source": "tool:plugged",
         "target": "eco:rust",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:maigret",
+        "target": "cat:automation",
+        "kind": "category"
+      },
+      {
+        "source": "tool:maigret",
+        "target": "eco:python",
         "kind": "ecosystem"
       }
     ]
