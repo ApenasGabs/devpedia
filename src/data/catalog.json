@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T04:04:04.232Z",
+  "generatedAt": "2026-12-28T10:46:16.330Z",
   "repo": "ApenasGabs/devpedia",
   "stats": {
-    "tools": 22,
-    "pending": 4,
-    "categories": 11,
-    "edges": 57
+    "tools": 23,
+    "pending": 3,
+    "categories": 12,
+    "edges": 61
   },
   "tools": [
     {
@@ -2369,6 +2369,151 @@
         "source": "moderação"
       },
       "alternativeLinks": []
+    },
+    {
+      "number": 42,
+      "slug": "twindesk",
+      "name": "TwinDesk",
+      "link": "https://github.com/InukaAsith/TwinDesk",
+      "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
+      "category": "Mobile & PWA",
+      "tags": [
+        "open-source",
+        "app-desktop",
+        "app-mobile",
+        "app-web",
+        "cli",
+        "plugin",
+        "ia-agente",
+        "kvm-software",
+        "compartilhamento-arquivos",
+        "compartilhamento-tela",
+        "sincronizacao-area-transferencia",
+        "espelhamento-celular",
+        "controle-remoto",
+        "produtividade",
+        "comunicacao",
+        "continuidade",
+        "segunda-tela",
+        "roda-local",
+        "gratuito",
+        "sem-conta",
+        "p2p",
+        "linguagem-javascript",
+        "stack-electron",
+        "stack-rust",
+        "linguagem-kotlin",
+        "plataforma-linux",
+        "plataforma-macos",
+        "plataforma-windows",
+        "plataforma-android",
+        "plataforma-ios",
+        "plataforma-web",
+        "dado-arquivo",
+        "dado-notificacao",
+        "dado-mensagem",
+        "dado-chamada",
+        "maturidade-ativo",
+        "release-frequente",
+        "projeto-novo",
+        "popularidade-alta",
+        "stars-8k",
+        "forks-500",
+        "integra-tailscale",
+        "integra-airplay",
+        "integra-localsend",
+        "integra-claude",
+        "integra-cursor",
+        "licenca-gpl3",
+        "licenca-copyleft",
+        "preco-gratuito",
+        "preco-sem-assinatura",
+        "agente-ia"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟡 com ressalvas). Fonte: https://www.instagram.com/reel/DhJyEKDoA40/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/42",
+      "author": {
+        "login": "leozizz",
+        "avatarUrl": "https://github.com/leozizz.png",
+        "url": "https://github.com/leozizz"
+      },
+      "createdAt": "2026-12-28T04:03:47Z",
+      "updatedAt": "2026-12-28T10:45:58Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-28T10:46:16.330Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/InukaAsith/TwinDesk",
+        "fullName": "InukaAsith/TwinDesk",
+        "description": " All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
+        "homepage": "https://twindesk.org",
+        "language": "JavaScript",
+        "topics": [
+          "android",
+          "apple-ecosystem",
+          "connect",
+          "electron",
+          "file-sharing",
+          "intel-unison-alternative",
+          "ios",
+          "ios-windows",
+          "kde-connect-alternative",
+          "kvm",
+          "linux",
+          "macbook",
+          "macos",
+          "mouse-sharing",
+          "phone-link-alternative",
+          "productivity",
+          "screen-sharing",
+          "sidecar-alternative",
+          "synergy-alternative",
+          "windows"
+        ],
+        "stars": 8147,
+        "license": "GPL-3.0",
+        "pushedAt": "2026-12-28T09:44:46Z",
+        "archived": false,
+        "intro": "Your Mac, PC, Linux box, Android phone and iPhone, working as one desk. One mouse and keyboard for every computer. Screens, files, clipboard, notifications, cameras, calls and texts, shared. A plugin store with Notchie at your screen's edge, AI agents, a command palette, phone games on your keyboard, automations and themes. Free and open source. No account, no cloud, and on iPhone not even an app to install. An…",
+        "features": [],
+        "gettingStarted": {
+          "section": "Install the app",
+          "steps": [
+            "Install AltStore or SideStore on the iPhone.",
+            "Tap Add to AltStore (or SideStore) above on the iPhone, or add this source by hand:",
+            "Install TwinDesk from the source. It updates from there when a new version is out."
+          ]
+        },
+        "health": {
+          "score": 100,
+          "hypeFlags": [],
+          "abandoned": false
+        },
+        "verdict": "green",
+        "verdictReasons": [
+          "projeto sólido (100/100)"
+        ]
+      },
+      "categories": [
+        "mobile",
+        "ai",
+        "productivity"
+      ],
+      "ecosystems": [
+        "javascript"
+      ],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
     }
   ],
   "graph": {
@@ -2550,11 +2695,19 @@
         "degree": 3
       },
       {
+        "id": "tool:twindesk",
+        "type": "tool",
+        "label": "TwinDesk",
+        "slug": "twindesk",
+        "color": "#22c55e",
+        "degree": 4
+      },
+      {
         "id": "cat:mobile",
         "type": "category",
         "label": "Mobile & PWA",
         "color": "#f472b6",
-        "degree": 4
+        "degree": 5
       },
       {
         "id": "cat:testing",
@@ -2582,7 +2735,7 @@
         "type": "category",
         "label": "IA, LLMs & Agentes",
         "color": "#c084fc",
-        "degree": 10
+        "degree": 11
       },
       {
         "id": "eco:python",
@@ -2603,7 +2756,7 @@
         "type": "ecosystem",
         "label": "JavaScript/TypeScript",
         "color": "#fbbf24",
-        "degree": 9
+        "degree": 10
       },
       {
         "id": "eco:react",
@@ -2681,6 +2834,13 @@
         "label": "Automação & Bots",
         "color": "#f97316",
         "degree": 2
+      },
+      {
+        "id": "cat:productivity",
+        "type": "category",
+        "label": "Produtividade & DX",
+        "color": "#a78bfa",
+        "degree": 1
       }
     ],
     "edges": [
@@ -2966,6 +3126,26 @@
       },
       {
         "source": "tool:openclaw",
+        "target": "eco:javascript",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:twindesk",
+        "target": "cat:mobile",
+        "kind": "category"
+      },
+      {
+        "source": "tool:twindesk",
+        "target": "cat:ai",
+        "kind": "category"
+      },
+      {
+        "source": "tool:twindesk",
+        "target": "cat:productivity",
+        "kind": "category"
+      },
+      {
+        "source": "tool:twindesk",
         "target": "eco:javascript",
         "kind": "ecosystem"
       }
