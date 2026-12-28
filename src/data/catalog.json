@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T13:04:19.871Z",
+  "generatedAt": "2026-12-28T17:46:43.664Z",
   "repo": "ApenasGabs/devpedia",
   "stats": {
-    "tools": 23,
-    "pending": 5,
+    "tools": 24,
+    "pending": 4,
     "categories": 12,
-    "edges": 61
+    "edges": 62
   },
   "tools": [
     {
@@ -2514,6 +2514,134 @@
         "source": "moderação"
       },
       "alternativeLinks": []
+    },
+    {
+      "number": 43,
+      "slug": "mystify",
+      "name": "Mystify",
+      "link": "https://github.com/Angelydapeely56/Mystify",
+      "description": "Mystify is an independent Spotify desktop client for Windows, built in Rust. Customize the sidebar, create themes, follow synced lyrics, and manage your queue with undo.",
+      "category": "Mídia & Áudio",
+      "tags": [
+        "open-source",
+        "roda-local",
+        "app-desktop",
+        "app-portatil",
+        "mini-player",
+        "plugin",
+        "sem-ia",
+        "cliente-spotify",
+        "tocador-musica",
+        "letras-sincronizadas",
+        "equalizador",
+        "gerenciador-fila",
+        "cast-audio",
+        "estatisticas-escuta",
+        "musica",
+        "audio-lossless",
+        "descoberta-musical",
+        "personalizacao",
+        "offline",
+        "gratuito",
+        "requer-conta-spotify",
+        "linguagem-rust",
+        "stack-wgpu",
+        "stack-quickjs",
+        "linguagem-javascript",
+        "linguagem-css",
+        "plataforma-windows",
+        "plataforma-linux",
+        "plataforma-macos",
+        "dado-audio",
+        "dado-letra",
+        "dado-playlist",
+        "dado-historico",
+        "projeto-novo",
+        "maturidade-ativo",
+        "release-frequente",
+        "versao-0x",
+        "popularidade-media",
+        "stars-500",
+        "popularidade-crescente",
+        "integra-spotify",
+        "integra-google-cast",
+        "integra-sonos",
+        "integra-dlna",
+        "integra-lrclib",
+        "integra-spicetify",
+        "licenca-mit",
+        "licenca-permissiva",
+        "preco-gratuito",
+        "preco-sem-assinatura"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟡 com ressalvas). Fonte: https://www.instagram.com/reel/DhaFozuNSob/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/43",
+      "author": {
+        "login": "leozizz",
+        "avatarUrl": "https://github.com/leozizz.png",
+        "url": "https://github.com/leozizz"
+      },
+      "createdAt": "2026-12-28T12:06:11Z",
+      "updatedAt": "2026-12-28T17:46:23Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-28T17:46:43.664Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/Angelydapeely56/Mystify",
+        "fullName": "Angelydapeely56/Mystify",
+        "description": "Mystify is an independent Spotify desktop client for Windows, built in Rust. Customize the sidebar, create themes, follow synced lyrics, and manage your queue with undo.",
+        "homepage": null,
+        "language": "Rust",
+        "topics": [
+          "lyrics",
+          "music-player",
+          "rust",
+          "spotify",
+          "themes",
+          "windows"
+        ],
+        "stars": 508,
+        "license": "MIT",
+        "pushedAt": "2026-12-28T17:34:03Z",
+        "archived": false,
+        "intro": "A fast, native Spotify client for Windows — GPU-rendered in Rust with no Electron or Chromium.",
+        "features": [],
+        "gettingStarted": {
+          "section": "Getting Started",
+          "steps": [
+            "Download *Mystify--Setup.exe* (Windows installer) or Mystify--Portable.exe** (standalone, no install required) from GitHub Releases.",
+            "(Optional) Windows builds are currently unsigned. You can verify your download against SHA256SUMS.txt on the release page:",
+            "Launch Mystify, sign in with your Spotify account, and pick This computer in Devices to play audio natively. (Features like Lossless/FLAC audio require a…"
+          ]
+        },
+        "health": {
+          "score": 90,
+          "hypeFlags": [
+            "projeto muito novo (4d)"
+          ],
+          "abandoned": false
+        },
+        "verdict": "green",
+        "verdictReasons": [
+          "projeto sólido (90/100)"
+        ]
+      },
+      "categories": [],
+      "ecosystems": [
+        "rust"
+      ],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
     }
   ],
   "graph": {
@@ -2703,6 +2831,14 @@
         "degree": 4
       },
       {
+        "id": "tool:mystify",
+        "type": "tool",
+        "label": "Mystify",
+        "slug": "mystify",
+        "color": "#22c55e",
+        "degree": 1
+      },
+      {
         "id": "cat:mobile",
         "type": "category",
         "label": "Mobile & PWA",
@@ -2728,7 +2864,7 @@
         "type": "ecosystem",
         "label": "Rust",
         "color": "#fb923c",
-        "degree": 3
+        "degree": 4
       },
       {
         "id": "cat:ai",
@@ -3147,6 +3283,11 @@
       {
         "source": "tool:twindesk",
         "target": "eco:javascript",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:mystify",
+        "target": "eco:rust",
         "kind": "ecosystem"
       }
     ]
