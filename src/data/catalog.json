@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T17:46:43.664Z",
+  "generatedAt": "2026-12-28T17:58:23.827Z",
   "repo": "ApenasGabs/devpedia",
   "stats": {
-    "tools": 24,
-    "pending": 4,
+    "tools": 25,
+    "pending": 3,
     "categories": 12,
-    "edges": 62
+    "edges": 63
   },
   "tools": [
     {
@@ -2642,6 +2642,144 @@
         "source": "moderação"
       },
       "alternativeLinks": []
+    },
+    {
+      "number": 44,
+      "slug": "plugged",
+      "name": "plugged",
+      "link": "https://github.com/TriptoAfsin/plugged",
+      "description": "See what's plugged into your computer, how it's connected, and whether it runs at full speed. A fast, native hardware inspector in Rust + GPUI: USB, PCIe, NVMe, RAM, Bluetooth, displays.",
+      "category": "Utilitários de sistema",
+      "tags": [
+        "open-source",
+        "roda-local",
+        "app-desktop",
+        "cli",
+        "app-portatil",
+        "headless",
+        "mcp-server",
+        "ia-agente",
+        "ia-somente-leitura",
+        "inspetor-hardware",
+        "diagnostico",
+        "deteccao-gargalo",
+        "saude-disco",
+        "inventario-hardware",
+        "monitoramento-dispositivo",
+        "diagnostico-hardware",
+        "solucao-problemas",
+        "homelab",
+        "manutencao",
+        "gratuito",
+        "sem-conta",
+        "sem-telemetria",
+        "linguagem-rust",
+        "stack-gpui",
+        "stack-vulkan",
+        "build-cargo",
+        "plataforma-windows",
+        "plataforma-macos",
+        "plataforma-linux",
+        "plataforma-arm",
+        "dado-hardware",
+        "dado-usb",
+        "dado-rede",
+        "dado-disco",
+        "dado-bluetooth",
+        "maturidade-ativo",
+        "release-frequente",
+        "projeto-novo",
+        "popularidade-media",
+        "stars-900",
+        "releases-25",
+        "integra-mcp",
+        "integra-claude",
+        "integra-homebrew",
+        "integra-scoop",
+        "integra-microsoft-store",
+        "licenca-agpl3",
+        "licenca-copyleft",
+        "preco-gratuito",
+        "preco-doacao"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟡 com ressalvas). Fonte: https://www.instagram.com/reel/DhdeR6yNCnH/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/44",
+      "author": {
+        "login": "leozizz",
+        "avatarUrl": "https://github.com/leozizz.png",
+        "url": "https://github.com/leozizz"
+      },
+      "createdAt": "2026-12-28T13:04:01Z",
+      "updatedAt": "2026-12-28T17:58:07Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-28T17:58:23.827Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/TriptoAfsin/plugged",
+        "fullName": "TriptoAfsin/plugged",
+        "description": "See what's plugged into your computer, how it's connected, and whether it runs at full speed. A fast, native hardware inspector in Rust + GPUI: USB, PCIe, NVMe, RAM, Bluetooth, displays.",
+        "homepage": "https://plugged.t21.dev",
+        "language": "Rust",
+        "topics": [
+          "bluetooth",
+          "cross-platform",
+          "desktop-app",
+          "device-manager",
+          "diagnostics",
+          "gpui",
+          "hardware",
+          "hardware-info",
+          "linux",
+          "macos",
+          "native-app",
+          "nvme",
+          "pcie",
+          "ram",
+          "rust",
+          "ssd",
+          "system-information",
+          "usb",
+          "usb-c",
+          "windows"
+        ],
+        "stars": 930,
+        "license": "AGPL-3.0",
+        "pushedAt": "2026-12-28T17:55:52Z",
+        "archived": false,
+        "intro": "See what's plugged into your computer, how it's connected, and whether it runs at full speed. A small, fast, native hardware inspector for Windows, macOS and Linux, written in Rust with GPUI.",
+        "features": [],
+        "gettingStarted": {
+          "section": "Install",
+          "steps": [
+            "brew install --cask triptoafsin/tap/plugged"
+          ]
+        },
+        "health": {
+          "score": 88,
+          "hypeFlags": [],
+          "abandoned": false
+        },
+        "verdict": "green",
+        "verdictReasons": [
+          "projeto sólido (88/100)"
+        ]
+      },
+      "categories": [],
+      "ecosystems": [
+        "rust"
+      ],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
     }
   ],
   "graph": {
@@ -2839,6 +2977,14 @@
         "degree": 1
       },
       {
+        "id": "tool:plugged",
+        "type": "tool",
+        "label": "plugged",
+        "slug": "plugged",
+        "color": "#22c55e",
+        "degree": 1
+      },
+      {
         "id": "cat:mobile",
         "type": "category",
         "label": "Mobile & PWA",
@@ -2864,7 +3010,7 @@
         "type": "ecosystem",
         "label": "Rust",
         "color": "#fb923c",
-        "degree": 4
+        "degree": 5
       },
       {
         "id": "cat:ai",
@@ -3287,6 +3433,11 @@
       },
       {
         "source": "tool:mystify",
+        "target": "eco:rust",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:plugged",
         "target": "eco:rust",
         "kind": "ecosystem"
       }
