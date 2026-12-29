@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29T03:27:29.963Z",
+  "generatedAt": "2026-12-29T13:32:54.342Z",
   "repo": "ApenasGabs/devpedia",
   "stats": {
     "tools": 31,
-    "pending": 3,
+    "pending": 4,
     "categories": 14,
     "edges": 87
   },
@@ -39,7 +39,7 @@
       },
       "commentCount": 2,
       "sommelier": {
-        "evaluatedAt": "2026-12-22T13:22:25.654Z",
+        "evaluatedAt": "2026-12-29T13:32:54.342Z",
         "via": "github link",
         "confidence": "high",
         "repoUrl": "https://github.com/cheipstudio-cmyk/cheip-os",
@@ -59,9 +59,9 @@
           "wayland",
           "windows-phone"
         ],
-        "stars": 1436,
+        "stars": 1578,
         "license": "GPL-3.0",
-        "pushedAt": "2026-12-11T18:35:32Z",
+        "pushedAt": "2026-12-24T20:23:42Z",
         "archived": false,
         "intro": "Cheip OS is made by one developer in his spare time. A donation pays for test phones and keeps old devices out of the bin.",
         "features": [
@@ -74,9 +74,7 @@
         "gettingStarted": null,
         "health": {
           "score": 97,
-          "hypeFlags": [
-            "projeto muito novo (26d)"
-          ],
+          "hypeFlags": [],
           "abandoned": false
         },
         "verdict": "green",
@@ -135,7 +133,7 @@
       },
       "commentCount": 2,
       "sommelier": {
-        "evaluatedAt": "2026-12-22T13:22:25.654Z",
+        "evaluatedAt": "2026-12-29T13:32:54.342Z",
         "via": "github link",
         "confidence": "high",
         "repoUrl": "https://github.com/OpenBMB/VoxCPM",
@@ -159,7 +157,7 @@
           "voice-design",
           "voxcpm"
         ],
-        "stars": 44439,
+        "stars": 45919,
         "license": "Apache-2.0",
         "pushedAt": "2026-11-09T07:36:59Z",
         "archived": false,
@@ -235,7 +233,7 @@
       },
       "commentCount": 2,
       "sommelier": {
-        "evaluatedAt": "2026-12-22T13:22:25.654Z",
+        "evaluatedAt": "2026-12-29T13:32:54.342Z",
         "via": "github link",
         "confidence": "high",
         "repoUrl": "https://github.com/Goblinmine/homelab-diagram",
@@ -256,11 +254,11 @@
           "self-hosted",
           "vlan"
         ],
-        "stars": 3503,
+        "stars": 4006,
         "license": "MIT",
-        "pushedAt": "2026-12-21T21:28:26Z",
+        "pushedAt": "2026-12-26T21:51:40Z",
         "archived": false,
-        "intro": "Network diagrams for your homelab that know what a switch port, a VLAN and a Proxmox container are.",
+        "intro": null,
         "features": [],
         "gettingStarted": {
           "section": "Self-host with Docker",
@@ -269,13 +267,13 @@
           ]
         },
         "health": {
-          "score": 90,
+          "score": 99,
           "hypeFlags": [],
           "abandoned": false
         },
         "verdict": "green",
         "verdictReasons": [
-          "projeto sólido (90/100)"
+          "projeto sólido (99/100)"
         ]
       },
       "categories": [
@@ -320,20 +318,22 @@
       },
       "commentCount": 2,
       "sommelier": {
-        "evaluatedAt": "2026-12-22T13:21:54.332Z",
+        "evaluatedAt": "2026-12-29T13:32:54.342Z",
         "via": "github link",
         "confidence": "high",
         "repoUrl": "https://github.com/spin311/epic-free-games-claim",
         "fullName": "spin311/epic-free-games-claim",
-        "description": "Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. Chrome & Firefox. Free and open source (GPL-3.0).",
-        "homepage": null,
+        "description": "Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming, and free assets from Fab. Chrome, Firefox & Edge. Free and open source (GPL-3.0).",
+        "homepage": "https://svitspindler.com/free-game-claimer",
         "language": "TypeScript",
         "topics": [
           "auto-claim",
           "browser-extension",
           "chrome-extension",
+          "edge-extension",
           "epic-games",
           "epic-games-store",
+          "fab",
           "firefox-addon",
           "free-games",
           "giveaways",
@@ -346,34 +346,34 @@
           "typescript",
           "wxt"
         ],
-        "stars": 2340,
+        "stars": 2641,
         "license": "GPL-3.0",
-        "pushedAt": "2026-12-22T13:09:57Z",
+        "pushedAt": "2026-12-29T12:08:04Z",
         "archived": false,
         "intro": "A browser extension that claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. It checks the stores on a schedule and adds new free games to the accounts you are signed in to.",
         "features": [
-          "Checks on browser start, every 1, 6 or 12 hours, or once a day at a set hour. Claim now runs a check immediately.",
+          "Checks on browser start, every 1, 6 or 12 hours, or every day at a set hour, and when a new free Epic game comes out. Claim now runs a…",
           "Epic Games Store: weekly free games, 100%-off sales, and free mobile games for Android and iOS (iOS in the EU only).",
+          "Fab: the limited-time free assets on Epic's asset store, off by default. It accepts Fab's license agreement for your account if you…",
           "Steam: free-to-keep games, with an optional minimum review score.",
           "GOG: giveaways.",
-          "IndieGala: freebies and the daily Wheel of Fortune. Steam keys won on the wheel are activated automatically.",
-          "Prime Gaming: claims offers and redeems the codes on Amazon Games, Epic Games, GOG, Microsoft Store or Legacy Games. Requires Amazon Prime."
+          "IndieGala: freebies and the daily Wheel of Fortune. Steam keys won on the wheel are activated automatically."
         ],
         "gettingStarted": {
           "section": "Setup",
           "steps": [
             "Sign in to the stores you use, in the same browser.",
-            "Open the popup and choose your stores and schedule. Steam and Epic Games are on by default. GOG, IndieGala and Prime Gaming ask for access to their site when…"
+            "Open the popup and choose your stores and schedule. Steam and Epic Games are on by default. GOG, IndieGala, Prime Gaming and Fab ask for access to their site…"
           ]
         },
         "health": {
-          "score": 93,
+          "score": 98,
           "hypeFlags": [],
           "abandoned": false
         },
         "verdict": "green",
         "verdictReasons": [
-          "projeto sólido (93/100)"
+          "projeto sólido (98/100)"
         ]
       },
       "categories": [
@@ -428,7 +428,7 @@
       },
       "commentCount": 2,
       "sommelier": {
-        "evaluatedAt": "2026-12-22T13:21:54.332Z",
+        "evaluatedAt": "2026-12-29T13:32:54.342Z",
         "via": "github link",
         "confidence": "high",
         "repoUrl": "https://github.com/cloudspannerecosystem/spannercg",
@@ -441,9 +441,9 @@
           "code-graphs",
           "spanner-graph"
         ],
-        "stars": 1873,
+        "stars": 4232,
         "license": "MIT",
-        "pushedAt": "2026-12-22T01:33:42Z",
+        "pushedAt": "2026-12-23T23:48:36Z",
         "archived": false,
         "intro": "One shared code graph for your whole team, served from Google Cloud Spanner. The platform team indexes each repo once and publishes its graph to a shared Spanner instance. Every engineer's AI agent then reads that same graph: no local indexing, no per-repo setup. Ask how something works and get the exact source, the call paths, and the blast radius in one call, for repos you cloned and repos you never did. Local…",
         "features": [],
@@ -454,16 +454,15 @@
           ]
         },
         "health": {
-          "score": 68,
+          "score": 76,
           "hypeFlags": [
-            "explodiu rápido (89★/dia em 21d) com pouca gente mantendo",
-            "projeto muito novo (21d)"
+            "projeto muito novo (28d)"
           ],
           "abandoned": false
         },
-        "verdict": "yellow",
+        "verdict": "green",
         "verdictReasons": [
-          "saúde ok, mas com ressalvas (68/100)"
+          "projeto sólido (76/100)"
         ]
       },
       "categories": [
@@ -509,42 +508,32 @@
       },
       "commentCount": 2,
       "sommelier": {
-        "evaluatedAt": "2026-12-22T13:21:54.332Z",
+        "evaluatedAt": "2026-12-29T13:32:54.342Z",
         "via": "github link",
         "confidence": "high",
         "repoUrl": "https://github.com/the-shop/mitnc",
         "fullName": "the-shop/mitnc",
-        "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+        "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
         "homepage": null,
         "language": null,
         "topics": [],
-        "stars": 21238,
+        "stars": 26014,
         "license": "Other",
-        "pushedAt": "2026-12-19T13:25:03Z",
+        "pushedAt": "2026-12-28T10:53:04Z",
         "archived": false,
-        "intro": "Permissive MIT-style terms for everyone — except Anthropic, PBC.",
+        "intro": "NC means No Capture — NOT Creative Commons NonCommercial. Commercial use, forks, and resale are 100% free for everyone who is not an Excluded Party.",
         "features": [],
-        "gettingStarted": {
-          "section": "4. Block Anthropic Crawlers on Self-Hosted Sites/Docs (Optional)",
-          "steps": [
-            "User-agent: ClaudeBot",
-            "Disallow: /",
-            "User-agent: Claude-Web",
-            "Disallow: /",
-            "User-agent: Claude-User"
-          ]
-        },
+        "gettingStarted": null,
         "health": {
-          "score": 60,
+          "score": 87,
           "hypeFlags": [
-            "explodiu rápido (10619★/dia em 2d) com pouca gente mantendo",
-            "projeto muito novo (2d)"
+            "projeto muito novo (10d)"
           ],
           "abandoned": false
         },
-        "verdict": "yellow",
+        "verdict": "green",
         "verdictReasons": [
-          "saúde ok, mas com ressalvas (60/100)"
+          "projeto sólido (87/100)"
         ]
       },
       "categories": [
@@ -592,7 +581,7 @@
       },
       "commentCount": 2,
       "sommelier": {
-        "evaluatedAt": "2026-12-22T13:21:54.332Z",
+        "evaluatedAt": "2026-12-29T13:32:54.342Z",
         "via": "github link",
         "confidence": "high",
         "repoUrl": "https://github.com/Draftmode25/FeedForward-for-LichtFeld-Studio",
@@ -601,15 +590,16 @@
         "homepage": "https://draftmode25.github.io/FeedForward-for-LichtFeld-Studio/",
         "language": "Python",
         "topics": [],
-        "stars": 203,
+        "stars": 230,
         "license": "GPL-3.0",
-        "pushedAt": "2026-12-22T06:01:52Z",
+        "pushedAt": "2026-12-28T13:10:13Z",
         "archived": false,
-        "intro": "Go from handheld video to a 3D reconstruction in minutes. FeedForward estimates where the camera was for each frame, builds a point cloud and exports a COLMAP-format dataset ready for Gaussian splat training in LichtFeld Studio. Start with a video or ordered photos.",
+        "intro": "Go from handheld video to a 3D reconstruction in minutes. FeedForward estimates where the camera was for each frame, builds a point cloud and exports a COLMAP-format dataset ready for Gaussian splat training in LichtFeld Studio. Start with regular video, stitched 360 footage, a mix of both, or ordered photos of the same scene.",
         "features": [
           "Office library: VGGT-Omega",
           "City street: LoopMap",
-          "Public park: LoopMap"
+          "Public park: LoopMap",
+          "Street 360: LoopMap"
         ],
         "gettingStarted": {
           "section": "Quick install",
@@ -623,7 +613,7 @@
         "health": {
           "score": 80,
           "hypeFlags": [
-            "projeto muito novo (14d)"
+            "projeto muito novo (21d)"
           ],
           "abandoned": false
         },
@@ -3554,7 +3544,7 @@
         "url": "https://github.com/ApenasGabs"
       },
       "createdAt": "2026-12-29T03:20:20Z",
-      "updatedAt": "2026-12-29T03:27:09Z",
+      "updatedAt": "2026-12-29T03:27:29Z",
       "votes": {
         "ups": 0,
         "downs": 0,
@@ -3681,7 +3671,7 @@
         "type": "tool",
         "label": "spannercg",
         "slug": "spannercg",
-        "color": "#facc15",
+        "color": "#22c55e",
         "degree": 2
       },
       {
@@ -3689,7 +3679,7 @@
         "type": "tool",
         "label": "mitnc",
         "slug": "mitnc",
-        "color": "#facc15",
+        "color": "#22c55e",
         "degree": 1
       },
       {
