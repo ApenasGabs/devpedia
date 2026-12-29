@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-29T18:08:07.891Z",
+  "generatedAt": "2026-12-29T20:43:43.336Z",
   "repo": "ApenasGabs/devpedia",
   "stats": {
-    "tools": 32,
-    "pending": 6,
+    "tools": 35,
+    "pending": 3,
     "categories": 14,
-    "edges": 89
+    "edges": 97
   },
   "tools": [
     {
@@ -3775,6 +3775,373 @@
         "source": "moderação"
       },
       "alternativeLinks": []
+    },
+    {
+      "number": 52,
+      "slug": "openfx",
+      "name": "OpenFX",
+      "link": "https://github.com/selimagirel/OpenFX",
+      "description": "A browser-based pixel art studio with 108 customizable effects, weapons, HUDs and game screens. Export PNG sprite sheets, layers and JSON.",
+      "category": "Design, UI & Prototipação",
+      "tags": [
+        "open-source",
+        "app-web",
+        "editor",
+        "site-estatico",
+        "sem-ia",
+        "pixel-art",
+        "efeitos-visuais",
+        "geracao-sprites",
+        "design-ui",
+        "prototipacao-jogo",
+        "edicao-pixel",
+        "animacao-2d",
+        "criacao",
+        "produtividade",
+        "precisao",
+        "reuso",
+        "economia-tempo",
+        "visualizacao",
+        "personalizacao",
+        "gratuito",
+        "roda-local",
+        "sem-conta",
+        "sem-instalacao",
+        "sem-backend",
+        "linguagem-javascript",
+        "linguagem-html",
+        "stack-canvas",
+        "stack-es-modules",
+        "ecossistema-javascript",
+        "plataforma-web",
+        "plataforma-navegador",
+        "plataforma-desktop",
+        "plataforma-vercel",
+        "dado-pixel-art",
+        "dado-sprite",
+        "dado-json",
+        "dado-png",
+        "dado-paleta",
+        "dado-camada",
+        "dado-preset",
+        "maturidade-ativo",
+        "projeto-novo",
+        "maturidade-inicial",
+        "popularidade-baixa",
+        "stars-100",
+        "forks-12",
+        "integra-vercel",
+        "licenca-mit",
+        "licenca-permissiva",
+        "preco-gratuito"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟡 com ressalvas). Fonte: https://www.instagram.com/reel/DhUFPieBV6U/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/52",
+      "author": {
+        "login": "leozizz",
+        "avatarUrl": "https://github.com/leozizz.png",
+        "url": "https://github.com/leozizz"
+      },
+      "createdAt": "2026-12-29T17:58:42Z",
+      "updatedAt": "2026-12-29T20:43:30Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-29T20:43:43.336Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/selimagirel/OpenFX",
+        "fullName": "selimagirel/OpenFX",
+        "description": "A browser-based pixel art studio with 108 customizable effects, weapons, HUDs and game screens. Export PNG sprite sheets, layers and JSON.",
+        "homepage": "https://openfx.vercel.app/",
+        "language": "JavaScript",
+        "topics": [],
+        "stars": 105,
+        "license": "MIT",
+        "pushedAt": "2026-12-25T18:20:38Z",
+        "archived": false,
+        "intro": "Pixel art effects and game interfaces, made in your browser. 133 presets · 7 collections · PNG sprite sheets, layers and JSON",
+        "features": [],
+        "gettingStarted": null,
+        "health": {
+          "score": 58,
+          "hypeFlags": [
+            "projeto muito novo (8d)"
+          ],
+          "abandoned": false
+        },
+        "verdict": "yellow",
+        "verdictReasons": [
+          "saúde ok, mas com ressalvas (58/100)"
+        ]
+      },
+      "categories": [
+        "design"
+      ],
+      "ecosystems": [
+        "javascript"
+      ],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
+    },
+    {
+      "number": 53,
+      "slug": "aiagents-stock",
+      "name": "aiagents-stock",
+      "link": "https://github.com/oficcejo/aiagents-stock",
+      "description": "复合多AI智能体股票团队分析盯盘系统，基于多个ai智能体，模拟证券分析师团队分析过程，提供全方位的股票投资分析和决策建议，新增游资龙虎榜跟踪分析、板块预警轮动分析，支持批量多线程分析，支持实时监测关键点位，发送警报信息，预留miniqmt接口，支持量化交易，真正做到了ai帮你来炒股，适合大陆A股。下方测试网站请填入deepseek临时key，测试完请删除，否则有泄露风险。注：测试云服务访问过多，数据源有可能会拒绝，如需使用，请部署本地。",
+      "category": "IA, LLMs & Agentes",
+      "tags": [
+        "app-web",
+        "painel-dashboard",
+        "sistema",
+        "ia-provedor",
+        "analise-acoes",
+        "selecao-acoes",
+        "monitoramento-mercado",
+        "trading-quantitativo",
+        "analise-fundamentalista",
+        "analise-tecnica",
+        "geracao-relatorio",
+        "investimento",
+        "automacao",
+        "monitoramento",
+        "precisao",
+        "economia-tempo",
+        "organizacao",
+        "visibilidade",
+        "self-hosted",
+        "docker",
+        "roda-local",
+        "freemium",
+        "gratuito",
+        "linguagem-python",
+        "stack-streamlit",
+        "stack-docker",
+        "ecossistema-python",
+        "stack-playwright",
+        "plataforma-web",
+        "plataforma-windows",
+        "plataforma-linux",
+        "plataforma-macos",
+        "dado-acao",
+        "dado-mercado",
+        "dado-noticia",
+        "dado-preco",
+        "dado-relatorio",
+        "dado-carteira",
+        "maturidade-ativo",
+        "popularidade-media",
+        "stars-2k",
+        "forks-600",
+        "integra-deepseek",
+        "integra-tushare",
+        "integra-akshare",
+        "integra-dingtalk",
+        "integra-miniqmt",
+        "licenca-ausente",
+        "preco-gratuito",
+        "preco-terceiros-pagos"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟡 com ressalvas). Fonte: https://www.instagram.com/reel/Deq1je7DsyF/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/53",
+      "author": {
+        "login": "leozizz",
+        "avatarUrl": "https://github.com/leozizz.png",
+        "url": "https://github.com/leozizz"
+      },
+      "createdAt": "2026-12-29T18:05:45Z",
+      "updatedAt": "2026-12-29T20:43:27Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-29T20:43:43.336Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/oficcejo/aiagents-stock",
+        "fullName": "oficcejo/aiagents-stock",
+        "description": "复合多AI智能体股票团队分析盯盘系统，基于多个ai智能体，模拟证券分析师团队分析过程，提供全方位的股票投资分析和决策建议，新增游资龙虎榜跟踪分析、板块预警轮动分析，支持批量多线程分析，支持实时监测关键点位，发送警报信息，预留miniqmt接口，支持量化交易，真正做到了ai帮你来炒股，适合大陆A股。下方测试网站请填入deepseek临时key，测试完请删除，否则有泄露风险。注：测试云服务访问过多，数据源有可能会拒绝，如需使用，请部署本地。",
+        "homepage": null,
+        "language": "Python",
+        "topics": [],
+        "stars": 2175,
+        "license": null,
+        "pushedAt": "2026-10-10T10:42:49Z",
+        "archived": false,
+        "intro": "在股市摸爬滚打多年，自学自编各种指标，花冤枉钱学习了各种战法各种策略，也曾入各种小班，总是赚少赔多，逐渐失去在股市玩的信心。自从去年 deepseek 上市，一直探索用 AI 辅助分析，近日受 tradingagents 项目启发（感谢原作），多 agent 结合跟踪主力资金战法（某指每年收费6000rmb），用各种 AI 辅助编程，拼凑了这么个小程序。根据软件提供的辅助信息，实盘测试胜率还是挺高的，并且逐步形成了自己的交易系统，近一个月来，账户也慢慢在扭亏为盈。",
+        "features": [],
+        "gettingStarted": null,
+        "health": {
+          "score": 58,
+          "hypeFlags": [
+            "sem licença: uso em projeto pode ser juridicamente arriscado"
+          ],
+          "abandoned": false
+        },
+        "verdict": "yellow",
+        "verdictReasons": [
+          "saúde ok, mas com ressalvas (58/100)"
+        ]
+      },
+      "categories": [
+        "ai"
+      ],
+      "ecosystems": [
+        "python"
+      ],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
+    },
+    {
+      "number": 54,
+      "slug": "chrome-devtools-mcp",
+      "name": "chrome-devtools-mcp",
+      "link": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "category": "MCP & Servidores de Agentes",
+      "tags": [
+        "open-source",
+        "mcp-server",
+        "agente-ia",
+        "cli",
+        "skill-agente",
+        "plugin-agente",
+        "ia-provedor",
+        "depuracao-navegador",
+        "automacao-navegador",
+        "analise-performance",
+        "captura-tela",
+        "inspecao-rede",
+        "auditoria-acessibilidade",
+        "depuracao-memoria",
+        "depuracao",
+        "produtividade",
+        "precisao",
+        "automacao",
+        "performance",
+        "economia-tempo",
+        "visibilidade",
+        "gratuito",
+        "roda-local",
+        "sem-conta",
+        "linguagem-typescript",
+        "stack-nodejs",
+        "stack-npm",
+        "stack-puppeteer",
+        "ecossistema-node",
+        "plataforma-chrome",
+        "plataforma-claude-code",
+        "plataforma-cursor",
+        "plataforma-copilot",
+        "plataforma-codex",
+        "plataforma-antigravity",
+        "plataforma-gemini-cli",
+        "dado-navegador",
+        "dado-trace",
+        "dado-console",
+        "dado-rede",
+        "dado-screenshot",
+        "maturidade-estavel",
+        "maturidade-ativo",
+        "popularidade-alta",
+        "stars-60k",
+        "forks-4k",
+        "integra-chrome",
+        "integra-puppeteer",
+        "integra-crux",
+        "licenca-bsd-3-clause",
+        "preco-gratuito"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟡 com ressalvas). Fonte: https://www.instagram.com/reel/DhLjXdgOcDJ/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/54",
+      "author": {
+        "login": "leozizz",
+        "avatarUrl": "https://github.com/leozizz.png",
+        "url": "https://github.com/leozizz"
+      },
+      "createdAt": "2026-12-29T18:07:46Z",
+      "updatedAt": "2026-12-29T20:43:34Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-29T20:43:43.336Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "fullName": "ChromeDevTools/chrome-devtools-mcp",
+        "description": "Chrome DevTools for coding agents",
+        "homepage": "https://developer.chrome.com/docs/devtools/agents",
+        "language": "TypeScript",
+        "topics": [
+          "browser",
+          "chrome",
+          "chrome-devtools",
+          "debugging",
+          "devtools",
+          "mcp",
+          "mcp-server",
+          "puppeteer"
+        ],
+        "stars": 64961,
+        "license": "BSD-3-Clause",
+        "pushedAt": "2026-12-29T15:52:52Z",
+        "archived": false,
+        "intro": "Chrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Protocol (MCP) server and as a [CLI][cli]. Both give your AI coding assistant access to the full power of Chrome DevTools for reliable automation, in-depth debugging, and performance analysis.",
+        "features": [
+          "Get performance insights: Uses [Chrome",
+          "Advanced browser debugging: Analyze network requests, take screenshots and",
+          "Reliable automation. Uses"
+        ],
+        "gettingStarted": {
+          "section": "Usage statistics",
+          "steps": [
+            "\"args\": [\"-y\", \"chrome-devtools-mcp@latest\", \"--no-usage-statistics\"]"
+          ]
+        },
+        "health": {
+          "score": 100,
+          "hypeFlags": [],
+          "abandoned": false
+        },
+        "verdict": "green",
+        "verdictReasons": [
+          "projeto sólido (100/100)"
+        ]
+      },
+      "categories": [
+        "mcp",
+        "ai",
+        "automation"
+      ],
+      "ecosystems": [
+        "javascript"
+      ],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
     }
   ],
   "graph": {
@@ -4036,6 +4403,30 @@
         "degree": 2
       },
       {
+        "id": "tool:openfx",
+        "type": "tool",
+        "label": "OpenFX",
+        "slug": "openfx",
+        "color": "#facc15",
+        "degree": 2
+      },
+      {
+        "id": "tool:aiagents-stock",
+        "type": "tool",
+        "label": "aiagents-stock",
+        "slug": "aiagents-stock",
+        "color": "#facc15",
+        "degree": 2
+      },
+      {
+        "id": "tool:chrome-devtools-mcp",
+        "type": "tool",
+        "label": "chrome-devtools-mcp",
+        "slug": "chrome-devtools-mcp",
+        "color": "#22c55e",
+        "degree": 4
+      },
+      {
         "id": "cat:mobile",
         "type": "category",
         "label": "Mobile & PWA",
@@ -4068,14 +4459,14 @@
         "type": "category",
         "label": "IA, LLMs & Agentes",
         "color": "#c084fc",
-        "degree": 15
+        "degree": 17
       },
       {
         "id": "eco:python",
         "type": "ecosystem",
         "label": "Python",
         "color": "#2dd4bf",
-        "degree": 5
+        "degree": 6
       },
       {
         "id": "cat:selfhost",
@@ -4089,7 +4480,7 @@
         "type": "ecosystem",
         "label": "JavaScript/TypeScript",
         "color": "#fbbf24",
-        "degree": 13
+        "degree": 15
       },
       {
         "id": "eco:react",
@@ -4166,7 +4557,7 @@
         "type": "category",
         "label": "Automação & Bots",
         "color": "#f97316",
-        "degree": 5
+        "degree": 6
       },
       {
         "id": "cat:productivity",
@@ -4180,14 +4571,14 @@
         "type": "category",
         "label": "MCP & Servidores de Agentes",
         "color": "#e879f9",
-        "degree": 1
+        "degree": 2
       },
       {
         "id": "cat:design",
         "type": "category",
         "label": "Design, UI & Prototipação",
         "color": "#fb7185",
-        "degree": 1
+        "degree": 2
       }
     ],
     "edges": [
@@ -4634,6 +5025,46 @@
       {
         "source": "tool:mimvox",
         "target": "eco:rust",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:openfx",
+        "target": "cat:design",
+        "kind": "category"
+      },
+      {
+        "source": "tool:openfx",
+        "target": "eco:javascript",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:aiagents-stock",
+        "target": "cat:ai",
+        "kind": "category"
+      },
+      {
+        "source": "tool:aiagents-stock",
+        "target": "eco:python",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:chrome-devtools-mcp",
+        "target": "cat:mcp",
+        "kind": "category"
+      },
+      {
+        "source": "tool:chrome-devtools-mcp",
+        "target": "cat:ai",
+        "kind": "category"
+      },
+      {
+        "source": "tool:chrome-devtools-mcp",
+        "target": "cat:automation",
+        "kind": "category"
+      },
+      {
+        "source": "tool:chrome-devtools-mcp",
+        "target": "eco:javascript",
         "kind": "ecosystem"
       }
     ]
