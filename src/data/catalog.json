@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T22:51:25.428Z",
+  "generatedAt": "2026-12-29T01:33:44.757Z",
   "repo": "ApenasGabs/devpedia",
   "stats": {
-    "tools": 26,
-    "pending": 7,
-    "categories": 12,
-    "edges": 65
+    "tools": 30,
+    "pending": 3,
+    "categories": 13,
+    "edges": 80
   },
   "tools": [
     {
@@ -2928,6 +2928,563 @@
         "source": "moderação"
       },
       "alternativeLinks": []
+    },
+    {
+      "number": 46,
+      "slug": "sponsorblock",
+      "name": "SponsorBlock",
+      "link": "https://github.com/ajayyy/SponsorBlock",
+      "description": "Skip YouTube video sponsors (browser extension)",
+      "category": "Mobile & PWA",
+      "tags": [
+        "open-source",
+        "extensao",
+        "api",
+        "servidor",
+        "sem-ia",
+        "pular-patrocinio",
+        "crowdsourcing",
+        "moderacao-comunidade",
+        "filtragem-conteudo",
+        "destaque-video",
+        "rotulagem-video",
+        "economia-tempo",
+        "produtividade",
+        "experiencia-video",
+        "privacidade",
+        "personalizacao",
+        "gratuito",
+        "sem-conta",
+        "self-hosted",
+        "roda-local",
+        "linguagem-typescript",
+        "stack-npm",
+        "stack-webpack",
+        "stack-jest",
+        "stack-react",
+        "plataforma-chrome",
+        "plataforma-firefox",
+        "plataforma-edge",
+        "plataforma-safari",
+        "plataforma-android",
+        "plataforma-youtube",
+        "dado-video",
+        "dado-segmento",
+        "dado-voto",
+        "dado-api",
+        "dado-estatistica",
+        "maturidade-estavel",
+        "maturidade-ativo",
+        "projeto-maduro",
+        "popularidade-alta",
+        "stars-10k",
+        "forks-500",
+        "integra-invidious",
+        "integra-mpv",
+        "integra-kodi",
+        "integra-chromecast",
+        "integra-crowdin",
+        "licenca-gpl-30",
+        "licenca-copyleft",
+        "preco-gratuito"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟡 com ressalvas). Fonte: https://www.instagram.com/reel/Dg5HYFmIpBl/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/46",
+      "author": {
+        "login": "leozizz",
+        "avatarUrl": "https://github.com/leozizz.png",
+        "url": "https://github.com/leozizz"
+      },
+      "createdAt": "2026-12-28T19:58:46Z",
+      "updatedAt": "2026-12-29T01:33:34Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-29T01:33:44.757Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/ajayyy/SponsorBlock",
+        "fullName": "ajayyy/SponsorBlock",
+        "description": "Skip YouTube video sponsors (browser extension)",
+        "homepage": "https://sponsor.ajay.app",
+        "language": "TypeScript",
+        "topics": [
+          "adblock",
+          "adblocker",
+          "chrome",
+          "chrome-extension",
+          "chromium",
+          "firefox",
+          "firefox-extension",
+          "hacktoberfest",
+          "opera",
+          "sponsorblock",
+          "sponsored-segments",
+          "web-extension",
+          "youtube",
+          "youtube-videos"
+        ],
+        "stars": 14435,
+        "license": "GPL-3.0",
+        "pushedAt": "2026-12-28T19:34:26Z",
+        "archived": false,
+        "intro": "Safari for MacOS and iOS |",
+        "features": [],
+        "gettingStarted": null,
+        "health": {
+          "score": 100,
+          "hypeFlags": [],
+          "abandoned": false
+        },
+        "verdict": "green",
+        "verdictReasons": [
+          "projeto sólido (100/100)"
+        ]
+      },
+      "categories": [
+        "mobile"
+      ],
+      "ecosystems": [
+        "javascript"
+      ],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
+    },
+    {
+      "number": 47,
+      "slug": "phonebox",
+      "name": "phonebox",
+      "link": "https://github.com/ersinkoc/phonebox",
+      "description": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud.",
+      "category": "IA, LLMs & Agentes",
+      "tags": [
+        "open-source",
+        "self-hosted",
+        "app-android",
+        "app-desktop",
+        "app-web",
+        "painel-dashboard",
+        "controle-deck",
+        "sem-ia",
+        "monitoramento-pc",
+        "monitor-ia-coding",
+        "controle-toque",
+        "automacao",
+        "smart-home",
+        "midia",
+        "cotidiano",
+        "produtividade",
+        "reuso-hardware",
+        "visibilidade",
+        "controle-remoto",
+        "roda-local",
+        "gratuito",
+        "sem-conta",
+        "linguagem-javascript",
+        "linguagem-kotlin",
+        "stack-dotnet",
+        "plataforma-windows",
+        "plataforma-linux",
+        "plataforma-macos",
+        "plataforma-android",
+        "plataforma-ios",
+        "dado-sistema",
+        "dado-quota-ia",
+        "dado-sessao-ia",
+        "dado-webhook",
+        "maturidade-estavel",
+        "maturidade-ativo",
+        "projeto-novo",
+        "popularidade-alta",
+        "stars-20k",
+        "forks-1k",
+        "integra-claude-code",
+        "integra-codex",
+        "integra-copilot",
+        "integra-home-assistant",
+        "integra-mqtt",
+        "integra-tailscale",
+        "licenca-mit",
+        "licenca-permissiva",
+        "preco-gratuito",
+        "preco-terceiros-pagos"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟡 com ressalvas). Fonte: https://www.instagram.com/reel/Dg29rKNIK-_/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/47",
+      "author": {
+        "login": "leozizz",
+        "avatarUrl": "https://github.com/leozizz.png",
+        "url": "https://github.com/leozizz"
+      },
+      "createdAt": "2026-12-28T20:01:34Z",
+      "updatedAt": "2026-12-29T01:33:36Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-29T01:33:44.757Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/ersinkoc/phonebox",
+        "fullName": "ersinkoc/phonebox",
+        "description": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud.",
+        "homepage": "https://ersinkoc.github.io/phonebox/",
+        "language": "JavaScript",
+        "topics": [
+          "ai-coding",
+          "android",
+          "claude-code",
+          "codex",
+          "control-deck",
+          "dashboard",
+          "desk-panel",
+          "dotnet",
+          "home-assistant",
+          "linux",
+          "macos",
+          "mqtt",
+          "old-phone",
+          "self-hosted",
+          "stream-deck",
+          "system-monitor",
+          "tailscale",
+          "webhooks",
+          "widgets",
+          "windows"
+        ],
+        "stars": 20659,
+        "license": "MIT",
+        "pushedAt": "2026-12-29T01:32:41Z",
+        "archived": false,
+        "intro": "Turn an old Android phone into a desk panel for your computer. PC stats, AI coding sessions, music and touch controls over USB or Wi-Fi. Windows, Linux and macOS. No root, PhoneBox account or cloud service required.",
+        "features": [],
+        "gettingStarted": {
+          "section": "Windows installer",
+          "steps": [
+            "Open the latest release and, under Assets, download",
+            "Run it. It needs no administrator rights. Leave Start PhoneBox now ticked at the end.",
+            "Double-click the PhoneBox icon next to the clock to open the settings (by default )."
+          ]
+        },
+        "health": {
+          "score": 100,
+          "hypeFlags": [],
+          "abandoned": false
+        },
+        "verdict": "green",
+        "verdictReasons": [
+          "projeto sólido (100/100)"
+        ]
+      },
+      "categories": [
+        "ai",
+        "selfhost",
+        "automation",
+        "mobile"
+      ],
+      "ecosystems": [
+        "javascript"
+      ],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
+    },
+    {
+      "number": 48,
+      "slug": "explainer-video",
+      "name": "explainer-video",
+      "link": "https://github.com/doorlessai/explainer-video",
+      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+      "category": "MCP & Servidores de Agentes",
+      "tags": [
+        "open-source",
+        "mcp-server",
+        "skill-agente",
+        "cli",
+        "plugin-agente",
+        "app-web",
+        "ia-provedor",
+        "geracao-video",
+        "animacao-3d",
+        "motion-graphics",
+        "visualizacao-dados",
+        "replicacao-estilo",
+        "qa-automatizado",
+        "sintese-voz",
+        "criacao",
+        "economia-custo",
+        "precisao",
+        "produtividade",
+        "criacao-conteudo",
+        "roda-local",
+        "gratuito",
+        "sem-conta",
+        "linguagem-html",
+        "linguagem-javascript",
+        "stack-npm",
+        "stack-threejs",
+        "stack-nodejs",
+        "stack-ffmpeg",
+        "plataforma-claude-code",
+        "plataforma-codex",
+        "plataforma-cursor",
+        "plataforma-antigravity",
+        "plataforma-macos",
+        "dado-prompt",
+        "dado-roteiro",
+        "dado-estilo",
+        "dado-modelo-3d",
+        "projeto-novo",
+        "maturidade-ativo",
+        "popularidade-alta",
+        "stars-7k",
+        "forks-1k",
+        "integra-openspeaker",
+        "integra-renoise",
+        "integra-edge-tts",
+        "integra-ffmpeg",
+        "licenca-mit",
+        "licenca-permissiva",
+        "preco-gratuito",
+        "preco-terceiros-pagos"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟡 com ressalvas). Fonte: https://www.instagram.com/reel/Dg9ZZeAI5gA/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/48",
+      "author": {
+        "login": "leozizz",
+        "avatarUrl": "https://github.com/leozizz.png",
+        "url": "https://github.com/leozizz"
+      },
+      "createdAt": "2026-12-28T21:22:19Z",
+      "updatedAt": "2026-12-29T01:33:33Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-29T01:33:44.757Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/doorlessai/explainer-video",
+        "fullName": "doorlessai/explainer-video",
+        "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+        "homepage": "https://doorlessai.github.io/explainer-video/",
+        "language": "HTML",
+        "topics": [
+          "agent-skills",
+          "claude-code",
+          "claude-skills",
+          "code-animation",
+          "codex",
+          "codex-skill",
+          "cursor",
+          "data-visualization",
+          "explainer-video",
+          "faceless-youtube",
+          "google-antigravity",
+          "manim",
+          "mcp-server",
+          "motion-graphics",
+          "product-launch",
+          "remotion",
+          "threejs",
+          "video-generation",
+          "webgl",
+          "youtube-automation"
+        ],
+        "stars": 7465,
+        "license": "MIT",
+        "pushedAt": "2026-12-28T10:02:44Z",
+        "archived": false,
+        "intro": "Recreate the visual styles of 100+ viral YouTube channels in pure code — $0 AI video cost.",
+        "features": [
+          "AI Video Models (Sora / Runway / Kling): Garbled text, hallucinated numbers & charts",
+          "Coding from Scratch (Remotion / Manim): Crisp programmatic text",
+          "Explainer Video (This Skill): Crisp 1080p 3D & Canvas + auto overlap QA"
+        ],
+        "gettingStarted": {
+          "section": "1. Install via your coding agent",
+          "steps": [
+            "Help me install https://github.com/doorlessai/explainer-video — clone it, run npm install, connect skills/explainer-video, and read SKILL.md."
+          ]
+        },
+        "health": {
+          "score": 77,
+          "hypeFlags": [
+            "projeto muito novo (22d)"
+          ],
+          "abandoned": false
+        },
+        "verdict": "green",
+        "verdictReasons": [
+          "projeto sólido (77/100)"
+        ]
+      },
+      "categories": [
+        "mcp",
+        "frontend",
+        "ai",
+        "automation"
+      ],
+      "ecosystems": [],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
+    },
+    {
+      "number": 49,
+      "slug": "bookorbit",
+      "name": "bookorbit",
+      "link": "https://github.com/bookorbit/bookorbit",
+      "description": "BookOrbit: Your Reading Space",
+      "category": "Homelab & Self-host",
+      "tags": [
+        "open-source",
+        "self-hosted",
+        "docker",
+        "biblioteca",
+        "app-web",
+        "app-mobile",
+        "app-watch",
+        "plugin-koreader",
+        "ia-provedor",
+        "ia-local",
+        "ia-hibrida",
+        "biblioteca-digital",
+        "leitor-ebook",
+        "audiobook",
+        "quadrinhos",
+        "sincronizacao",
+        "gestao-biblioteca",
+        "leitura",
+        "organizacao",
+        "descoberta",
+        "automacao",
+        "roda-local",
+        "gratuito",
+        "linguagem-typescript",
+        "ecossistema-vue",
+        "stack-nestjs",
+        "stack-postgres",
+        "plataforma-web",
+        "plataforma-ios",
+        "plataforma-android",
+        "plataforma-watchos",
+        "plataforma-kobo",
+        "dado-ebook",
+        "dado-pdf",
+        "dado-audiobook",
+        "dado-quadrinho",
+        "maturidade-estavel",
+        "maturidade-ativo",
+        "release-frequente",
+        "popularidade-alta",
+        "stars-9k",
+        "forks-600",
+        "integra-hardcover",
+        "integra-readwise",
+        "integra-storygraph",
+        "integra-opds",
+        "licenca-agpl-30",
+        "licenca-copyleft",
+        "preco-gratuito",
+        "preco-terceiros-pagos"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟡 com ressalvas). Fonte: https://www.instagram.com/reel/DhAhBoguTU_/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/49",
+      "author": {
+        "login": "leozizz",
+        "avatarUrl": "https://github.com/leozizz.png",
+        "url": "https://github.com/leozizz"
+      },
+      "createdAt": "2026-12-28T22:51:04Z",
+      "updatedAt": "2026-12-29T01:33:24Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-29T01:33:44.757Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/bookorbit/bookorbit",
+        "fullName": "bookorbit/bookorbit",
+        "description": "BookOrbit: Your Reading Space",
+        "homepage": "https://bookorbit.app",
+        "language": "TypeScript",
+        "topics": [
+          "audiobook-player",
+          "digital-library",
+          "docker",
+          "ebook-reader",
+          "library-management",
+          "metadata-management",
+          "nestjs",
+          "oidc-single-sign-on",
+          "opds",
+          "self-hosted",
+          "vue"
+        ],
+        "stars": 9131,
+        "license": "AGPL-3.0",
+        "pushedAt": "2026-12-28T21:20:57Z",
+        "archived": false,
+        "intro": "A self-hosted library and reading platform for ebooks, PDFs, audiobooks, and comics.",
+        "features": [],
+        "gettingStarted": {
+          "section": "🐳 Quick Start (Docker)",
+          "steps": [
+            "mkdir bookorbit && cd bookorbit",
+            "mkdir -p books data/app data/postgres",
+            "curl -fsSLo .env https://raw.githubusercontent.com/bookorbit/bookorbit/main/.env.example",
+            "curl -fsSLo docker-compose.yml https://raw.githubusercontent.com/bookorbit/bookorbit/main/docker-compose.yml"
+          ]
+        },
+        "health": {
+          "score": 100,
+          "hypeFlags": [],
+          "abandoned": false
+        },
+        "verdict": "green",
+        "verdictReasons": [
+          "projeto sólido (100/100)"
+        ]
+      },
+      "categories": [
+        "selfhost"
+      ],
+      "ecosystems": [
+        "javascript",
+        "vue",
+        "docker"
+      ],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
     }
   ],
   "graph": {
@@ -3141,11 +3698,43 @@
         "degree": 2
       },
       {
+        "id": "tool:sponsorblock",
+        "type": "tool",
+        "label": "SponsorBlock",
+        "slug": "sponsorblock",
+        "color": "#22c55e",
+        "degree": 2
+      },
+      {
+        "id": "tool:phonebox",
+        "type": "tool",
+        "label": "phonebox",
+        "slug": "phonebox",
+        "color": "#22c55e",
+        "degree": 5
+      },
+      {
+        "id": "tool:explainer-video",
+        "type": "tool",
+        "label": "explainer-video",
+        "slug": "explainer-video",
+        "color": "#22c55e",
+        "degree": 4
+      },
+      {
+        "id": "tool:bookorbit",
+        "type": "tool",
+        "label": "bookorbit",
+        "slug": "bookorbit",
+        "color": "#22c55e",
+        "degree": 4
+      },
+      {
         "id": "cat:mobile",
         "type": "category",
         "label": "Mobile & PWA",
         "color": "#f472b6",
-        "degree": 5
+        "degree": 7
       },
       {
         "id": "cat:testing",
@@ -3173,7 +3762,7 @@
         "type": "category",
         "label": "IA, LLMs & Agentes",
         "color": "#c084fc",
-        "degree": 11
+        "degree": 13
       },
       {
         "id": "eco:python",
@@ -3187,14 +3776,14 @@
         "type": "category",
         "label": "Homelab & Self-host",
         "color": "#22d3ee",
-        "degree": 2
+        "degree": 4
       },
       {
         "id": "eco:javascript",
         "type": "ecosystem",
         "label": "JavaScript/TypeScript",
         "color": "#fbbf24",
-        "degree": 10
+        "degree": 13
       },
       {
         "id": "eco:react",
@@ -3215,14 +3804,14 @@
         "type": "category",
         "label": "Frontend & UI",
         "color": "#38bdf8",
-        "degree": 2
+        "degree": 3
       },
       {
         "id": "eco:vue",
         "type": "ecosystem",
         "label": "Vue",
         "color": "#4ade80",
-        "degree": 2
+        "degree": 3
       },
       {
         "id": "cat:backend",
@@ -3264,20 +3853,27 @@
         "type": "ecosystem",
         "label": "Docker",
         "color": "#0ea5e9",
-        "degree": 1
+        "degree": 2
       },
       {
         "id": "cat:automation",
         "type": "category",
         "label": "Automação & Bots",
         "color": "#f97316",
-        "degree": 3
+        "degree": 5
       },
       {
         "id": "cat:productivity",
         "type": "category",
         "label": "Produtividade & DX",
         "color": "#a78bfa",
+        "degree": 1
+      },
+      {
+        "id": "cat:mcp",
+        "type": "category",
+        "label": "MCP & Servidores de Agentes",
+        "color": "#e879f9",
         "degree": 1
       }
     ],
@@ -3605,6 +4201,81 @@
       {
         "source": "tool:maigret",
         "target": "eco:python",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:sponsorblock",
+        "target": "cat:mobile",
+        "kind": "category"
+      },
+      {
+        "source": "tool:sponsorblock",
+        "target": "eco:javascript",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:phonebox",
+        "target": "cat:ai",
+        "kind": "category"
+      },
+      {
+        "source": "tool:phonebox",
+        "target": "cat:selfhost",
+        "kind": "category"
+      },
+      {
+        "source": "tool:phonebox",
+        "target": "cat:automation",
+        "kind": "category"
+      },
+      {
+        "source": "tool:phonebox",
+        "target": "cat:mobile",
+        "kind": "category"
+      },
+      {
+        "source": "tool:phonebox",
+        "target": "eco:javascript",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:explainer-video",
+        "target": "cat:mcp",
+        "kind": "category"
+      },
+      {
+        "source": "tool:explainer-video",
+        "target": "cat:frontend",
+        "kind": "category"
+      },
+      {
+        "source": "tool:explainer-video",
+        "target": "cat:ai",
+        "kind": "category"
+      },
+      {
+        "source": "tool:explainer-video",
+        "target": "cat:automation",
+        "kind": "category"
+      },
+      {
+        "source": "tool:bookorbit",
+        "target": "cat:selfhost",
+        "kind": "category"
+      },
+      {
+        "source": "tool:bookorbit",
+        "target": "eco:javascript",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:bookorbit",
+        "target": "eco:vue",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:bookorbit",
+        "target": "eco:docker",
         "kind": "ecosystem"
       }
     ]
