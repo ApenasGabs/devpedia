@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-29T03:20:43.891Z",
+  "generatedAt": "2026-12-29T03:27:29.963Z",
   "repo": "ApenasGabs/devpedia",
   "stats": {
-    "tools": 30,
-    "pending": 4,
-    "categories": 13,
-    "edges": 80
+    "tools": 31,
+    "pending": 3,
+    "categories": 14,
+    "edges": 87
   },
   "tools": [
     {
@@ -3485,6 +3485,161 @@
         "source": "moderação"
       },
       "alternativeLinks": []
+    },
+    {
+      "number": 50,
+      "slug": "ui-ux-pro-max-skill",
+      "name": "ui-ux-pro-max-skill",
+      "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "category": "IA, LLMs & Agentes",
+      "tags": [
+        "open-source",
+        "cli",
+        "skill-agente",
+        "plugin-agente",
+        "ia-provedor",
+        "geracao-design-system",
+        "design-ui",
+        "recomendacao-estilo",
+        "guias-ux",
+        "geracao-tokens",
+        "revisao-design",
+        "geracao-codigo",
+        "criacao",
+        "produtividade",
+        "precisao",
+        "reuso",
+        "acessibilidade",
+        "economia-tempo",
+        "internacionalizacao",
+        "gratuito",
+        "freemium",
+        "roda-local",
+        "sem-conta",
+        "linguagem-python",
+        "linguagem-typescript",
+        "stack-npm",
+        "ecossistema-node",
+        "plataforma-claude-code",
+        "plataforma-cursor",
+        "plataforma-codex",
+        "plataforma-copilot",
+        "plataforma-antigravity",
+        "plataforma-windsurf",
+        "plataforma-openclaw",
+        "dado-prompt",
+        "dado-design-system",
+        "dado-estilo",
+        "dado-paleta",
+        "dado-tipografia",
+        "dado-tokens",
+        "maturidade-estavel",
+        "maturidade-ativo",
+        "popularidade-alta",
+        "stars-100k",
+        "forks-18k",
+        "integra-openclaw",
+        "integra-codex",
+        "licenca-mit",
+        "preco-gratuito",
+        "preco-plano-premium"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟢 vale testar).",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/50",
+      "author": {
+        "login": "ApenasGabs",
+        "avatarUrl": "https://github.com/ApenasGabs.png",
+        "url": "https://github.com/ApenasGabs"
+      },
+      "createdAt": "2026-12-29T03:20:20Z",
+      "updatedAt": "2026-12-29T03:27:09Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-29T03:27:29.963Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "homepage": "https://www.uupm.cc/",
+        "language": "Python",
+        "topics": [
+          "ai-skills",
+          "antigravity",
+          "claude",
+          "claude-code",
+          "codex",
+          "command-line",
+          "copilot",
+          "cursor-ai",
+          "html5",
+          "kiro",
+          "landing-page",
+          "mobile-ui",
+          "qoder",
+          "react",
+          "tailwindcss",
+          "trae",
+          "ui-design",
+          "uikit",
+          "windsurf-ai"
+        ],
+        "stars": 174949,
+        "license": "MIT",
+        "pushedAt": "2026-12-27T22:07:15Z",
+        "archived": false,
+        "intro": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks.",
+        "features": [
+          "80 Searchable UI Styles (51 active) - Glassmorphism, Claymorphism, Minimalism, Brutalism, Neumorphism, Bento Grid, Dark Mode, AI-Native…",
+          "194 Color Palettes - Industry-specific palettes aligned 1:1 with the 194 product types",
+          "74 Font Pairings - Curated typography combinations with Google Fonts imports",
+          "25 Chart Types - Recommendations for dashboards and analytics",
+          "22 Tech Stacks - React, Next.js, Astro, Vue, Nuxt.js, Nuxt UI, Svelte, SwiftUI, React Native, Flutter, HTML+Tailwind, shadcn/ui, Jetpack…",
+          "141 UX Guidelines - Best practices, anti-patterns, accessibility rules, resilient text layout, compact labels, cancellable interactions,…"
+        ],
+        "gettingStarted": {
+          "section": "Global Install (Available for All Projects)",
+          "steps": [
+            "uipro init --ai claude --global   # Install to ~/.claude/skills/",
+            "uipro init --ai cursor --global   # Install to ~/.cursor/skills/",
+            "uipro init --ai windsurf --global # Install to ~/.codeium/windsurf/skills/",
+            "uipro init --ai copilot --global  # Install to ~/.copilot/skills/",
+            "uipro init --ai opencode --global # Install to ~/.config/opencode/skills/"
+          ]
+        },
+        "health": {
+          "score": 100,
+          "hypeFlags": [],
+          "abandoned": false
+        },
+        "verdict": "green",
+        "verdictReasons": [
+          "projeto sólido (100/100)"
+        ]
+      },
+      "categories": [
+        "ai",
+        "design",
+        "mobile",
+        "data"
+      ],
+      "ecosystems": [
+        "react",
+        "vue",
+        "python"
+      ],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
     }
   ],
   "graph": {
@@ -3730,11 +3885,19 @@
         "degree": 4
       },
       {
+        "id": "tool:ui-ux-pro-max-skill",
+        "type": "tool",
+        "label": "ui-ux-pro-max-skill",
+        "slug": "ui-ux-pro-max-skill",
+        "color": "#22c55e",
+        "degree": 7
+      },
+      {
         "id": "cat:mobile",
         "type": "category",
         "label": "Mobile & PWA",
         "color": "#f472b6",
-        "degree": 7
+        "degree": 8
       },
       {
         "id": "cat:testing",
@@ -3748,7 +3911,7 @@
         "type": "category",
         "label": "Dados & Analytics",
         "color": "#34d399",
-        "degree": 1
+        "degree": 2
       },
       {
         "id": "eco:rust",
@@ -3762,14 +3925,14 @@
         "type": "category",
         "label": "IA, LLMs & Agentes",
         "color": "#c084fc",
-        "degree": 13
+        "degree": 14
       },
       {
         "id": "eco:python",
         "type": "ecosystem",
         "label": "Python",
         "color": "#2dd4bf",
-        "degree": 4
+        "degree": 5
       },
       {
         "id": "cat:selfhost",
@@ -3790,7 +3953,7 @@
         "type": "ecosystem",
         "label": "React",
         "color": "#38bdf8",
-        "degree": 3
+        "degree": 4
       },
       {
         "id": "eco:shell",
@@ -3811,7 +3974,7 @@
         "type": "ecosystem",
         "label": "Vue",
         "color": "#4ade80",
-        "degree": 3
+        "degree": 4
       },
       {
         "id": "cat:backend",
@@ -3874,6 +4037,13 @@
         "type": "category",
         "label": "MCP & Servidores de Agentes",
         "color": "#e879f9",
+        "degree": 1
+      },
+      {
+        "id": "cat:design",
+        "type": "category",
+        "label": "Design, UI & Prototipação",
+        "color": "#fb7185",
         "degree": 1
       }
     ],
@@ -4276,6 +4446,41 @@
       {
         "source": "tool:bookorbit",
         "target": "eco:docker",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:ui-ux-pro-max-skill",
+        "target": "cat:ai",
+        "kind": "category"
+      },
+      {
+        "source": "tool:ui-ux-pro-max-skill",
+        "target": "cat:design",
+        "kind": "category"
+      },
+      {
+        "source": "tool:ui-ux-pro-max-skill",
+        "target": "cat:mobile",
+        "kind": "category"
+      },
+      {
+        "source": "tool:ui-ux-pro-max-skill",
+        "target": "cat:data",
+        "kind": "category"
+      },
+      {
+        "source": "tool:ui-ux-pro-max-skill",
+        "target": "eco:react",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:ui-ux-pro-max-skill",
+        "target": "eco:vue",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:ui-ux-pro-max-skill",
+        "target": "eco:python",
         "kind": "ecosystem"
       }
     ]
