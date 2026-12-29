@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-29T13:32:54.342Z",
+  "generatedAt": "2026-12-29T17:59:23.867Z",
   "repo": "ApenasGabs/devpedia",
   "stats": {
-    "tools": 31,
+    "tools": 32,
     "pending": 4,
     "categories": 14,
-    "edges": 87
+    "edges": 89
   },
   "tools": [
     {
@@ -3630,6 +3630,151 @@
         "source": "moderação"
       },
       "alternativeLinks": []
+    },
+    {
+      "number": 51,
+      "slug": "mimvox",
+      "name": "mimvox",
+      "link": "https://github.com/tarpetos/mimvox",
+      "description": "Clone your own voice on your own computer: speak any text in 70 languages and dub videos into another language in your voice. Fully local.",
+      "category": "IA, LLMs & Agentes",
+      "tags": [
+        "roda-local",
+        "desktop",
+        "cli",
+        "mcp-server",
+        "api",
+        "docker",
+        "ia-local",
+        "clonagem-voz",
+        "sintese-voz",
+        "dublagem-video",
+        "geracao-audiobook",
+        "transcricao",
+        "remocao-ruido",
+        "treinamento-voz",
+        "criacao",
+        "produtividade",
+        "precisao",
+        "economia-tempo",
+        "internacionalizacao",
+        "privacidade",
+        "reuso",
+        "source-available",
+        "gratuito",
+        "freemium",
+        "sem-conta",
+        "linguagem-rust",
+        "linguagem-python",
+        "stack-pytorch",
+        "ecossistema-rust",
+        "plataforma-windows",
+        "plataforma-macos",
+        "plataforma-linux",
+        "plataforma-claude-code",
+        "plataforma-claude-desktop",
+        "dado-audio",
+        "dado-texto",
+        "dado-video",
+        "dado-livro",
+        "dado-voz",
+        "dado-fonema",
+        "maturidade-ativo",
+        "projeto-novo",
+        "popularidade-media",
+        "stars-2k",
+        "forks-300",
+        "integra-openai",
+        "integra-claude-code",
+        "licenca-polyform-noncommercial-100",
+        "preco-gratuito",
+        "preco-licenca-29-usd"
+      ],
+      "alternatives": [],
+      "usage": "Sugerida pelo grupo do WhatsApp \"Sommelier de ferramentas\" (veredito do sommelier: 🟡 com ressalvas). Fonte: https://www.instagram.com/reel/Dgig_ZUIzpp/",
+      "issueUrl": "https://github.com/ApenasGabs/devpedia/issues/51",
+      "author": {
+        "login": "leozizz",
+        "avatarUrl": "https://github.com/leozizz.png",
+        "url": "https://github.com/leozizz"
+      },
+      "createdAt": "2026-12-29T13:32:15Z",
+      "updatedAt": "2026-12-29T17:59:02Z",
+      "votes": {
+        "ups": 0,
+        "downs": 0,
+        "score": 0
+      },
+      "commentCount": 2,
+      "sommelier": {
+        "evaluatedAt": "2026-12-29T17:59:23.867Z",
+        "via": "github link",
+        "confidence": "high",
+        "repoUrl": "https://github.com/tarpetos/mimvox",
+        "fullName": "tarpetos/mimvox",
+        "description": "Clone your own voice on your own computer: speak any text in 70 languages and dub videos into another language in your voice. Fully local.",
+        "homepage": "https://hevlich.com/mimvox/",
+        "language": "Rust",
+        "topics": [
+          "chatterbox",
+          "desktop",
+          "dubbing",
+          "multilingual",
+          "offline",
+          "omnivoice",
+          "rust",
+          "rvc",
+          "speech-synthesis",
+          "speech-to-text",
+          "stt",
+          "text-to-speech",
+          "tts",
+          "voice-cloning",
+          "voxcpm2",
+          "whisper"
+        ],
+        "stars": 2828,
+        "license": "Other",
+        "pushedAt": "2026-12-29T17:19:56Z",
+        "archived": false,
+        "intro": "🇺🇸 English · 🇺🇦 Українська · 🇷🇺 Русский · 🇩🇪 Deutsch · 🇫🇷 Français · 🇪🇸 Español · 🇮🇹 Italiano · 🇯🇵 日本語 🇨🇳 简体中文 · 🇧🇷 Português · 🇰🇷 한국어 · 🇮🇳 हिन्दी · 🇹🇷 Türkçe · 🇵🇱 Polski · 🇮🇩 Bahasa Indonesia · 🇨🇿 Čeština",
+        "features": [
+          "A voice from recordings you already have: Drop audio or video of one person on Voice > Record (a voice memo, a podcast, a video):…",
+          "Guided recording presets: Or read the text on screen: Quick (about 1 minute, usable at once with no training),…",
+          "Your own text: Prefer to read something else? Paste your text and the app analyses it: word count,…",
+          "Recording quality checks: Every take is checked right away: duration, peak level, clipping, loudness, noise floor,…",
+          "Background noise removal: A fan, hum, the street or people talking nearby are removed while you record (DPDFNet2,…",
+          "One-click training: Press Start training on Voice > Train. The app prepares the dataset, extracts features,…"
+        ],
+        "gettingStarted": {
+          "section": "Quick start",
+          "steps": [
+            "Download the installer for your system from the latest release:",
+            "Start Mimvox, choose what to install and press Run setup. The app installs the speech engine and the models",
+            "Drop recordings you already have on Voice > Record, or choose a preset (or paste your own text) and read"
+          ]
+        },
+        "health": {
+          "score": 90,
+          "hypeFlags": [],
+          "abandoned": false
+        },
+        "verdict": "green",
+        "verdictReasons": [
+          "projeto sólido (90/100)"
+        ]
+      },
+      "categories": [
+        "ai"
+      ],
+      "ecosystems": [
+        "rust"
+      ],
+      "radar": {
+        "ring": "avaliar",
+        "source": "moderação"
+      },
+      "alternativeLinks": []
     }
   ],
   "graph": {
@@ -3883,6 +4028,14 @@
         "degree": 7
       },
       {
+        "id": "tool:mimvox",
+        "type": "tool",
+        "label": "mimvox",
+        "slug": "mimvox",
+        "color": "#22c55e",
+        "degree": 2
+      },
+      {
         "id": "cat:mobile",
         "type": "category",
         "label": "Mobile & PWA",
@@ -3908,14 +4061,14 @@
         "type": "ecosystem",
         "label": "Rust",
         "color": "#fb923c",
-        "degree": 5
+        "degree": 6
       },
       {
         "id": "cat:ai",
         "type": "category",
         "label": "IA, LLMs & Agentes",
         "color": "#c084fc",
-        "degree": 14
+        "degree": 15
       },
       {
         "id": "eco:python",
@@ -4471,6 +4624,16 @@
       {
         "source": "tool:ui-ux-pro-max-skill",
         "target": "eco:python",
+        "kind": "ecosystem"
+      },
+      {
+        "source": "tool:mimvox",
+        "target": "cat:ai",
+        "kind": "category"
+      },
+      {
+        "source": "tool:mimvox",
+        "target": "eco:rust",
         "kind": "ecosystem"
       }
     ]
