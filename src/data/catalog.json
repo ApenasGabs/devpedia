@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:50:15.100Z",
+  "generatedAt": "2026-12-31T16:21:50.170Z",
   "repo": "ApenasGabs/devpedia",
   "stats": {
     "tools": 35,
@@ -935,7 +935,7 @@
       },
       "commentCount": 2,
       "sommelier": {
-        "evaluatedAt": "2026-12-24T00:04:26.550Z",
+        "evaluatedAt": "2026-12-31T16:21:50.170Z",
         "via": "github link",
         "confidence": "high",
         "repoUrl": "https://github.com/shadcn-ui/ui",
@@ -962,9 +962,9 @@
           "ui",
           "vite"
         ],
-        "stars": 131415,
+        "stars": 132146,
         "license": "MIT",
-        "pushedAt": "2026-12-23T14:20:45Z",
+        "pushedAt": "2026-12-31T16:14:46Z",
         "archived": false,
         "intro": "A set of beautifully designed components that you can customize, extend, and build on. Start here then make it your own. Open Source. Open Code. Use this to build your own component library.",
         "features": [],
@@ -1030,7 +1030,7 @@
       },
       "commentCount": 2,
       "sommelier": {
-        "evaluatedAt": "2026-12-24T00:04:26.550Z",
+        "evaluatedAt": "2026-12-31T16:21:50.170Z",
         "via": "github link",
         "confidence": "high",
         "repoUrl": "https://github.com/DavidHDev/canvas-ui",
@@ -1059,9 +1059,9 @@
           "vue",
           "weggl"
         ],
-        "stars": 6079,
+        "stars": 6211,
         "license": "Other",
-        "pushedAt": "2026-12-02T11:34:59Z",
+        "pushedAt": "2026-12-27T11:50:05Z",
         "archived": false,
         "intro": "An open source library of creative, framework-agnostic components drawn on canvas. Fluid simulations, shader effects, and 3D scenes, running over your live, fully interactive interface or drawn entirely on their own. WebGL or WebGPU via vgpu, your choice.",
         "features": [],
