@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T16:21:50.170Z",
+  "generatedAt": "2027-01-01T16:38:24.349Z",
   "repo": "ApenasGabs/devpedia",
   "stats": {
     "tools": 35,
@@ -1146,7 +1146,7 @@
       },
       "commentCount": 2,
       "sommelier": {
-        "evaluatedAt": "2026-12-25T10:51:10.346Z",
+        "evaluatedAt": "2027-01-01T16:38:24.349Z",
         "via": "github link",
         "confidence": "high",
         "repoUrl": "https://github.com/labstack/echo",
@@ -1169,7 +1169,7 @@
           "web-framework",
           "websocket"
         ],
-        "stars": 32929,
+        "stars": 32933,
         "license": "MIT",
         "pushedAt": "2026-12-20T16:50:42Z",
         "archived": false,
